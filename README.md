@@ -7,3 +7,4 @@ O crédito para a periferia e para mulheres negras já existe, mas não chega a 
 
 https://claude.ai/artifact/3nEoBN8HWyJdjYnBUCn3oP#baabca99-3830
 
+https://claude.ai/artifact/BZiiGNfZNUGiKW4iVKD4AC#page-dcb81aee8d83
