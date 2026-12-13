@@ -1,1 +1,62 @@
-ewogICJ2ZXJzaW9uIjogIjciLAogICJkaWFsZWN0IjogInBvc3RncmVzcWwiLAogICJlbnRyaWVzIjogWwogICAgewogICAgICAiaWR4IjogMCwKICAgICAgInZlcnNpb24iOiAiNyIsCiAgICAgICJ3aGVuIjogMTc5NzA5OTM1NDYyNywKICAgICAgInRhZyI6ICIwMDAwX21pZ3JhdGlvbiIsCiAgICAgICJicmVha3BvaW50cyI6IHRydWUKICAgIH0sCiAgICB7CiAgICAgICJpZHgiOiAxLAogICAgICAidmVyc2lvbiI6ICI3IiwKICAgICAgIndoZW4iOiAxNzk3MTAyNDI2MDcwLAogICAgICAidGFnIjogIjAwMDFfY3JlYXRlX3NlcnZpY2VfcG9zdHMiLAogICAgICAiYnJlYWtwb2ludHMiOiB0cnVlCiAgICB9LAogICAgewogICAgICAiaWR4IjogMiwKICAgICAgInZlcnNpb24iOiAiNyIsCiAgICAgICJ3aGVuIjogMTc5NzEwMzM3NDM4NiwKICAgICAgInRhZyI6ICIwMDAyX2NyZWF0ZV9jb21tdW5pdHkiLAogICAgICAiYnJlYWtwb2ludHMiOiB0cnVlCiAgICB9LAogICAgewogICAgICAiaWR4IjogMywKICAgICAgInZlcnNpb24iOiAiNyIsCiAgICAgICJ3aGVuIjogMTc5NzEwNDgzOTUwNywKICAgICAgInRhZyI6ICIwMDAzX2FkZF9wcm9maWxlX3Byb2Zlc3Npb25fdGFncyIsCiAgICAgICJicmVha3BvaW50cyI6IHRydWUKICAgIH0sCiAgICB7CiAgICAgICJpZHgiOiA0LAogICAgICAidmVyc2lvbiI6ICI3IiwKICAgICAgIndoZW4iOiAxNzk3MTA3OTA4ODIzLAogICAgICAidGFnIjogIjAwMDRfaGlkZV9jb250YWN0X29mX25vbl9wcm92aWRlcnMiLAogICAgICAiYnJlYWtwb2ludHMiOiB0cnVlCiAgICB9LAogICAgewogICAgICAiaWR4IjogNSwKICAgICAgInZlcnNpb24iOiAiNyIsCiAgICAgICJ3aGVuIjogMTc5NzEwODAyODU4NCwKICAgICAgInRhZyI6ICIwMDA1X3Jlc3RyaWN0X3B1YmxpY19yZWFkc190b19zZXJ2ZXIiLAogICAgICAiYnJlYWtwb2ludHMiOiB0cnVlCiAgICB9LAogICAgewogICAgICAiaWR4IjogNiwKICAgICAgInZlcnNpb24iOiAiNyIsCiAgICAgICJ3aGVuIjogMTc5NzEwODY0NjEwMSwKICAgICAgInRhZyI6ICIwMDA2X2FkZF9hdmF0YXJfc3RvcmFnZV9ydWxlcyIsCiAgICAgICJicmVha3BvaW50cyI6IHRydWUKICAgIH0sCiAgICB7CiAgICAgICJpZHgiOiA3LAogICAgICAidmVyc2lvbiI6ICI3IiwKICAgICAgIndoZW4iOiAxNzk3MTEyOTkzMjA2LAogICAgICAidGFnIjogIjAwMDdfcmVzdHJpY3RfcHJvZmlsZV9yZWFkcyIsCiAgICAgICJicmVha3BvaW50cyI6IHRydWUKICAgIH0KICBdCn0K
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797099354627,
+      "tag": "0000_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797102426070,
+      "tag": "0001_create_service_posts",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797103374386,
+      "tag": "0002_create_community",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797104839507,
+      "tag": "0003_add_profile_profession_tags",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797107908823,
+      "tag": "0004_hide_contact_of_non_providers",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797108028584,
+      "tag": "0005_restrict_public_reads_to_server",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797108646101,
+      "tag": "0006_add_avatar_storage_rules",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797112993206,
+      "tag": "0007_restrict_profile_reads",
+      "breakpoints": true
+    }
+  ]
+}

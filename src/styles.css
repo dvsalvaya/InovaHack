@@ -1,1 +1,141 @@
-LyoKICogVGFpbHdpbmQgdjQgZW50cnk6IGNvbmZpZyBsaXZlcyBoZXJlLCB3aXRoIG5vIHRhaWx3aW5kLmNvbmZpZy5qcyBvciBQb3N0Q1NTIHBsdWdpbi4KICogUmVtb3RlIGZvbnRzIGxvYWQgdGhyb3VnaCA8bGluaz4gdGFncyBpbiBzcmMvcm91dGVzL19fcm9vdC50c3guCiAqLwpAaW1wb3J0ICJ0YWlsd2luZGNzcyIgc291cmNlKG5vbmUpOwpAc291cmNlICIuLi9zcmMiOwpAaW1wb3J0ICJ0dy1hbmltYXRlLWNzcyI7CgpAY3VzdG9tLXZhcmlhbnQgZGFyayAoJjppcyguZGFyayAqKSk7CgpAdGhlbWUgaW5saW5lIHsKICAtLXJhZGl1cy1zbTogY2FsYyh2YXIoLS1yYWRpdXMpIC0gNHB4KTsKICAtLXJhZGl1cy1tZDogY2FsYyh2YXIoLS1yYWRpdXMpIC0gMnB4KTsKICAtLXJhZGl1cy1sZzogdmFyKC0tcmFkaXVzKTsKICAtLXJhZGl1cy14bDogY2FsYyh2YXIoLS1yYWRpdXMpICsgNHB4KTsKICAtLXJhZGl1cy0yeGw6IGNhbGModmFyKC0tcmFkaXVzKSArIDhweCk7CiAgLS1yYWRpdXMtM3hsOiBjYWxjKHZhcigtLXJhZGl1cykgKyAxMnB4KTsKICAtLXJhZGl1cy00eGw6IGNhbGModmFyKC0tcmFkaXVzKSArIDE2cHgpOwogIC0tZm9udC1kaXNwbGF5OiAiQnJpY29sYWdlIEdyb3Rlc3F1ZSIsIHVpLXNhbnMtc2VyaWYsIHN5c3RlbS11aSwgc2Fucy1zZXJpZjsKICAtLWZvbnQtc2FuczogIkludGVyIiwgdWktc2Fucy1zZXJpZiwgc3lzdGVtLXVpLCBzYW5zLXNlcmlmOwogIC0tY29sb3ItaGlnaGxpZ2h0OiB2YXIoLS1oaWdobGlnaHQpOwogIC0tY29sb3ItaGlnaGxpZ2h0LWZvcmVncm91bmQ6IHZhcigtLWhpZ2hsaWdodC1mb3JlZ3JvdW5kKTsKICAtLWNvbG9yLWJhY2tncm91bmQ6IHZhcigtLWJhY2tncm91bmQpOwogIC0tY29sb3ItZm9yZWdyb3VuZDogdmFyKC0tZm9yZWdyb3VuZCk7CiAgLS1jb2xvci1jYXJkOiB2YXIoLS1jYXJkKTsKICAtLWNvbG9yLWNhcmQtZm9yZWdyb3VuZDogdmFyKC0tY2FyZC1mb3JlZ3JvdW5kKTsKICAtLWNvbG9yLXBvcG92ZXI6IHZhcigtLXBvcG92ZXIpOwogIC0tY29sb3ItcG9wb3Zlci1mb3JlZ3JvdW5kOiB2YXIoLS1wb3BvdmVyLWZvcmVncm91bmQpOwogIC0tY29sb3ItcHJpbWFyeTogdmFyKC0tcHJpbWFyeSk7CiAgLS1jb2xvci1wcmltYXJ5LWZvcmVncm91bmQ6IHZhcigtLXByaW1hcnktZm9yZWdyb3VuZCk7CiAgLS1jb2xvci1zZWNvbmRhcnk6IHZhcigtLXNlY29uZGFyeSk7CiAgLS1jb2xvci1zZWNvbmRhcnktZm9yZWdyb3VuZDogdmFyKC0tc2Vjb25kYXJ5LWZvcmVncm91bmQpOwogIC0tY29sb3ItbXV0ZWQ6IHZhcigtLW11dGVkKTsKICAtLWNvbG9yLW11dGVkLWZvcmVncm91bmQ6IHZhcigtLW11dGVkLWZvcmVncm91bmQpOwogIC0tY29sb3ItYWNjZW50OiB2YXIoLS1hY2NlbnQpOwogIC0tY29sb3ItYWNjZW50LWZvcmVncm91bmQ6IHZhcigtLWFjY2VudC1mb3JlZ3JvdW5kKTsKICAtLWNvbG9yLXN1Y2Nlc3M6IHZhcigtLXN1Y2Nlc3MpOwogIC0tY29sb3Itc3VjY2Vzcy1mb3JlZ3JvdW5kOiB2YXIoLS1zdWNjZXNzLWZvcmVncm91bmQpOwogIC0tY29sb3Itd29yay1wbGFjZWhvbGRlcjogdmFyKC0td29yay1wbGFjZWhvbGRlcik7CiAgLS1jb2xvci1kZXN0cnVjdGl2ZTogdmFyKC0tZGVzdHJ1Y3RpdmUpOwogIC0tY29sb3ItZGVzdHJ1Y3RpdmUtZm9yZWdyb3VuZDogdmFyKC0tZGVzdHJ1Y3RpdmUtZm9yZWdyb3VuZCk7CiAgLS1jb2xvci1ib3JkZXI6IHZhcigtLWJvcmRlcik7CiAgLS1jb2xvci1pbnB1dDogdmFyKC0taW5wdXQpOwogIC0tY29sb3ItcmluZzogdmFyKC0tcmluZyk7CiAgLS1jb2xvci1yaW5nLW9mZnNldC1iYWNrZ3JvdW5kOiB2YXIoLS1iYWNrZ3JvdW5kKTsKICAtLWNvbG9yLWNoYXJ0LTE6IHZhcigtLWNoYXJ0LTEpOwogIC0tY29sb3ItY2hhcnQtMjogdmFyKC0tY2hhcnQtMik7CiAgLS1jb2xvci1jaGFydC0zOiB2YXIoLS1jaGFydC0zKTsKICAtLWNvbG9yLWNoYXJ0LTQ6IHZhcigtLWNoYXJ0LTQpOwogIC0tY29sb3ItY2hhcnQtNTogdmFyKC0tY2hhcnQtNSk7CiAgLS1jb2xvci1zaWRlYmFyOiB2YXIoLS1zaWRlYmFyKTsKICAtLWNvbG9yLXNpZGViYXItZm9yZWdyb3VuZDogdmFyKC0tc2lkZWJhci1mb3JlZ3JvdW5kKTsKICAtLWNvbG9yLXNpZGViYXItcHJpbWFyeTogdmFyKC0tc2lkZWJhci1wcmltYXJ5KTsKICAtLWNvbG9yLXNpZGViYXItcHJpbWFyeS1mb3JlZ3JvdW5kOiB2YXIoLS1zaWRlYmFyLXByaW1hcnktZm9yZWdyb3VuZCk7CiAgLS1jb2xvci1zaWRlYmFyLWFjY2VudDogdmFyKC0tc2lkZWJhci1hY2NlbnQpOwogIC0tY29sb3Itc2lkZWJhci1hY2NlbnQtZm9yZWdyb3VuZDogdmFyKC0tc2lkZWJhci1hY2NlbnQtZm9yZWdyb3VuZCk7CiAgLS1jb2xvci1zaWRlYmFyLWJvcmRlcjogdmFyKC0tc2lkZWJhci1ib3JkZXIpOwogIC0tY29sb3Itc2lkZWJhci1yaW5nOiB2YXIoLS1zaWRlYmFyLXJpbmcpOwp9Cgo6cm9vdCB7CiAgLS1yYWRpdXM6IDFyZW07CiAgLS1iYWNrZ3JvdW5kOiBva2xjaCgwLjk2MTcgMC4wMTIgNjcuNjgpOwogIC0tZm9yZWdyb3VuZDogb2tsY2goMC4yNDA4IDAuMDI3MyAzNTUuMTUpOwogIC0tY2FyZDogb2tsY2goMSAwIDApOwogIC0tY2FyZC1mb3JlZ3JvdW5kOiBva2xjaCgwLjI0MDggMC4wMjczIDM1NS4xNSk7CiAgLS1wb3BvdmVyOiBva2xjaCgxIDAgMCk7CiAgLS1wb3BvdmVyLWZvcmVncm91bmQ6IG9rbGNoKDAuMjQwOCAwLjAyNzMgMzU1LjE1KTsKICAtLXByaW1hcnk6IG9rbGNoKDAuNDUxNSAwLjE2MDUgMzU5Ljk5KTsKICAtLXByaW1hcnktZm9yZWdyb3VuZDogb2tsY2goMSAwIDApOwogIC0tc2Vjb25kYXJ5OiBva2xjaCgwLjkzNzIgMC4wMjc4IDM1OC4wMik7CiAgLS1zZWNvbmRhcnktZm9yZWdyb3VuZDogb2tsY2goMC4zODg0IDAuMTM3MyAxLjEzKTsKICAtLW11dGVkOiBva2xjaCgwLjk2MTcgMC4wMTIgNjcuNjgpOwogIC0tbXV0ZWQtZm9yZWdyb3VuZDogb2tsY2goMC40NzU1IDAuMDMzMyAzNDYuODkpOwogIC0tYWNjZW50OiBva2xjaCgwLjkzNzIgMC4wMjc4IDM1OC4wMik7CiAgLS1hY2NlbnQtZm9yZWdyb3VuZDogb2tsY2goMC4zODg0IDAuMTM3MyAxLjEzKTsKICAtLWhpZ2hsaWdodDogb2tsY2goMC43ODcxIDAuMTQ3MSA3My4wMik7CiAgLS1oaWdobGlnaHQtZm9yZWdyb3VuZDogb2tsY2goMC4yNDA4IDAuMDI3MyAzNTUuMTUpOwogIC0tc3VjY2Vzczogb2tsY2goMC45NDcyIDAuMDIwNyAxNTYuODEpOwogIC0tc3VjY2Vzcy1mb3JlZ3JvdW5kOiBva2xjaCgwLjQyMDkgMC4wOSAxNTIuMjMpOwogIC0td29yay1wbGFjZWhvbGRlcjogb2tsY2goMC44OTIxIDAuMDI0OSA1LjE1KTsKICAtLWRlc3RydWN0aXZlOiBva2xjaCgwLjU3NyAwLjI0NSAyNy4zMjUpOwogIC0tZGVzdHJ1Y3RpdmUtZm9yZWdyb3VuZDogb2tsY2goMSAwIDApOwogIC0tYm9yZGVyOiBva2xjaCgwLjkwMTYgMC4wMjE2IDY1LjMpOwogIC0taW5wdXQ6IG9rbGNoKDAuODQzMiAwLjAyNjIgNTkuODUpOwogIC0tcmluZzogb2tsY2goMC40NTE1IDAuMTYwNSAzNTkuOTkpOwogIC0tY2hhcnQtMTogb2tsY2goMC40NTE1IDAuMTYwNSAzNTkuOTkpOwogIC0tY2hhcnQtMjogb2tsY2goMC43ODcxIDAuMTQ3MSA3My4wMik7CiAgLS1jaGFydC0zOiBva2xjaCgwLjQyMDkgMC4wOSAxNTIuMjMpOwogIC0tY2hhcnQtNDogb2tsY2goMC42IDAuMTE4IDE4NC43MDQpOwogIC0tY2hhcnQtNTogb2tsY2goMC43NjkgMC4xODggNzAuMDgpOwogIC0tc2lkZWJhcjogb2tsY2goMSAwIDApOwogIC0tc2lkZWJhci1mb3JlZ3JvdW5kOiBva2xjaCgwLjI0MDggMC4wMjczIDM1NS4xNSk7CiAgLS1zaWRlYmFyLXByaW1hcnk6IG9rbGNoKDAuNDUxNSAwLjE2MDUgMzU5Ljk5KTsKICAtLXNpZGViYXItcHJpbWFyeS1mb3JlZ3JvdW5kOiBva2xjaCgxIDAgMCk7CiAgLS1zaWRlYmFyLWFjY2VudDogb2tsY2goMC45MzcyIDAuMDI3OCAzNTguMDIpOwogIC0tc2lkZWJhci1hY2NlbnQtZm9yZWdyb3VuZDogb2tsY2goMC4zODg0IDAuMTM3MyAxLjEzKTsKICAtLXNpZGViYXItYm9yZGVyOiBva2xjaCgwLjkwMTYgMC4wMjE2IDY1LjMpOwogIC0tc2lkZWJhci1yaW5nOiBva2xjaCgwLjQ1MTUgMC4xNjA1IDM1OS45OSk7Cn0KCi5kYXJrIHsKICBjb2xvci1zY2hlbWU6IGRhcms7CiAgLS1iYWNrZ3JvdW5kOiBva2xjaCgwLjIgMC4wMjUgMzU1KTsKICAtLWZvcmVncm91bmQ6IG9rbGNoKDAuOTYgMC4wMTIgNjcuNjgpOwogIC0tY2FyZDogb2tsY2goMC4yNSAwLjAzIDM1NSk7CiAgLS1jYXJkLWZvcmVncm91bmQ6IG9rbGNoKDAuOTYgMC4wMTIgNjcuNjgpOwogIC0tcG9wb3Zlcjogb2tsY2goMC4yNSAwLjAzIDM1NSk7CiAgLS1wb3BvdmVyLWZvcmVncm91bmQ6IG9rbGNoKDAuOTYgMC4wMTIgNjcuNjgpOwogIC0tcHJpbWFyeTogb2tsY2goMC43OCAwLjEyIDM1OCk7CiAgLS1wcmltYXJ5LWZvcmVncm91bmQ6IG9rbGNoKDAuMjQgMC4wMyAzNTUpOwogIC0tc2Vjb25kYXJ5OiBva2xjaCgwLjMyIDAuMDQ1IDM1OCk7CiAgLS1zZWNvbmRhcnktZm9yZWdyb3VuZDogb2tsY2goMC45IDAuMDYgMzU4KTsKICAtLW11dGVkOiBva2xjaCgwLjI5IDAuMDMgMzU1KTsKICAtLW11dGVkLWZvcmVncm91bmQ6IG9rbGNoKDAuNzggMC4wMjUgMzUwKTsKICAtLWFjY2VudDogb2tsY2goMC4zMiAwLjA0NSAzNTgpOwogIC0tYWNjZW50LWZvcmVncm91bmQ6IG9rbGNoKDAuOSAwLjA2IDM1OCk7CiAgLS1ib3JkZXI6IG9rbGNoKDAuNCAwLjAzIDM1NSk7CiAgLS1pbnB1dDogb2tsY2goMC40NiAwLjAzIDM1NSk7CiAgLS1yaW5nOiBva2xjaCgwLjc4IDAuMTIgMzU4KTsKfQoKQGxheWVyIGJhc2UgewogICogeyBib3JkZXItY29sb3I6IHZhcigtLWNvbG9yLWJvcmRlcik7IH0KICBoMSwgaDIsIGgzIHsgZm9udC1mYW1pbHk6IHZhcigtLWZvbnQtZGlzcGxheSk7IGxldHRlci1zcGFjaW5nOiAtMC4wMmVtOyB9CiAgYm9keSB7CiAgICBmb250LWZhbWlseTogdmFyKC0tZm9udC1zYW5zKTsKICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWNvbG9yLWJhY2tncm91bmQpOwogICAgY29sb3I6IHZhcigtLWNvbG9yLWZvcmVncm91bmQpOwogIH0KfQoKYTpmb2N1cy12aXNpYmxlLApidXR0b246Zm9jdXMtdmlzaWJsZSwKaW5wdXQ6Zm9jdXMtdmlzaWJsZSwKc2VsZWN0OmZvY3VzLXZpc2libGUsCnRleHRhcmVhOmZvY3VzLXZpc2libGUsClt0YWJpbmRleF06Zm9jdXMtdmlzaWJsZSB7CiAgb3V0bGluZTogM3B4IHNvbGlkIHZhcigtLXByaW1hcnkpOwogIG91dGxpbmUtb2Zmc2V0OiAzcHg7Cn0K
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * Remote fonts load through <link> tags in src/routes/__root.tsx.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-highlight: var(--highlight);
+  --color-highlight-foreground: var(--highlight-foreground);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-work-placeholder: var(--work-placeholder);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 1rem;
+  --background: oklch(0.9617 0.012 67.68);
+  --foreground: oklch(0.2408 0.0273 355.15);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.2408 0.0273 355.15);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.2408 0.0273 355.15);
+  --primary: oklch(0.4515 0.1605 359.99);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.9372 0.0278 358.02);
+  --secondary-foreground: oklch(0.3884 0.1373 1.13);
+  --muted: oklch(0.9617 0.012 67.68);
+  --muted-foreground: oklch(0.4755 0.0333 346.89);
+  --accent: oklch(0.9372 0.0278 358.02);
+  --accent-foreground: oklch(0.3884 0.1373 1.13);
+  --highlight: oklch(0.7871 0.1471 73.02);
+  --highlight-foreground: oklch(0.2408 0.0273 355.15);
+  --success: oklch(0.9472 0.0207 156.81);
+  --success-foreground: oklch(0.4209 0.09 152.23);
+  --work-placeholder: oklch(0.8921 0.0249 5.15);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.9016 0.0216 65.3);
+  --input: oklch(0.8432 0.0262 59.85);
+  --ring: oklch(0.4515 0.1605 359.99);
+  --chart-1: oklch(0.4515 0.1605 359.99);
+  --chart-2: oklch(0.7871 0.1471 73.02);
+  --chart-3: oklch(0.4209 0.09 152.23);
+  --chart-4: oklch(0.6 0.118 184.704);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.2408 0.0273 355.15);
+  --sidebar-primary: oklch(0.4515 0.1605 359.99);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.9372 0.0278 358.02);
+  --sidebar-accent-foreground: oklch(0.3884 0.1373 1.13);
+  --sidebar-border: oklch(0.9016 0.0216 65.3);
+  --sidebar-ring: oklch(0.4515 0.1605 359.99);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.2 0.025 355);
+  --foreground: oklch(0.96 0.012 67.68);
+  --card: oklch(0.25 0.03 355);
+  --card-foreground: oklch(0.96 0.012 67.68);
+  --popover: oklch(0.25 0.03 355);
+  --popover-foreground: oklch(0.96 0.012 67.68);
+  --primary: oklch(0.78 0.12 358);
+  --primary-foreground: oklch(0.24 0.03 355);
+  --secondary: oklch(0.32 0.045 358);
+  --secondary-foreground: oklch(0.9 0.06 358);
+  --muted: oklch(0.29 0.03 355);
+  --muted-foreground: oklch(0.78 0.025 350);
+  --accent: oklch(0.32 0.045 358);
+  --accent-foreground: oklch(0.9 0.06 358);
+  --border: oklch(0.4 0.03 355);
+  --input: oklch(0.46 0.03 355);
+  --ring: oklch(0.78 0.12 358);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; }
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}

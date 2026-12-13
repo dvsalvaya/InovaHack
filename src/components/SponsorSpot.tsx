@@ -1,1 +1,25 @@
-aW1wb3J0IHsgU3RvcmUgfSBmcm9tICJsdWNpZGUtcmVhY3QiOwoKY29uc3QgbWVzc2FnZXMgPSB7CiAgc2VydmljZXM6IHsgdGl0bGU6ICJTdWEgbWFyY2EgdGFtYsOpbSBmYXogcGFydGUgZG8gYmFpcnJvIiwgZGVzY3JpcHRpb246ICJVbSBlc3Bhw6dvIHBhcmEgbmVnw7NjaW9zIGxvY2FpcyBjaGVnYXJlbSBhIHF1ZW0gcHJvY3VyYSBzZXJ2acOnb3MgcG9yIGFxdWkuIiB9LAogIGZlZWQ6IHsgdGl0bGU6ICJRdWVtIGZheiBhY29udGVjZXIgbWVyZWNlIGJvbnMgcGFyY2Vpcm9zIiwgZGVzY3JpcHRpb246ICJVbSBlc3Bhw6dvIHBhcmEgbG9qYXMgZGUgbWF0ZXJpYWlzIGUgbWFyY2FzIHF1ZSBhcG9pYW0gbyB0cmFiYWxobyBkb3MgcHJvZmlzc2lvbmFpcy4iIH0sCiAgY29tbXVuaXR5OiB7IHRpdGxlOiAiQXBvaWUgcXVlbSBjb21wYXJ0aWxoYSBjb25oZWNpbWVudG8iLCBkZXNjcmlwdGlvbjogIlVtIGVzcGHDp28gcGFyYSBwYXJjZWlyb3MgcXVlIHF1ZXJlbSBmb3J0YWxlY2VyIG9zIHByb2Zpc3Npb25haXMgZG8gYmFpcnJvLiIgfSwKICBlZHVjYXRpb246IHsgdGl0bGU6ICJJbnZpc3RhIGVtIHF1ZW0gZXN0w6EgY3Jlc2NlbmRvIiwgZGVzY3JpcHRpb246ICJVbSBlc3Bhw6dvIHBhcmEgbWFyY2FzIHF1ZSBhcG9pYW0gbyBkZXNlbnZvbHZpbWVudG8gZG9zIHBlcXVlbm9zIG5lZ8OzY2lvcy4iIH0sCn07CgpleHBvcnQgZnVuY3Rpb24gU3BvbnNvclNwb3QoeyBwbGFjZW1lbnQgfTogeyBwbGFjZW1lbnQ6IGtleW9mIHR5cGVvZiBtZXNzYWdlcyB9KSB7CiAgY29uc3QgbWVzc2FnZSA9IG1lc3NhZ2VzW3BsYWNlbWVudF07CiAgcmV0dXJuICgKICAgIDxhcnRpY2xlIGFyaWEtbGFiZWw9IkVzcGHDp28gcHVibGljaXTDoXJpbyBkZSBkZW1vbnN0cmHDp8OjbyIgY2xhc3NOYW1lPSJoLWZ1bGwgcm91bmRlZC0yeGwgYm9yZGVyIGJnLWNhcmQgcC01IHNoYWRvdy1zbSBzbTpwLTciPgogICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAteC0zIGdhcC15LTEgdGV4dC1bMTFweF0gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj4KICAgICAgICA8c3BhbiBjbGFzc05hbWU9InJvdW5kZWQtZnVsbCBiZy1zZWNvbmRhcnkgcHgtMyBweS0xIGZvbnQtc2VtaWJvbGQgdGV4dC1wcmltYXJ5Ij5QdWJsaWNpZGFkZTwvc3Bhbj4KICAgICAgICA8c3Bhbj5EZW1vbnN0cmHDp8Ojbzwvc3Bhbj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC0zIGdyaWQgZ3JpZC1jb2xzLVthdXRvX21pbm1heCgwLDFmcildIGl0ZW1zLXN0YXJ0IGdhcC0zIj4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0icm91bmRlZC14bCBiZy1zZWNvbmRhcnkgcC0yLjUgdGV4dC1wcmltYXJ5Ij48U3RvcmUgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzTmFtZT0ic2l6ZS01IiAvPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtaW4tdy0wIj48aDMgY2xhc3NOYW1lPSJ0ZXh0LWxnIGZvbnQtYm9sZCI+e21lc3NhZ2UudGl0bGV9PC9oMz48cCBjbGFzc05hbWU9Im10LTIgdGV4dC1zbSBsZWFkaW5nLXJlbGF4ZWQgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57bWVzc2FnZS5kZXNjcmlwdGlvbn08L3A+PC9kaXY+CiAgICAgIDwvZGl2PgogICAgICA8cCBjbGFzc05hbWU9Im10LTQgYm9yZGVyLXQgcHQtMyB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+UHLDqXZpYSDCtyBSZWRlIGRlIGFuw7puY2lvcyBuw6NvIGF0aXZhZGE8L3A+CiAgICA8L2FydGljbGU+CiAgKTsKfQ==
+import { Store } from "lucide-react";
+
+const messages = {
+  services: { title: "Sua marca também faz parte do bairro", description: "Um espaço para negócios locais chegarem a quem procura serviços por aqui." },
+  feed: { title: "Quem faz acontecer merece bons parceiros", description: "Um espaço para lojas de materiais e marcas que apoiam o trabalho dos profissionais." },
+  community: { title: "Apoie quem compartilha conhecimento", description: "Um espaço para parceiros que querem fortalecer os profissionais do bairro." },
+  education: { title: "Invista em quem está crescendo", description: "Um espaço para marcas que apoiam o desenvolvimento dos pequenos negócios." },
+};
+
+export function SponsorSpot({ placement }: { placement: keyof typeof messages }) {
+  const message = messages[placement];
+  return (
+    <article aria-label="Espaço publicitário de demonstração" className="h-full rounded-2xl border bg-card p-5 shadow-sm sm:p-7">
+      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
+        <span className="rounded-full bg-secondary px-3 py-1 font-semibold text-primary">Publicidade</span>
+        <span>Demonstração</span>
+      </div>
+      <div className="mt-3 grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3">
+        <div className="rounded-xl bg-secondary p-2.5 text-primary"><Store aria-hidden="true" className="size-5" /></div>
+        <div className="min-w-0"><h3 className="text-lg font-bold">{message.title}</h3><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{message.description}</p></div>
+      </div>
+      <p className="mt-4 border-t pt-3 text-xs text-muted-foreground">Prévia · Rede de anúncios não ativada</p>
+    </article>
+  );
+}

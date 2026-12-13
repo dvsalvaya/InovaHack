@@ -1,1 +1,74 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IExpbmssIHVzZU5hdmlnYXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHVzZU11dGF0aW9uLCB1c2VRdWVyeUNsaWVudCB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1xdWVyeSI7CmltcG9ydCB7IHRvYXN0IH0gZnJvbSAic29ubmVyIjsKaW1wb3J0IHsgc3VwYWJhc2UgfSBmcm9tICJAL2ludGVncmF0aW9ucy9zdXBhYmFzZS9jbGllbnQiOwppbXBvcnQgeyB0b3BpY1NjaGVtYSwgcmVwbHlTY2hlbWEgfSBmcm9tICJAL2xpYi9jb21tdW5pdHkiOwppbXBvcnQgeyBCdXR0b24gfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKaW1wb3J0IHsgSW5wdXQgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvaW5wdXQiOwppbXBvcnQgeyBUZXh0YXJlYSB9IGZyb20gIkAvY29tcG9uZW50cy91aS90ZXh0YXJlYSI7CmltcG9ydCB7IExhYmVsIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2xhYmVsIjsKaW1wb3J0IHsgQWxlcnREaWFsb2csIEFsZXJ0RGlhbG9nVHJpZ2dlciwgQWxlcnREaWFsb2dDb250ZW50LCBBbGVydERpYWxvZ0hlYWRlciwgQWxlcnREaWFsb2dUaXRsZSwgQWxlcnREaWFsb2dEZXNjcmlwdGlvbiwgQWxlcnREaWFsb2dGb290ZXIsIEFsZXJ0RGlhbG9nQ2FuY2VsLCBBbGVydERpYWxvZ0FjdGlvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9hbGVydC1kaWFsb2ciOwoKZXhwb3J0IGZ1bmN0aW9uIENvbW11bml0eUZvcm0oeyB0b3BpY0lkIH06IHsgdG9waWNJZD86IHN0cmluZyB9KSB7CiAgY29uc3QgW3RpdGxlLCBzZXRUaXRsZV0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2FyZWEsIHNldEFyZWFdID0gdXNlU3RhdGUoIiIpOwogIGNvbnN0IFtib2R5LCBzZXRCb2R5XSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBxYyA9IHVzZVF1ZXJ5Q2xpZW50KCk7CiAgY29uc3QgbmF2aWdhdGUgPSB1c2VOYXZpZ2F0ZSgpOwogIGNvbnN0IHB1Ymxpc2ggPSB1c2VNdXRhdGlvbih7CiAgICBtdXRhdGlvbkZuOiBhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IHsgZGF0YTogeyB1c2VyIH0sIGVycm9yOiBhdXRoRXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlLmF1dGguZ2V0VXNlcigpOwogICAgICBpZiAoYXV0aEVycm9yIHx8ICF1c2VyKSB0aHJvdyBuZXcgRXJyb3IoIkVudHJlIG5hIHN1YSBjb250YSBwYXJhIHBhcnRpY2lwYXIuIik7CiAgICAgIGlmICh0b3BpY0lkKSB7CiAgICAgICAgY29uc3QgcGFyc2VkID0gcmVwbHlTY2hlbWEuc2FmZVBhcnNlKGJvZHkpOwogICAgICAgIGlmICghcGFyc2VkLnN1Y2Nlc3MpIHRocm93IG5ldyBFcnJvcihwYXJzZWQuZXJyb3IuaXNzdWVzWzBdPy5tZXNzYWdlID8/ICJSZXNwb3N0YSBpbnbDoWxpZGEuIik7CiAgICAgICAgY29uc3QgeyBlcnJvciB9ID0gYXdhaXQgc3VwYWJhc2UuZnJvbSgiY29tbXVuaXR5X3JlcGxpZXMiKS5pbnNlcnQoeyBhdXRob3JfaWQ6IHVzZXIuaWQsIHRvcGljX2lkOiB0b3BpY0lkLCBib2R5OiBwYXJzZWQuZGF0YSB9KTsKICAgICAgICBpZiAoZXJyb3IpIHRocm93IG5ldyBFcnJvcigiTsOjbyBmb2kgcG9zc8OtdmVsIGVudmlhciBzdWEgcmVzcG9zdGEuIFRlbnRlIG5vdmFtZW50ZS4iKTsKICAgICAgICByZXR1cm4gdG9waWNJZDsKICAgICAgfQogICAgICBjb25zdCBwYXJzZWQgPSB0b3BpY1NjaGVtYS5zYWZlUGFyc2UoeyB0aXRsZSwgYXJlYSwgYm9keSB9KTsKICAgICAgaWYgKCFwYXJzZWQuc3VjY2VzcykgdGhyb3cgbmV3IEVycm9yKHBhcnNlZC5lcnJvci5pc3N1ZXNbMF0/Lm1lc3NhZ2UgPz8gIkNvbmZpcmEgb3MgY2FtcG9zLiIpOwogICAgICBjb25zdCB7IGRhdGEsIGVycm9yIH0gPSBhd2FpdCBzdXBhYmFzZS5mcm9tKCJjb21tdW5pdHlfdG9waWNzIikuaW5zZXJ0KHsgLi4ucGFyc2VkLmRhdGEsIGF1dGhvcl9pZDogdXNlci5pZCB9KS5zZWxlY3QoImlkIikuc2luZ2xlKCk7CiAgICAgIGlmIChlcnJvcikgdGhyb3cgbmV3IEVycm9yKCJOw6NvIGZvaSBwb3Nzw612ZWwgcHVibGljYXIgc3VhIGNvbnZlcnNhLiBUZW50ZSBub3ZhbWVudGUuIik7CiAgICAgIHJldHVybiBkYXRhLmlkOwogICAgfSwKICAgIG9uU3VjY2VzczogYXN5bmMgKGlkKSA9PiB7CiAgICAgIHNldEJvZHkoIiIpOyBzZXRUaXRsZSgiIik7IHNldEFyZWEoIiIpOwogICAgICB0b2FzdC5zdWNjZXNzKHRvcGljSWQgPyAiUmVzcG9zdGEgZW52aWFkYSEiIDogIkNvbnZlcnNhIHB1YmxpY2FkYSEiKTsKICAgICAgYXdhaXQgcWMuaW52YWxpZGF0ZVF1ZXJpZXMoeyBxdWVyeUtleTogWyJjb21tdW5pdHkiXSB9KTsKICAgICAgaWYgKCF0b3BpY0lkKSBhd2FpdCBuYXZpZ2F0ZSh7IHRvOiAiL2NvbXVuaWRhZGUvJGlkIiwgcGFyYW1zOiB7IGlkIH0gfSk7CiAgICB9LAogICAgb25FcnJvcjogKGVycm9yKSA9PiB0b2FzdC5lcnJvcihlcnJvci5tZXNzYWdlKSwKICB9KTsKICByZXR1cm4gPGZvcm0gY2xhc3NOYW1lPSJzcGFjZS15LTQiIG9uU3VibWl0PXsoZSkgPT4geyBlLnByZXZlbnREZWZhdWx0KCk7IHB1Ymxpc2gubXV0YXRlKCk7IH19PgogICAgeyF0b3BpY0lkICYmIDw+PGRpdiBjbGFzc05hbWU9InNwYWNlLXktMiI+PExhYmVsIGh0bWxGb3I9InRvcGljLXRpdGxlIj5Uw610dWxvIGRhIGNvbnZlcnNhPC9MYWJlbD48SW5wdXQgaWQ9InRvcGljLXRpdGxlIiBwbGFjZWhvbGRlcj0iUXVhbCDDqSBhIHN1YSBkw7p2aWRhPyIgdmFsdWU9e3RpdGxlfSBvbkNoYW5nZT17KGUpID0+IHNldFRpdGxlKGUudGFyZ2V0LnZhbHVlKX0gbWluTGVuZ3RoPXs1fSBtYXhMZW5ndGg9ezEyMH0gcmVxdWlyZWQgLz48L2Rpdj48ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0yIj48TGFiZWwgaHRtbEZvcj0idG9waWMtYXJlYSI+w4FyZWEgZGUgYXR1YcOnw6NvPC9MYWJlbD48SW5wdXQgaWQ9InRvcGljLWFyZWEiIHBsYWNlaG9sZGVyPSJFeC46IG1hbmljdXJlLCBjYWJlbG8sIHZlbmRhcyIgdmFsdWU9e2FyZWF9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0QXJlYShlLnRhcmdldC52YWx1ZSl9IG1pbkxlbmd0aD17Mn0gbWF4TGVuZ3RoPXs2MH0gcmVxdWlyZWQgLz48L2Rpdj48Lz59CiAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0yIj48TGFiZWwgaHRtbEZvcj17dG9waWNJZCA/ICJyZXBseS1ib2R5IiA6ICJ0b3BpYy1ib2R5In0+e3RvcGljSWQgPyAiU3VhIHJlc3Bvc3RhIiA6ICJDb250ZSBzdWEgZMO6dmlkYSBvdSBpZGVpYSJ9PC9MYWJlbD48VGV4dGFyZWEgaWQ9e3RvcGljSWQgPyAicmVwbHktYm9keSIgOiAidG9waWMtYm9keSJ9IHZhbHVlPXtib2R5fSBvbkNoYW5nZT17KGUpID0+IHNldEJvZHkoZS50YXJnZXQudmFsdWUpfSBwbGFjZWhvbGRlcj17dG9waWNJZCA/ICJDb21wYXJ0aWxoZSBvIHF1ZSB2b2PDqiBhcHJlbmRldSBuYSBwcsOhdGljYeKApiIgOiAiRMOqIHVtIHBvdWNvIGRlIGNvbnRleHRvIHBhcmEgYSBjb211bmlkYWRlIGFqdWRhcuKApiJ9IG1pbkxlbmd0aD17dG9waWNJZCA/IDIgOiAxMH0gbWF4TGVuZ3RoPXszMDAwfSByb3dzPXs1fSByZXF1aXJlZCAvPjxwIGNsYXNzTmFtZT0idGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQiPkF0w6kgMy4wMDAgY2FyYWN0ZXJlcy4gTsOjbyBjb21wYXJ0aWxoZSBkYWRvcyBwZXNzb2FpcyBvdSBkZSBjbGllbnRlcy48L3A+PC9kaXY+CiAgICA8QnV0dG9uIHR5cGU9InN1Ym1pdCIgZGlzYWJsZWQ9e3B1Ymxpc2guaXNQZW5kaW5nfSBjbGFzc05hbWU9InJvdW5kZWQtZnVsbCI+e3B1Ymxpc2guaXNQZW5kaW5nID8gIkVudmlhbmRv4oCmIiA6IHRvcGljSWQgPyAiRW52aWFyIHJlc3Bvc3RhIiA6ICJQdWJsaWNhciBjb252ZXJzYSJ9PC9CdXR0b24+CiAgPC9mb3JtPjsKfQoKZXhwb3J0IGZ1bmN0aW9uIENvbW11bml0eUxvZ2luKHsgcmVwbHkgPSBmYWxzZSB9OiB7IHJlcGx5PzogYm9vbGVhbiB9KSB7CiAgcmV0dXJuIDxkaXYgY2xhc3NOYW1lPSJyb3VuZGVkLTJ4bCBib3JkZXIgYmctY2FyZCBwLTUiPjxoMiBjbGFzc05hbWU9InRleHQteGwgZm9udC1ib2xkIj57cmVwbHkgPyAiU3VhIGV4cGVyacOqbmNpYSBwb2RlIGFqdWRhciIgOiAiVmFtb3MgYXByZW5kZXIganVudG9zPyJ9PC9oMj48cCBjbGFzc05hbWU9Im10LTIgdGV4dC1zbSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPkVudHJlIHBhcmEgcGVkaXIgYWp1ZGEsIGNvbXBhcnRpbGhhciBpZGVpYXMgZSByZXNwb25kZXIgw6BzIGTDunZpZGFzIGRhIGNvbXVuaWRhZGUuPC9wPjxCdXR0b24gYXNDaGlsZCBjbGFzc05hbWU9Im10LTQgcm91bmRlZC1mdWxsIj48TGluayB0bz0iL2VudHJhciI+RW50cmFyIHBhcmEgcGFydGljaXBhcjwvTGluaz48L0J1dHRvbj48L2Rpdj47Cn0KCmV4cG9ydCBmdW5jdGlvbiBEZWxldGVDb21tdW5pdHlNZXNzYWdlKHsgaWQsIHRvcGljID0gZmFsc2UgfTogeyBpZDogc3RyaW5nOyB0b3BpYz86IGJvb2xlYW4gfSkgewogIGNvbnN0IHFjID0gdXNlUXVlcnlDbGllbnQoKTsKICBjb25zdCBuYXZpZ2F0ZSA9IHVzZU5hdmlnYXRlKCk7CiAgY29uc3QgcmVtb3ZlID0gdXNlTXV0YXRpb24oewogICAgbXV0YXRpb25GbjogYXN5bmMgKCkgPT4gewogICAgICBjb25zdCB7IGRhdGEsIGVycm9yIH0gPSBhd2FpdCBzdXBhYmFzZS5mcm9tKHRvcGljID8gImNvbW11bml0eV90b3BpY3MiIDogImNvbW11bml0eV9yZXBsaWVzIikuZGVsZXRlKCkuZXEoImlkIiwgaWQpLnNlbGVjdCgiaWQiKTsKICAgICAgaWYgKGVycm9yIHx8ICFkYXRhPy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcigiTsOjbyBmb2kgcG9zc8OtdmVsIGV4Y2x1aXIgYSBtZW5zYWdlbS4iKTsKICAgIH0sCiAgICBvblN1Y2Nlc3M6IGFzeW5jICgpID0+IHsKICAgICAgdG9hc3Quc3VjY2VzcygiTWVuc2FnZW0gZXhjbHXDrWRhLiIpOwogICAgICBpZiAodG9waWMpIGF3YWl0IG5hdmlnYXRlKHsgdG86ICIvY29tdW5pZGFkZSIgfSk7CiAgICAgIGF3YWl0IHFjLmludmFsaWRhdGVRdWVyaWVzKHsgcXVlcnlLZXk6IFsiY29tbXVuaXR5Il0gfSk7CiAgICB9LAogICAgb25FcnJvcjogKGVycm9yKSA9PiB0b2FzdC5lcnJvcihlcnJvci5tZXNzYWdlKSwKICB9KTsKICByZXR1cm4gPEFsZXJ0RGlhbG9nPjxBbGVydERpYWxvZ1RyaWdnZXIgYXNDaGlsZD48QnV0dG9uIHNpemU9InNtIiB2YXJpYW50PSJnaG9zdCIgZGlzYWJsZWQ9e3JlbW92ZS5pc1BlbmRpbmd9Pnt0b3BpYyA/ICJFeGNsdWlyIGNvbnZlcnNhIiA6ICJFeGNsdWlyIHJlc3Bvc3RhIn08L0J1dHRvbj48L0FsZXJ0RGlhbG9nVHJpZ2dlcj48QWxlcnREaWFsb2dDb250ZW50PjxBbGVydERpYWxvZ0hlYWRlcj48QWxlcnREaWFsb2dUaXRsZT57dG9waWMgPyAiRXhjbHVpciBlc3RhIGNvbnZlcnNhPyIgOiAiRXhjbHVpciBlc3RhIHJlc3Bvc3RhPyJ9PC9BbGVydERpYWxvZ1RpdGxlPjxBbGVydERpYWxvZ0Rlc2NyaXB0aW9uPnt0b3BpYyA/ICJBIGNvbnZlcnNhIGUgdG9kYXMgYXMgcmVzcG9zdGFzIHNlcsOjbyByZW1vdmlkYXMuIEVzc2EgYcOnw6NvIG7Do28gcG9kZSBzZXIgZGVzZmVpdGEuIiA6ICJTdWEgcmVzcG9zdGEgc2Vyw6EgcmVtb3ZpZGEuIEVzc2EgYcOnw6NvIG7Do28gcG9kZSBzZXIgZGVzZmVpdGEuIn08L0FsZXJ0RGlhbG9nRGVzY3JpcHRpb24+PC9BbGVydERpYWxvZ0hlYWRlcj48QWxlcnREaWFsb2dGb290ZXI+PEFsZXJ0RGlhbG9nQ2FuY2VsPkNhbmNlbGFyPC9BbGVydERpYWxvZ0NhbmNlbD48QWxlcnREaWFsb2dBY3Rpb24gb25DbGljaz17KCkgPT4gcmVtb3ZlLm11dGF0ZSgpfT5Db25maXJtYXIgZXhjbHVzw6NvPC9BbGVydERpYWxvZ0FjdGlvbj48L0FsZXJ0RGlhbG9nRm9vdGVyPjwvQWxlcnREaWFsb2dDb250ZW50PjwvQWxlcnREaWFsb2c+Owp9Cg==
+import { demoMode } from "@/lib/demo-mode";
+import { useState } from "react";
+import { Link, useNavigate, useLocation } from "@tanstack/react-router";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { toast } from "sonner";
+import { supabase } from "@/integrations/supabase/client";
+import { topicSchema, replySchema } from "@/lib/community";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
+import { AlertDialog, AlertDialogTrigger, AlertDialogContent, AlertDialogHeader, AlertDialogTitle, AlertDialogDescription, AlertDialogFooter, AlertDialogCancel, AlertDialogAction } from "@/components/ui/alert-dialog";
+
+export function CommunityForm({ topicId }: { topicId?: string }) {
+  const [title, setTitle] = useState("");
+  const [area, setArea] = useState("");
+  const [body, setBody] = useState("");
+  const qc = useQueryClient();
+  const navigate = useNavigate();
+  const publish = useMutation({
+    mutationFn: async () => {
+      const { data: { user }, error: authError } = await supabase.auth.getUser();
+      if (authError || !user) throw new Error("Entre na sua conta para participar.");
+      if (topicId) {
+        const parsed = replySchema.safeParse(body);
+        if (!parsed.success) throw new Error(parsed.error.issues[0]?.message ?? "Resposta inválida.");
+        const { error } = await supabase.from("community_replies").insert({ author_id: user.id, topic_id: topicId, body: parsed.data });
+        if (error) throw new Error("Não foi possível enviar sua resposta. Tente novamente.");
+        return topicId;
+      }
+      const parsed = topicSchema.safeParse({ title, area, body });
+      if (!parsed.success) throw new Error(parsed.error.issues[0]?.message ?? "Confira os campos.");
+      const { data, error } = await supabase.from("community_topics").insert({ ...parsed.data, author_id: user.id }).select("id").single();
+      if (error) throw new Error("Não foi possível publicar sua conversa. Tente novamente.");
+      return data.id;
+    },
+    onSuccess: async (id) => {
+      setBody(""); setTitle(""); setArea("");
+      toast.success(topicId ? "Resposta enviada!" : "Conversa publicada!");
+      await qc.invalidateQueries({ queryKey: ["community"] });
+      if (!topicId) await navigate({ to: "/comunidade/$id", params: { id } });
+    },
+    onError: (error) => toast.error(error.message),
+  });
+  return <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); publish.mutate(); }}>
+    {!topicId && <><div className="space-y-2"><Label htmlFor="topic-title">Título da conversa</Label><Input id="topic-title" placeholder="Qual é a sua dúvida?" value={title} onChange={(e) => setTitle(e.target.value)} minLength={5} maxLength={120} required /></div><div className="space-y-2"><Label htmlFor="topic-area">Área de atuação</Label><Input id="topic-area" placeholder="Ex.: manicure, cabelo, vendas" value={area} onChange={(e) => setArea(e.target.value)} minLength={2} maxLength={60} required /></div></>}
+    <div className="space-y-2"><Label htmlFor={topicId ? "reply-body" : "topic-body"}>{topicId ? "Sua resposta" : "Conte sua dúvida ou ideia"}</Label><Textarea id={topicId ? "reply-body" : "topic-body"} value={body} onChange={(e) => setBody(e.target.value)} placeholder={topicId ? "Compartilhe o que você aprendeu na prática…" : "Dê um pouco de contexto para a comunidade ajudar…"} minLength={topicId ? 2 : 10} maxLength={3000} rows={5} required /><p className="text-xs text-muted-foreground">Até 3.000 caracteres. Não compartilhe dados pessoais ou de clientes.</p></div>
+    <Button type="submit" disabled={publish.isPending} className="rounded-full">{publish.isPending ? "Enviando…" : topicId ? "Enviar resposta" : "Publicar conversa"}</Button>
+  </form>;
+}
+
+export function CommunityLogin({ reply = false }: { reply?: boolean }) {
+  const path = useLocation({ select: location => location.pathname });
+  if (demoMode) return <p className="text-sm text-muted-foreground">Conversa fictícia de demonstração. A publicação exige uma conta conectada.</p>;
+  return <div className="rounded-2xl border bg-card p-5"><h2 className="text-xl font-bold">{reply ? "Sua experiência pode ajudar" : "Vamos aprender juntos?"}</h2><p className="mt-2 text-sm text-muted-foreground">Entre para pedir ajuda, compartilhar ideias e responder às dúvidas da comunidade.</p><Button asChild className="mt-4 rounded-full"><Link to="/entrar" search={{ voltar: path }}>Entrar para participar</Link></Button></div>;
+}
+
+export function DeleteCommunityMessage({ id, topic = false }: { id: string; topic?: boolean }) {
+  const qc = useQueryClient();
+  const navigate = useNavigate();
+  const remove = useMutation({
+    mutationFn: async () => {
+      const { data, error } = await supabase.from(topic ? "community_topics" : "community_replies").delete().eq("id", id).select("id");
+      if (error || !data?.length) throw new Error("Não foi possível excluir a mensagem.");
+    },
+    onSuccess: async () => {
+      toast.success("Mensagem excluída.");
+      if (topic) await navigate({ to: "/comunidade" });
+      await qc.invalidateQueries({ queryKey: ["community"] });
+    },
+    onError: (error) => toast.error(error.message),
+  });
+  return <AlertDialog><AlertDialogTrigger asChild><Button size="sm" variant="ghost" disabled={remove.isPending}>{topic ? "Excluir conversa" : "Excluir resposta"}</Button></AlertDialogTrigger><AlertDialogContent><AlertDialogHeader><AlertDialogTitle>{topic ? "Excluir esta conversa?" : "Excluir esta resposta?"}</AlertDialogTitle><AlertDialogDescription>{topic ? "A conversa e todas as respostas serão removidas. Essa ação não pode ser desfeita." : "Sua resposta será removida. Essa ação não pode ser desfeita."}</AlertDialogDescription></AlertDialogHeader><AlertDialogFooter><AlertDialogCancel>Cancelar</AlertDialogCancel><AlertDialogAction onClick={() => remove.mutate()}>Confirmar exclusão</AlertDialogAction></AlertDialogFooter></AlertDialogContent></AlertDialog>;
+}

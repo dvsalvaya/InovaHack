@@ -1,1 +1,18 @@
-ewogICJpZCI6ICI4M2E2MzNjYS1jMDVkLTRlYWYtYjc4OS0yOTg5YzI4YWE2ZTEiLAogICJwcmV2SWQiOiAiNDE1NWU1NmUtMTMxYS00OTljLWJhMmMtYWI3OGNkYjg2Mjc1IiwKICAidmVyc2lvbiI6ICI3IiwKICAiZGlhbGVjdCI6ICJwb3N0Z3Jlc3FsIiwKICAidGFibGVzIjoge30sCiAgImVudW1zIjoge30sCiAgInNjaGVtYXMiOiB7fSwKICAidmlld3MiOiB7fSwKICAic2VxdWVuY2VzIjoge30sCiAgInJvbGVzIjoge30sCiAgInBvbGljaWVzIjoge30sCiAgIl9tZXRhIjogewogICAgImNvbHVtbnMiOiB7fSwKICAgICJzY2hlbWFzIjoge30sCiAgICAidGFibGVzIjoge30KICB9Cn0K
+{
+  "id": "83a633ca-c05d-4eaf-b789-2989c28aa6e1",
+  "prevId": "4155e56e-131a-499c-ba2c-ab78cdb86275",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {},
+  "enums": {},
+  "schemas": {},
+  "views": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}

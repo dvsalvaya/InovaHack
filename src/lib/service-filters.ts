@@ -1,1 +1,84 @@
-aW1wb3J0IHsgZ2V0UHJvZmVzc2lvblRhZ3MgfSBmcm9tICJAL2xpYi9wcm9mZXNzaW9uLXRhZ3MiOwppbXBvcnQgeyBwcm9mZXNzaW9uYWxIaXN0b3J5IH0gZnJvbSAiQC9saWIvcHJvZmVzc2lvbmFsLWhpc3RvcnkiOwoKdHlwZSBTZXJ2aWNlUHJvdmlkZXIgPSB7CiAgaWQ/OiBzdHJpbmcgfCBudWxsOwogIGRpc3BsYXlfbmFtZT86IHN0cmluZyB8IG51bGw7CiAgcHJvZmVzc2lvbl90YWdzPzogc3RyaW5nW10gfCBudWxsOwogIHByb2Zlc3Npb24/OiBzdHJpbmcgfCBudWxsOwogIG5laWdoYm9yaG9vZD86IHN0cmluZyB8IG51bGw7CiAgY2l0eT86IHN0cmluZyB8IG51bGw7CiAgcGF5bWVudF9tZXRob2RzPzogc3RyaW5nW10gfCBudWxsOwogIGF2Z19yYXRpbmc/OiBudW1iZXIgfCBudWxsOwogIHJldmlld19jb3VudD86IG51bWJlciB8IG51bGw7Cn07CgpleHBvcnQgdHlwZSBTZXJ2aWNlRmlsdGVycyA9IHsKICBxPzogc3RyaW5nIHwgdW5kZWZpbmVkOwogIHBhZ2FtZW50bz86IHN0cmluZyB8IHVuZGVmaW5lZDsKICBwcm9maXNzYW8/OiBzdHJpbmcgfCB1bmRlZmluZWQ7CiAgY2F0ZWdvcmlhPzogc3RyaW5nIHwgdW5kZWZpbmVkOwogIGJhaXJybz86IHN0cmluZyB8IHVuZGVmaW5lZDsKICBjaWRhZGU/OiBzdHJpbmcgfCB1bmRlZmluZWQ7CiAgb3JkZW0/OiBzdHJpbmcgfCB1bmRlZmluZWQ7Cn07CgpleHBvcnQgZnVuY3Rpb24gbm9ybWFsaXplU2VydmljZVRleHQodmFsdWU6IHN0cmluZykgewogIHJldHVybiB2YWx1ZS5ub3JtYWxpemUoIk5GRCIpLnJlcGxhY2UoL1tcdTAzMDAtXHUwMzZmXS9nLCAiIikudG9Mb2NhbGVMb3dlckNhc2UoInB0LUJSIikudHJpbSgpOwp9CgpleHBvcnQgdHlwZSBQcm94aW1pdHlPcmlnaW4gPSB7IG5laWdoYm9yaG9vZD86IHN0cmluZyB8IG51bGw7IGNpdHk/OiBzdHJpbmcgfCBudWxsIH07CgovKiogMCA9IG1lc21vIGJhaXJybyAoZSBjaWRhZGUsIHF1YW5kbyBhbWJhcyBpbmZvcm1hZGFzKSwgMSA9IG1lc21hIGNpZGFkZSwgMiA9IGRlbWFpcy4gKi8KZXhwb3J0IGZ1bmN0aW9uIHByb3hpbWl0eVJhbmsocHJvdmlkZXI6IFNlcnZpY2VQcm92aWRlciwgb3JpZ2luOiBQcm94aW1pdHlPcmlnaW4pIHsKICBjb25zdCBzYW1lID0gKGE/OiBzdHJpbmcgfCBudWxsLCBiPzogc3RyaW5nIHwgbnVsbCkgPT4gQm9vbGVhbihhPy50cmltKCkgJiYgYj8udHJpbSgpICYmIG5vcm1hbGl6ZVNlcnZpY2VUZXh0KGEpID09PSBub3JtYWxpemVTZXJ2aWNlVGV4dChiKSk7CiAgY29uc3Qgc2FtZUNpdHkgPSBzYW1lKHByb3ZpZGVyLmNpdHksIG9yaWdpbi5jaXR5KTsKICBjb25zdCBjaXR5S25vd24gPSBCb29sZWFuKHByb3ZpZGVyLmNpdHk/LnRyaW0oKSAmJiBvcmlnaW4uY2l0eT8udHJpbSgpKTsKICBpZiAoc2FtZShwcm92aWRlci5uZWlnaGJvcmhvb2QsIG9yaWdpbi5uZWlnaGJvcmhvb2QpICYmIChzYW1lQ2l0eSB8fCAhY2l0eUtub3duKSkgcmV0dXJuIDA7CiAgaWYgKHNhbWVDaXR5KSByZXR1cm4gMTsKICByZXR1cm4gMjsKfQoKZXhwb3J0IGZ1bmN0aW9uIG1hdGNoZXNTZXJ2aWNlQ2F0ZWdvcnkocHJvdmlkZXI6IFNlcnZpY2VQcm92aWRlciwgY2F0ZWdvcnk/OiBzdHJpbmcpIHsKICBpZiAoIWNhdGVnb3J5KSByZXR1cm4gdHJ1ZTsKICBjb25zdCB0YWdzID0gbm9ybWFsaXplU2VydmljZVRleHQoZ2V0UHJvZmVzc2lvblRhZ3MocHJvdmlkZXIpLmpvaW4oIiAiKSk7CiAgaWYgKGNhdGVnb3J5ID09PSAibWFuaWN1cmUiKSByZXR1cm4gdGFncy5pbmNsdWRlcygibWFuaWN1cmUiKSB8fCB0YWdzLmluY2x1ZGVzKCJuYWlsIik7CiAgaWYgKGNhdGVnb3J5ID09PSAidHJhbmNhIikgcmV0dXJuIHRhZ3MuaW5jbHVkZXMoInRyYW5jIik7CiAgaWYgKGNhdGVnb3J5ID09PSAiY2FiZWxvIikgcmV0dXJuIHRhZ3MuaW5jbHVkZXMoImNhYmVsIikgfHwgdGFncy5pbmNsdWRlcygiY2FjaG8iKTsKICByZXR1cm4gdHJ1ZTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGZpbHRlclNlcnZpY2VzPFQgZXh0ZW5kcyBTZXJ2aWNlUHJvdmlkZXI+KHByb3ZpZGVyczogVFtdLCBmaWx0ZXJzOiBTZXJ2aWNlRmlsdGVycywgb3JpZ2luPzogUHJveGltaXR5T3JpZ2luIHwgbnVsbCkgewogIGNvbnN0IHRlcm1zID0gbm9ybWFsaXplU2VydmljZVRleHQoZmlsdGVycy5xID8/ICIiKS5zcGxpdCgvXHMrLykuZmlsdGVyKEJvb2xlYW4pOwogIGNvbnN0IG1hdGNoZXMgPSBwcm92aWRlcnMuZmlsdGVyKChwcm92aWRlcikgPT4gewogICAgY29uc3QgdGFncyA9IGdldFByb2Zlc3Npb25UYWdzKHByb3ZpZGVyKTsKICAgIGNvbnN0IHRleHQgPSBub3JtYWxpemVTZXJ2aWNlVGV4dChbcHJvdmlkZXIuZGlzcGxheV9uYW1lLCAuLi50YWdzLCBwcm92aWRlci5uZWlnaGJvcmhvb2QsIHByb3ZpZGVyLmNpdHldLmpvaW4oIiAiKSk7CiAgICByZXR1cm4gdGVybXMuZXZlcnkoKHRlcm0pID0+IHRleHQuaW5jbHVkZXModGVybSkpCiAgICAgICYmICghZmlsdGVycy5wYWdhbWVudG8gfHwgKHByb3ZpZGVyLnBheW1lbnRfbWV0aG9kcyA/PyBbXSkuaW5jbHVkZXMoZmlsdGVycy5wYWdhbWVudG8pKQogICAgICAmJiAoIWZpbHRlcnMucHJvZmlzc2FvIHx8IHRhZ3Muc29tZSgodGFnKSA9PiBub3JtYWxpemVTZXJ2aWNlVGV4dCh0YWcpID09PSBub3JtYWxpemVTZXJ2aWNlVGV4dChmaWx0ZXJzLnByb2Zpc3NhbyA/PyAiIikpKQogICAgICAmJiBtYXRjaGVzU2VydmljZUNhdGVnb3J5KHByb3ZpZGVyLCBmaWx0ZXJzLmNhdGVnb3JpYSkKICAgICAgJiYgKCFmaWx0ZXJzLmJhaXJybyB8fCBub3JtYWxpemVTZXJ2aWNlVGV4dChwcm92aWRlci5uZWlnaGJvcmhvb2QgPz8gIiIpID09PSBub3JtYWxpemVTZXJ2aWNlVGV4dChmaWx0ZXJzLmJhaXJybykpCiAgICAgICYmICghZmlsdGVycy5jaWRhZGUgfHwgbm9ybWFsaXplU2VydmljZVRleHQocHJvdmlkZXIuY2l0eSA/PyAiIikgPT09IG5vcm1hbGl6ZVNlcnZpY2VUZXh0KGZpbHRlcnMuY2lkYWRlKSk7CiAgfSk7CiAgcmV0dXJuIG1hdGNoZXMuc29ydCgoYSwgYikgPT4gewogICAgaWYgKG9yaWdpbikgewogICAgICBjb25zdCBkaWZmID0gcHJveGltaXR5UmFuayhhLCBvcmlnaW4pIC0gcHJveGltaXR5UmFuayhiLCBvcmlnaW4pOwogICAgICBpZiAoZGlmZikgcmV0dXJuIGRpZmY7CiAgICB9CiAgICBpZiAoZmlsdGVycy5vcmRlbSA9PT0gIm5vbWUiKSByZXR1cm4gKGEuZGlzcGxheV9uYW1lID8/ICIiKS5sb2NhbGVDb21wYXJlKGIuZGlzcGxheV9uYW1lID8/ICIiLCAicHQtQlIiKTsKICAgIGlmIChmaWx0ZXJzLm9yZGVtID09PSAiYXZhbGlhY29lcyIpIHJldHVybiAoYi5yZXZpZXdfY291bnQgPz8gMCkgLSAoYS5yZXZpZXdfY291bnQgPz8gMCkgfHwgKGIuYXZnX3JhdGluZyA/PyAwKSAtIChhLmF2Z19yYXRpbmcgPz8gMCk7CiAgICBpZiAoZmlsdGVycy5vcmRlbSA9PT0gIm5vdGEiIHx8IGZpbHRlcnMub3JkZW0gPT09ICJwZXJ0byIpIHJldHVybiAoYi5hdmdfcmF0aW5nID8/IDApIC0gKGEuYXZnX3JhdGluZyA/PyAwKSB8fCAoYi5yZXZpZXdfY291bnQgPz8gMCkgLSAoYS5yZXZpZXdfY291bnQgPz8gMCk7CiAgICByZXR1cm4gcHJvZmVzc2lvbmFsSGlzdG9yeShiLmlkKS5jb25maXJtZWRBcHBvaW50bWVudHMgLSBwcm9mZXNzaW9uYWxIaXN0b3J5KGEuaWQpLmNvbmZpcm1lZEFwcG9pbnRtZW50cwogICAgICB8fCAoYi5hdmdfcmF0aW5nID8/IDApIC0gKGEuYXZnX3JhdGluZyA/PyAwKQogICAgICB8fCAoYi5yZXZpZXdfY291bnQgPz8gMCkgLSAoYS5yZXZpZXdfY291bnQgPz8gMCk7CiAgfSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBzZXJ2aWNlRmlsdGVyT3B0aW9ucyh2YWx1ZXM6IChzdHJpbmcgfCBudWxsIHwgdW5kZWZpbmVkKVtdKSB7CiAgY29uc3Qgb3B0aW9ucyA9IG5ldyBNYXA8c3RyaW5nLCBzdHJpbmc+KCk7CiAgZm9yIChjb25zdCB2YWx1ZSBvZiB2YWx1ZXMpIHsKICAgIGNvbnN0IGxhYmVsID0gdmFsdWU/LnRyaW0oKTsKICAgIGlmIChsYWJlbCAmJiAhb3B0aW9ucy5oYXMobm9ybWFsaXplU2VydmljZVRleHQobGFiZWwpKSkgb3B0aW9ucy5zZXQobm9ybWFsaXplU2VydmljZVRleHQobGFiZWwpLCBsYWJlbCk7CiAgfQogIHJldHVybiBbLi4ub3B0aW9ucy52YWx1ZXMoKV0uc29ydCgoYSwgYikgPT4gYS5sb2NhbGVDb21wYXJlKGIsICJwdC1CUiIpKTsKfQ==
+import { getProfessionTags } from "@/lib/profession-tags";
+import { professionalHistory } from "@/lib/professional-history";
+
+type ServiceProvider = {
+  id?: string | null;
+  display_name?: string | null;
+  profession_tags?: string[] | null;
+  profession?: string | null;
+  neighborhood?: string | null;
+  city?: string | null;
+  payment_methods?: string[] | null;
+  avg_rating?: number | null;
+  review_count?: number | null;
+};
+
+export type ServiceFilters = {
+  q?: string | undefined;
+  pagamento?: string | undefined;
+  profissao?: string | undefined;
+  categoria?: string | undefined;
+  bairro?: string | undefined;
+  cidade?: string | undefined;
+  ordem?: string | undefined;
+};
+
+export function normalizeServiceText(value: string) {
+  return value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("pt-BR").trim();
+}
+
+export type ProximityOrigin = { neighborhood?: string | null; city?: string | null };
+
+/** 0 = mesmo bairro (e cidade, quando ambas informadas), 1 = mesma cidade, 2 = demais. */
+export function proximityRank(provider: ServiceProvider, origin: ProximityOrigin) {
+  const same = (a?: string | null, b?: string | null) => Boolean(a?.trim() && b?.trim() && normalizeServiceText(a) === normalizeServiceText(b));
+  const sameCity = same(provider.city, origin.city);
+  const cityKnown = Boolean(provider.city?.trim() && origin.city?.trim());
+  if (same(provider.neighborhood, origin.neighborhood) && (sameCity || !cityKnown)) return 0;
+  if (sameCity) return 1;
+  return 2;
+}
+
+export function matchesServiceCategory(provider: ServiceProvider, category?: string) {
+  if (!category) return true;
+  const tags = normalizeServiceText(getProfessionTags(provider).join(" "));
+  if (category === "manicure") return tags.includes("manicure") || tags.includes("nail");
+  if (category === "tranca") return tags.includes("tranc");
+  if (category === "cabelo") return tags.includes("cabel") || tags.includes("cacho");
+  return true;
+}
+
+export function filterServices<T extends ServiceProvider>(providers: T[], filters: ServiceFilters, origin?: ProximityOrigin | null) {
+  const terms = normalizeServiceText(filters.q ?? "").split(/\s+/).filter(Boolean);
+  const matches = providers.filter((provider) => {
+    const tags = getProfessionTags(provider);
+    const text = normalizeServiceText([provider.display_name, ...tags, provider.neighborhood, provider.city].join(" "));
+    return terms.every((term) => text.includes(term))
+      && (!filters.pagamento || (provider.payment_methods ?? []).includes(filters.pagamento))
+      && (!filters.profissao || tags.some((tag) => normalizeServiceText(tag) === normalizeServiceText(filters.profissao ?? "")))
+      && matchesServiceCategory(provider, filters.categoria)
+      && (!filters.bairro || normalizeServiceText(provider.neighborhood ?? "") === normalizeServiceText(filters.bairro))
+      && (!filters.cidade || normalizeServiceText(provider.city ?? "") === normalizeServiceText(filters.cidade));
+  });
+  return matches.sort((a, b) => {
+    if (origin) {
+      const diff = proximityRank(a, origin) - proximityRank(b, origin);
+      if (diff) return diff;
+    }
+    if (filters.ordem === "nome") return (a.display_name ?? "").localeCompare(b.display_name ?? "", "pt-BR");
+    if (filters.ordem === "avaliacoes") return (b.review_count ?? 0) - (a.review_count ?? 0) || (b.avg_rating ?? 0) - (a.avg_rating ?? 0);
+    if (filters.ordem === "nota" || filters.ordem === "perto") return (b.avg_rating ?? 0) - (a.avg_rating ?? 0) || (b.review_count ?? 0) - (a.review_count ?? 0);
+    return professionalHistory(b.id).confirmedAppointments - professionalHistory(a.id).confirmedAppointments
+      || (b.avg_rating ?? 0) - (a.avg_rating ?? 0)
+      || (b.review_count ?? 0) - (a.review_count ?? 0);
+  });
+}
+
+export function serviceFilterOptions(values: (string | null | undefined)[]) {
+  const options = new Map<string, string>();
+  for (const value of values) {
+    const label = value?.trim();
+    if (label && !options.has(normalizeServiceText(label))) options.set(normalizeServiceText(label), label);
+  }
+  return [...options.values()].sort((a, b) => a.localeCompare(b, "pt-BR"));
+}

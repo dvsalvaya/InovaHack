@@ -1,1 +1,44 @@
-aW1wb3J0IHsgdXNlUXVlcnkgfSBmcm9tICJAdGFuc3RhY2svcmVhY3QtcXVlcnkiOwppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBzdXBhYmFzZSB9IGZyb20gIkAvaW50ZWdyYXRpb25zL3N1cGFiYXNlL2NsaWVudCI7CmltcG9ydCB7IEFWQVRBUl9CVUNLRVQsIEFWQVRBUl9TSUdOX1NFQ09ORFMsIGlzRXh0ZXJuYWxBdmF0YXJVcmwsIGlzU3RvcmFnZUF2YXRhclBhdGggfSBmcm9tICJAL2xpYi9hdmF0YXIiOwppbXBvcnQgeyBzaWduUHJvdmlkZXJBdmF0YXJzIH0gZnJvbSAiQC9saWIvYXZhdGFyLXJlYWRzLmZ1bmN0aW9ucyI7Cgpjb25zdCBVVUlEID0gL15bXGRhLWZdezh9LVtcZGEtZl17NH0tW1xkYS1mXXs0fS1bXGRhLWZdezR9LVtcZGEtZl17MTJ9JC9pOwoKLy8gU2hvcnQtbGl2ZWQgbGlua3MgZm9yIHRoZSBwaG90b3Mgb2Ygb3RoZXIgcGVvcGxlLCByZXNvbHZlZCBvbiB0aGUgc2VydmVyLgpleHBvcnQgZnVuY3Rpb24gdXNlUHJvZmlsZUF2YXRhclVybHMoaWRzOiAoc3RyaW5nIHwgbnVsbCB8IHVuZGVmaW5lZClbXSkgewogIGNvbnN0IGtleSA9IEFycmF5LmZyb20obmV3IFNldChpZHMuZmlsdGVyKChpZCk6IGlkIGlzIHN0cmluZyA9PiBCb29sZWFuKGlkICYmIFVVSUQudGVzdChpZCkpKSkpLnNvcnQoKS5qb2luKCIsIik7CiAgY29uc3QgeyBkYXRhIH0gPSB1c2VRdWVyeSh7CiAgICBxdWVyeUtleTogWyJwcm9maWxlLWF2YXRhcnMiLCBrZXldLAogICAgcXVlcnlGbjogKCkgPT4gc2lnblByb3ZpZGVyQXZhdGFycyh7IGRhdGE6IHsgaWRzOiBrZXkuc3BsaXQoIiwiKS5maWx0ZXIoQm9vbGVhbikgfSB9KSwKICAgIHN0YWxlVGltZTogMzAgKiA2MCAqIDEwMDAsCiAgICBlbmFibGVkOiBrZXkubGVuZ3RoID4gMCwKICB9KTsKICByZXR1cm4gZGF0YT8udXJscyA/PyB7fTsKfQoKLy8gT3duIHBob3RvOiB0aGUgb3duZXIgbWF5IHNpZ24gdGhlaXIgb3duIGZpbGUgZGlyZWN0bHksIHRoZSBzdG9yYWdlIHJ1bGVzIGFsbG93IGl0LgpleHBvcnQgZnVuY3Rpb24gdXNlT3duQXZhdGFyVXJsKHZhbHVlOiBzdHJpbmcgfCBudWxsIHwgdW5kZWZpbmVkKSB7CiAgY29uc3QgW3VybCwgc2V0VXJsXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KGlzRXh0ZXJuYWxBdmF0YXJVcmwodmFsdWUpID8gdmFsdWUgOiBudWxsKTsKICB1c2VFZmZlY3QoKCkgPT4gewogICAgbGV0IGFjdGl2ZSA9IHRydWU7CiAgICBpZiAoaXNFeHRlcm5hbEF2YXRhclVybCh2YWx1ZSkpIHsgc2V0VXJsKHZhbHVlKTsgcmV0dXJuOyB9CiAgICBpZiAoIWlzU3RvcmFnZUF2YXRhclBhdGgodmFsdWUpKSB7IHNldFVybChudWxsKTsgcmV0dXJuOyB9CiAgICBjb25zdCBwYXRoID0gdmFsdWU7CiAgICB2b2lkIHN1cGFiYXNlLnN0b3JhZ2UuZnJvbShBVkFUQVJfQlVDS0VUKS5jcmVhdGVTaWduZWRVcmwocGF0aCwgQVZBVEFSX1NJR05fU0VDT05EUykudGhlbigoeyBkYXRhIH0pID0+IHsKICAgICAgaWYgKGFjdGl2ZSkgc2V0VXJsKGRhdGE/LnNpZ25lZFVybCA/PyBudWxsKTsKICAgIH0pOwogICAgcmV0dXJuICgpID0+IHsgYWN0aXZlID0gZmFsc2U7IH07CiAgfSwgW3ZhbHVlXSk7CiAgcmV0dXJuIHVybDsKfQo=
+import { demoMode } from "@/lib/demo-mode";
+import { useQuery } from "@tanstack/react-query";
+import { useEffect, useState } from "react";
+import { supabase } from "@/integrations/supabase/client";
+import { AVATAR_BUCKET, AVATAR_SIGN_SECONDS, isExternalAvatarUrl, isStorageAvatarPath } from "@/lib/avatar";
+import { signProviderAvatars } from "@/lib/avatar-reads.functions";
+
+const UUID = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
+
+// Short-lived links for the photos of other people, resolved on the server.
+export function useProfileAvatarUrls(ids: (string | null | undefined)[]) {
+  const key = Array.from(new Set(ids.filter((id): id is string => Boolean(id && UUID.test(id))))).sort().join(",");
+  const { data } = useQuery({
+    queryKey: ["profile-avatars", key],
+    queryFn: async () => {
+      const ids = key.split(",").filter(Boolean);
+      const urls: Record<string, string> = {};
+      for (let i = 0; i < ids.length; i += 30) {
+        const batch = await signProviderAvatars({ data: { ids: ids.slice(i, i + 30) } });
+        Object.assign(urls, batch.urls);
+      }
+      return { urls };
+    },
+    staleTime: 30 * 60 * 1000,
+    enabled: !demoMode && key.length > 0,
+  });
+  return data?.urls ?? {};
+}
+
+// Own photo: the owner may sign their own file directly, the storage rules allow it.
+export function useOwnAvatarUrl(value: string | null | undefined) {
+  const [url, setUrl] = useState<string | null>(isExternalAvatarUrl(value) ? value : null);
+  useEffect(() => {
+    let active = true;
+    if (isExternalAvatarUrl(value)) { setUrl(value); return; }
+    if (!isStorageAvatarPath(value)) { setUrl(null); return; }
+    const path = value;
+    void supabase.storage.from(AVATAR_BUCKET).createSignedUrl(path, AVATAR_SIGN_SECONDS).then(({ data }) => {
+      if (active) setUrl(data?.signedUrl ?? null);
+    });
+    return () => { active = false; };
+  }, [value]);
+  return url;
+}

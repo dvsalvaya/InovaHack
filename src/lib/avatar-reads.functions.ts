@@ -1,1 +1,39 @@
-aW1wb3J0IHsgY3JlYXRlU2VydmVyRm4gfSBmcm9tICJAdGFuc3RhY2svcmVhY3Qtc3RhcnQiOwppbXBvcnQgeyB6IH0gZnJvbSAiem9kIjsKaW1wb3J0IHsgQVZBVEFSX0JVQ0tFVCwgaXNFeHRlcm5hbEF2YXRhclVybCwgaXNTdG9yYWdlQXZhdGFyUGF0aCB9IGZyb20gIkAvbGliL2F2YXRhciI7Cgpjb25zdCBTSUdOX1NFQ09ORFMgPSAzNjAwOwovLyBEZW1vIHByb2ZpbGVzIHVzZSBpZHMgbGlrZSAwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDEsIHdoaWNoIHpvZCdzIHoudXVpZCgpCi8vIHJlamVjdHMgYmVjYXVzZSB0aGUgdmVyc2lvbiBiaXRzIGFyZSB6ZXJvLiBBY2NlcHQgYW55IHV1aWQtc2hhcGVkIHN0cmluZyBpbnN0ZWFkLgpjb25zdCBVVUlEX1RFWFQgPSAvXltcZGEtZl17OH0tW1xkYS1mXXs0fS1bXGRhLWZdezR9LVtcZGEtZl17NH0tW1xkYS1mXXsxMn0kL2k7CmNvbnN0IGlucHV0U2NoZW1hID0gei5vYmplY3QoeyBpZHM6IHouYXJyYXkoei5zdHJpbmcoKS5yZWdleChVVUlEX1RFWFQpKS5tYXgoMTAwKSB9KTsKCi8vIFByb2ZpbGUgcGhvdG9zIGxpdmUgaW4gYSBwcml2YXRlIGJ1Y2tldC4gQSB2aXNpdG9yIG9ubHkgZXZlciByZWNlaXZlcyBzaG9ydC1saXZlZAovLyBsaW5rcywgYW5kIG9ubHkgZm9yIHBob3RvcyBvZiBwcm9mZXNzaW9uYWxzIGxpc3RlZCBpbiB0aGUgcHVibGljIGRpcmVjdG9yeS4KZXhwb3J0IGNvbnN0IHNpZ25Qcm92aWRlckF2YXRhcnMgPSBjcmVhdGVTZXJ2ZXJGbih7IG1ldGhvZDogIkdFVCIgfSkKICAuaW5wdXRWYWxpZGF0b3IoKGQpID0+IGlucHV0U2NoZW1hLnBhcnNlKGQpKQogIC5oYW5kbGVyKGFzeW5jICh7IGRhdGEgfSkgPT4gewogICAgY29uc3QgeyBzdXBhYmFzZUFkbWluIH0gPSBhd2FpdCBpbXBvcnQoIkAvaW50ZWdyYXRpb25zL3N1cGFiYXNlL2NsaWVudC5zZXJ2ZXIiKTsKICAgIGNvbnN0IHsgZGF0YTogcm93cywgZXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlQWRtaW4KICAgICAgLmZyb20oInByb2ZpbGVzIikKICAgICAgLnNlbGVjdCgiaWQsIGF2YXRhcl91cmwiKQogICAgICAuaW4oImlkIiwgZGF0YS5pZHMpCiAgICAgIC5lcSgiaXNfcHJvdmlkZXIiLCB0cnVlKTsKICAgIGlmIChlcnJvcikgeyBjb25zb2xlLmVycm9yKGVycm9yKTsgdGhyb3cgbmV3IEVycm9yKCJOw6NvIGZvaSBwb3Nzw612ZWwgY2FycmVnYXIgYXMgZm90b3MgZGUgcGVyZmlsLiIpOyB9CiAgICBjb25zdCBsaXN0ID0gcm93cyA/PyBbXTsKICAgIGNvbnN0IHBhdGhzID0gQXJyYXkuZnJvbShuZXcgU2V0KGxpc3QubWFwKChyb3cpID0+IHJvdy5hdmF0YXJfdXJsKS5maWx0ZXIoaXNTdG9yYWdlQXZhdGFyUGF0aCkpKTsKICAgIGNvbnN0IHsgZGF0YTogc2lnbmVkIH0gPSBwYXRocy5sZW5ndGgKICAgICAgPyBhd2FpdCBzdXBhYmFzZUFkbWluLnN0b3JhZ2UuZnJvbShBVkFUQVJfQlVDS0VUKS5jcmVhdGVTaWduZWRVcmxzKHBhdGhzLCBTSUdOX1NFQ09ORFMpCiAgICAgIDogeyBkYXRhOiBbXSB9OwogICAgY29uc3QgYnlQYXRoID0gbmV3IE1hcCgoc2lnbmVkID8/IFtdKS5tYXAoKGl0ZW0pID0+IFtpdGVtLnBhdGgsIGl0ZW0uc2lnbmVkVXJsXSkpOwogICAgY29uc3QgdXJsczogUmVjb3JkPHN0cmluZywgc3RyaW5nPiA9IHt9OwogICAgZm9yIChjb25zdCByb3cgb2YgbGlzdCkgewogICAgICBjb25zdCB2YWx1ZSA9IHJvdy5hdmF0YXJfdXJsOwogICAgICBpZiAoaXNFeHRlcm5hbEF2YXRhclVybCh2YWx1ZSkpIHVybHNbcm93LmlkXSA9IHZhbHVlOwogICAgICBlbHNlIGlmIChpc1N0b3JhZ2VBdmF0YXJQYXRoKHZhbHVlKSkgewogICAgICAgIGNvbnN0IHNpZ25lZFVybCA9IGJ5UGF0aC5nZXQodmFsdWUpOwogICAgICAgIGlmIChzaWduZWRVcmwpIHVybHNbcm93LmlkXSA9IHNpZ25lZFVybDsKICAgICAgfQogICAgfQogICAgcmV0dXJuIHsgdXJscyB9OwogIH0pOwo=
+import { createServerFn } from "@tanstack/react-start";
+import { z } from "zod";
+import { AVATAR_BUCKET, isExternalAvatarUrl, isStorageAvatarPath } from "@/lib/avatar";
+
+const SIGN_SECONDS = 3600;
+// Demo profiles use ids like 00000000-0000-0000-0000-000000000001, which zod's z.uuid()
+// rejects because the version bits are zero. Accept any uuid-shaped string instead.
+const UUID_TEXT = /^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/i;
+const inputSchema = z.object({ ids: z.array(z.string().regex(UUID_TEXT)).max(100) });
+
+// Profile photos live in a private bucket. A visitor only ever receives short-lived
+// links, and only for photos of professionals listed in the public directory.
+export const signProviderAvatars = createServerFn({ method: "GET" })
+  .inputValidator((d) => inputSchema.parse(d))
+  .handler(async ({ data }) => {
+    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+    const { data: rows, error } = await supabaseAdmin
+      .from("profiles")
+      .select("id, avatar_url")
+      .in("id", data.ids)
+      .eq("is_provider", true);
+    if (error) { console.error(error); throw new Error("Não foi possível carregar as fotos de perfil."); }
+    const list = rows ?? [];
+    const paths = Array.from(new Set(list.map((row) => row.avatar_url).filter(isStorageAvatarPath)));
+    const { data: signed } = paths.length
+      ? await supabaseAdmin.storage.from(AVATAR_BUCKET).createSignedUrls(paths, SIGN_SECONDS)
+      : { data: [] };
+    const byPath = new Map((signed ?? []).map((item) => [item.path, item.signedUrl]));
+    const urls: Record<string, string> = {};
+    for (const row of list) {
+      const value = row.avatar_url;
+      if (isExternalAvatarUrl(value)) urls[row.id] = value;
+      else if (isStorageAvatarPath(value)) {
+        const signedUrl = byPath.get(value);
+        if (signedUrl) urls[row.id] = signedUrl;
+      }
+    }
+    return { urls };
+  });

@@ -1,1 +1,48 @@
-aW1wb3J0IHsgcXVlcnlPcHRpb25zIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXF1ZXJ5IjsKaW1wb3J0IHsgc3VwYWJhc2UgfSBmcm9tICJAL2ludGVncmF0aW9ucy9zdXBhYmFzZS9jbGllbnQiOwoKZXhwb3J0IGNvbnN0IHByb3ZpZGVyc1F1ZXJ5ID0gKCkgPT4KICBxdWVyeU9wdGlvbnMoewogICAgcXVlcnlLZXk6IFsicHJvdmlkZXJzIl0sCiAgICBxdWVyeUZuOiBhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IHsgZGF0YSwgZXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlCiAgICAgICAgLmZyb20oInByb3ZpZGVyX2NhcmRzIikKICAgICAgICAuc2VsZWN0KCIqIikKICAgICAgICAub3JkZXIoImF2Z19yYXRpbmciLCB7IGFzY2VuZGluZzogZmFsc2UgfSk7CiAgICAgIGlmIChlcnJvcikgdGhyb3cgZXJyb3I7CiAgICAgIHJldHVybiBkYXRhID8/IFtdOwogICAgfSwKICB9KTsKCmV4cG9ydCBjb25zdCBwcm9maWxlUXVlcnkgPSAoaWQ6IHN0cmluZykgPT4KICBxdWVyeU9wdGlvbnMoewogICAgcXVlcnlLZXk6IFsicHJvZmlsZSIsIGlkXSwKICAgIHF1ZXJ5Rm46IGFzeW5jICgpID0+IHsKICAgICAgY29uc3QgeyBkYXRhLCBlcnJvciB9ID0gYXdhaXQgc3VwYWJhc2UKICAgICAgICAuZnJvbSgicHJvZmlsZXMiKQogICAgICAgIC5zZWxlY3QoImlkLCBkaXNwbGF5X25hbWUsIGF2YXRhcl91cmwsIHByb2Zlc3Npb25fdGFncywgbmVpZ2hib3Job29kLCBjaXR5LCBiaW8sIHdoYXRzYXBwLCBwYXltZW50X21ldGhvZHMsIGlzX3Byb3ZpZGVyIikKICAgICAgICAuZXEoImlkIiwgaWQpCiAgICAgICAgLm1heWJlU2luZ2xlKCk7CiAgICAgIGlmIChlcnJvcikgdGhyb3cgZXJyb3I7CiAgICAgIHJldHVybiBkYXRhOwogICAgfSwKICB9KTsKCmV4cG9ydCBjb25zdCByZXZpZXdzUXVlcnkgPSAocHJvdmlkZXJJZDogc3RyaW5nKSA9PgogIHF1ZXJ5T3B0aW9ucyh7CiAgICBxdWVyeUtleTogWyJyZXZpZXdzIiwgcHJvdmlkZXJJZF0sCiAgICBxdWVyeUZuOiBhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IHsgZGF0YSwgZXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlCiAgICAgICAgLmZyb20oInJldmlld3MiKQogICAgICAgIC5zZWxlY3QoImlkLCByYXRpbmcsIGNvbW1lbnQsIGNyZWF0ZWRfYXQsIGF1dGhvcl9pZCwgYXV0aG9yOnByb2ZpbGVzIXJldmlld3NfYXV0aG9yX2lkX2ZrZXkoZGlzcGxheV9uYW1lKSIpCiAgICAgICAgLmVxKCJwcm92aWRlcl9pZCIsIHByb3ZpZGVySWQpCiAgICAgICAgLm9yZGVyKCJjcmVhdGVkX2F0IiwgeyBhc2NlbmRpbmc6IGZhbHNlIH0pOwogICAgICBpZiAoZXJyb3IpIHRocm93IGVycm9yOwogICAgICByZXR1cm4gZGF0YSA/PyBbXTsKICAgIH0sCiAgfSk7Cg==
+import { demoMode } from "@/lib/demo-mode";
+import { demoProviders, demoReviews } from "./demo-data";
+import { queryOptions } from "@tanstack/react-query";
+import { supabase } from "@/integrations/supabase/client";
+
+export const providersQuery = () =>
+  queryOptions({
+    queryKey: ["providers"],
+    queryFn: async () => {
+      if (demoMode) return demoProviders;
+      const { data, error } = await supabase
+        .from("provider_cards")
+        .select("*")
+        .order("avg_rating", { ascending: false });
+      if (error) throw error;
+      return data ?? [];
+    },
+  });
+
+export const profileQuery = (id: string) =>
+  queryOptions({
+    queryKey: ["profile", id],
+    queryFn: async () => {
+      if (demoMode) return demoProviders.find(p => p.id === id) ?? null;
+      const { data, error } = await supabase
+        .from("profiles")
+        .select("id, display_name, avatar_url, profession_tags, neighborhood, city, bio, whatsapp, payment_methods, is_provider")
+        .eq("id", id)
+        .maybeSingle();
+      if (error) throw error;
+      return data;
+    },
+  });
+
+export const reviewsQuery = (providerId: string) =>
+  queryOptions({
+    queryKey: ["reviews", providerId],
+    queryFn: async () => {
+      if (demoMode) return demoReviews(providerId);
+      const { data, error } = await supabase
+        .from("reviews")
+        .select("id, rating, comment, created_at, author_id, author:profiles!reviews_author_id_fkey(display_name)")
+        .eq("provider_id", providerId)
+        .order("created_at", { ascending: false });
+      if (error) throw error;
+      return data ?? [];
+    },
+  });

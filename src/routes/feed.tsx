@@ -1,1 +1,100 @@
-aW1wb3J0IHsgUHJvZmVzc2lvblRhZ3MgfSBmcm9tICJAL2NvbXBvbmVudHMvUHJvZmVzc2lvblRhZ3MiOwppbXBvcnQgeyBjcmVhdGVGaWxlUm91dGUsIExpbmsgfSBmcm9tICJAdGFuc3RhY2svcmVhY3Qtcm91dGVyIjsKaW1wb3J0IHsgdXNlTXV0YXRpb24sIHVzZVF1ZXJ5Q2xpZW50LCB1c2VTdXNwZW5zZUluZmluaXRlUXVlcnkgfSBmcm9tICJAdGFuc3RhY2svcmVhY3QtcXVlcnkiOwppbXBvcnQgeyBGcmFnbWVudCwgU3VzcGVuc2UgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IENhbWVyYSwgTWFwUGluIH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKaW1wb3J0IHsgdG9hc3QgfSBmcm9tICJzb25uZXIiOwppbXBvcnQgeyB1c2VTZXNzaW9uVXNlciB9IGZyb20gIkAvaG9va3MvdXNlLXNlc3Npb24iOwppbXBvcnQgeyBzZXJ2aWNlUG9zdHNRdWVyeSwgU0VSVklDRV9QSE9UT1NfQlVDS0VUIH0gZnJvbSAiQC9saWIvc2VydmljZS1wb3N0cyI7CmltcG9ydCB7IHN1cGFiYXNlIH0gZnJvbSAiQC9pbnRlZ3JhdGlvbnMvc3VwYWJhc2UvY2xpZW50IjsKaW1wb3J0IHsgUGVyc29uQXZhdGFyIH0gZnJvbSAiQC9jb21wb25lbnRzL0F2YXRhciI7CmltcG9ydCB7IFNlcnZpY2VQb3N0Q29tcG9zZXIgfSBmcm9tICJAL2NvbXBvbmVudHMvU2VydmljZVBvc3RDb21wb3NlciI7CmltcG9ydCB7IERlbW9Xb3JrcyB9IGZyb20gIkAvY29tcG9uZW50cy9EZW1vV29ya3MiOwppbXBvcnQgeyBTcG9uc29yU3BvdCB9IGZyb20gIkAvY29tcG9uZW50cy9TcG9uc29yU3BvdCI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwppbXBvcnQgeyBBbGVydERpYWxvZywgQWxlcnREaWFsb2dUcmlnZ2VyLCBBbGVydERpYWxvZ0NvbnRlbnQsIEFsZXJ0RGlhbG9nSGVhZGVyLCBBbGVydERpYWxvZ1RpdGxlLCBBbGVydERpYWxvZ0Rlc2NyaXB0aW9uLCBBbGVydERpYWxvZ0Zvb3RlciwgQWxlcnREaWFsb2dDYW5jZWwsIEFsZXJ0RGlhbG9nQWN0aW9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2FsZXJ0LWRpYWxvZyI7CgpleHBvcnQgY29uc3QgUm91dGUgPSBjcmVhdGVGaWxlUm91dGUoIi9mZWVkIikoewogIGhlYWQ6ICgpID0+ICh7IG1ldGE6IFsKICAgIHsgdGl0bGU6ICJGZWVkIGRlIHRyYWJhbGhvcyDigJQgQ29uZmlhIiB9LAogICAgeyBuYW1lOiAiZGVzY3JpcHRpb24iLCBjb250ZW50OiAiVmVqYSBmb3RvcyBkb3Mgc2VydmnDp29zIHJlYWxpemFkb3MgcGVsb3MgcHJvZmlzc2lvbmFpcyBkbyBiYWlycm8gZSBjb21wYXJ0aWxoZSBzZXVzIHRyYWJhbGhvcyBubyBDb25maWEuIiB9LAogICAgeyBwcm9wZXJ0eTogIm9nOnRpdGxlIiwgY29udGVudDogIkZlZWQgZGUgdHJhYmFsaG9zIOKAlCBDb25maWEiIH0sCiAgICB7IHByb3BlcnR5OiAib2c6ZGVzY3JpcHRpb24iLCBjb250ZW50OiAiVGFsZW50b3MgZG8gYmFpcnJvLCByZXN1bHRhZG9zIGRlIHZlcmRhZGUuIENvbmhlw6dhIG9zIHRyYWJhbGhvcyBkb3MgcHJvZmlzc2lvbmFpcyBubyBDb25maWEuIiB9LAogICAgeyBwcm9wZXJ0eTogIm9nOnR5cGUiLCBjb250ZW50OiAid2Vic2l0ZSIgfSwKICAgIHsgbmFtZTogInR3aXR0ZXI6Y2FyZCIsIGNvbnRlbnQ6ICJzdW1tYXJ5X2xhcmdlX2ltYWdlIiB9LAogIF0gfSksCiAgbG9hZGVyOiAoeyBjb250ZXh0IH0pID0+IGNvbnRleHQucXVlcnlDbGllbnQuZW5zdXJlSW5maW5pdGVRdWVyeURhdGEoc2VydmljZVBvc3RzUXVlcnkoKSksCiAgcGVuZGluZ0NvbXBvbmVudDogKCkgPT4gPHAgY2xhc3NOYW1lPSJwLTggdGV4dC1jZW50ZXIiIHJvbGU9InN0YXR1cyI+Q2FycmVnYW5kbyB0cmFiYWxob3PigKY8L3A+LAogIGVycm9yQ29tcG9uZW50OiAoKSA9PiA8cCBjbGFzc05hbWU9InAtOCB0ZXh0LWNlbnRlciI+TsOjbyBmb2kgcG9zc8OtdmVsIGNhcnJlZ2FyIG9zIHRyYWJhbGhvcy4gQXR1YWxpemUgYSBww6FnaW5hIHBhcmEgdGVudGFyIG5vdmFtZW50ZS48L3A+LAogIG5vdEZvdW5kQ29tcG9uZW50OiAoKSA9PiA8cCBjbGFzc05hbWU9InAtOCB0ZXh0LWNlbnRlciI+RmVlZCBuw6NvIGVuY29udHJhZG8uPC9wPiwKICBjb21wb25lbnQ6IFdvcmtGZWVkLAp9KTsKCmZ1bmN0aW9uIFdvcmtGZWVkKCkgewogIGNvbnN0IHsgZGF0YSwgZmV0Y2hOZXh0UGFnZSwgaGFzTmV4dFBhZ2UsIGlzRmV0Y2hpbmdOZXh0UGFnZSwgaXNGZXRjaE5leHRQYWdlRXJyb3IgfSA9IHVzZVN1c3BlbnNlSW5maW5pdGVRdWVyeShzZXJ2aWNlUG9zdHNRdWVyeSgpKTsKICBjb25zdCB7IHVzZXIsIHJlYWR5IH0gPSB1c2VTZXNzaW9uVXNlcigpOwogIGNvbnN0IHBvc3RzID0gZGF0YS5wYWdlcy5mbGF0TWFwKChwYWdlKSA9PiBwYWdlLnBvc3RzKTsKICByZXR1cm4gKAogICAgPG1haW4gY2xhc3NOYW1lPSJteC1hdXRvIG1heC13LTV4bCBweC00IHBiLTE2Ij4KICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJweS04IHNtOnB5LTEyIj4KICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gZm9udC1zZW1pYm9sZCB1cHBlcmNhc2UgdHJhY2tpbmctd2lkZXN0IHRleHQtcHJpbWFyeSI+RmVpdG8gbm8gYmFpcnJvPC9wPgogICAgICAgIDxoMSBjbGFzc05hbWU9Im10LTIgdGV4dC00eGwgZm9udC1leHRyYWJvbGQgc206dGV4dC01eGwiPlRhbGVudG8gcXVlIGTDoSBwYXJhIHZlci48L2gxPgogICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtNCBtYXgtdy0yeGwgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5Gb3RvcyBkZSBzZXJ2acOnb3MgcmVhbGl6YWRvcyBwb3IgcXVlbSBmYXogYWNvbnRlY2VyLiBDb25oZcOnYSBvcyByZXN1bHRhZG9zIGUgZW5jb250cmUgc2V1IHByw7N4aW1vIHByb2Zpc3Npb25hbCBkZSBjb25maWFuw6dhLjwvcD4KICAgICAgPC9zZWN0aW9uPgogICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBpdGVtcy1zdGFydCBnYXAtNiBsZzpncmlkLWNvbHMtW21pbm1heCgwLDFmcilfMzIwcHhdIj4KICAgICAgICA8YXNpZGUgY2xhc3NOYW1lPSJsZzpzdGlja3kgbGc6dG9wLTMyIGxnOmNvbC1zdGFydC0yIGxnOnJvdy1zdGFydC0xIj4KICAgICAgICAgIHtyZWFkeSAmJiB1c2VyID8gPFN1c3BlbnNlIGZhbGxiYWNrPXs8cCByb2xlPSJzdGF0dXMiIGNsYXNzTmFtZT0icm91bmRlZC0yeGwgYm9yZGVyIHAtNSI+Q2FycmVnYW5kbyBzZXUgcGVyZmls4oCmPC9wPn0+PFNlcnZpY2VQb3N0Q29tcG9zZXIgdXNlcklkPXt1c2VyLmlkfSAvPjwvU3VzcGVuc2U+IDogcmVhZHkgPyAoCiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyb3VuZGVkLTJ4bCBib3JkZXIgYmctY2FyZCBwLTUiPjxDYW1lcmEgYXJpYS1oaWRkZW49InRydWUiIGNsYXNzTmFtZT0ic2l6ZS03IHRleHQtcHJpbWFyeSIgLz48aDIgY2xhc3NOYW1lPSJtdC0zIHRleHQtbGcgZm9udC1ib2xkIj5TZXUgdHJhYmFsaG8gbWVyZWNlIHNlciB2aXN0bzwvaDI+PHAgY2xhc3NOYW1lPSJtdC0yIHRleHQtc20gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5FbnRyZSBuYSBzdWEgY29udGEgcGFyYSBwdWJsaWNhciBmb3RvcyBkb3Mgc2VydmnDp29zIHF1ZSB2b2PDqiByZWFsaXpvdS48L3A+PEJ1dHRvbiBhc0NoaWxkIGNsYXNzTmFtZT0ibXQtNCByb3VuZGVkLWZ1bGwiPjxMaW5rIHRvPSIvZW50cmFyIj5FbnRyYXIgcGFyYSBwdWJsaWNhcjwvTGluaz48L0J1dHRvbj48L2Rpdj4KICAgICAgICAgICkgOiA8cCByb2xlPSJzdGF0dXMiIGNsYXNzTmFtZT0icm91bmRlZC0yeGwgYm9yZGVyIHAtNSI+Q2FycmVnYW5kb+KApjwvcD59CiAgICAgICAgPC9hc2lkZT4KICAgICAgICA8c2VjdGlvbiBhcmlhLWxhYmVsPSJUcmFiYWxob3MgcHVibGljYWRvcyIgY2xhc3NOYW1lPSJtaW4tdy0wIHNwYWNlLXktNSBsZzpjb2wtc3RhcnQtMSBsZzpyb3ctc3RhcnQtMSI+CiAgICAgICAgICB7cG9zdHMubGVuZ3RoID09PSAwID8gPERlbW9Xb3JrcyB3aXRoQWR2ZXJ0aXNlbWVudCAvPiA6IHBvc3RzLm1hcCgocG9zdCwgaW5kZXgpID0+ICgKICAgICAgICAgICAgPEZyYWdtZW50IGtleT17cG9zdC5pZH0+PGFydGljbGUgY2xhc3NOYW1lPSJvdmVyZmxvdy1oaWRkZW4gcm91bmRlZC0yeGwgYm9yZGVyIGJnLWNhcmQgc2hhZG93LXNtIj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBncmlkLWNvbHMtW21pbm1heCgwLDFmcilfYXV0b10gaXRlbXMtY2VudGVyIGdhcC0yIHAtNCI+CiAgICAgICAgICAgICAgICA8TGluayB0bz0iL3AvJGlkIiBwYXJhbXM9e3sgaWQ6IHBvc3QuYXV0aG9yX2lkIH19IGNsYXNzTmFtZT0iZmxleCBtaW4tdy0wIGl0ZW1zLWNlbnRlciBnYXAtMyByb3VuZGVkLWxnIj4KICAgICAgICAgICAgICAgICAgPFBlcnNvbkF2YXRhciBuYW1lPXtwb3N0LmF1dGhvcj8uZGlzcGxheV9uYW1lID8/ICJQcm9maXNzaW9uYWwifSB1cmw9e3Bvc3QuYXV0aG9yPy5hdmF0YXJVcmx9IHNpemU9ezQ0fSAvPgogICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibWluLXctMCI+PGgyIGNsYXNzTmFtZT0idHJ1bmNhdGUgZm9udC1ib2xkIj57cG9zdC5hdXRob3I/LmRpc3BsYXlfbmFtZSA/PyAiUHJvZmlzc2lvbmFsIn08L2gyPjxQcm9mZXNzaW9uVGFncyBwcm9maWxlPXtwb3N0LmF1dGhvcn0gLz48L2Rpdj4KICAgICAgICAgICAgICAgIDwvTGluaz4KICAgICAgICAgICAgICAgIHt1c2VyPy5pZCA9PT0gcG9zdC5hdXRob3JfaWQgJiYgPERlbGV0ZVBvc3QgcG9zdElkPXtwb3N0LmlkfSBwaG90b1BhdGg9e3Bvc3QucGhvdG9fcGF0aH0gLz59CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAge3Bvc3QucGhvdG9VcmwgPyA8aW1nIHNyYz17cG9zdC5waG90b1VybH0gYWx0PXtwb3N0LmNhcHRpb24gfHwgYFNlcnZpw6dvIHJlYWxpemFkbyBwb3IgJHtwb3N0LmF1dGhvcj8uZGlzcGxheV9uYW1lID8/ICJwcm9maXNzaW9uYWwgZG8gYmFpcnJvIn1gfSB3aWR0aD17ODAwfSBoZWlnaHQ9ezYwMH0gbG9hZGluZz17aW5kZXggPT09IDAgPyAiZWFnZXIiIDogImxhenkifSBmZXRjaFByaW9yaXR5PXtpbmRleCA9PT0gMCA/ICJoaWdoIiA6ICJhdXRvIn0gY2xhc3NOYW1lPSJhc3BlY3QtWzQvM10gdy1mdWxsIGJnLXNlY29uZGFyeSBvYmplY3QtY29udGFpbiIgLz4gOiA8ZGl2IGNsYXNzTmFtZT0iZmxleCBhc3BlY3QtWzQvM10gaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGJnLXNlY29uZGFyeSBwLTQgdGV4dC1zbSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPkZvdG8gaW5kaXNwb27DrXZlbC4gQXR1YWxpemUgYSBww6FnaW5hIHBhcmEgdGVudGFyIG5vdmFtZW50ZS48L2Rpdj59CiAgICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktMyBwLTQiPgogICAgICAgICAgICAgICAge3Bvc3QuY2FwdGlvbiAmJiA8cCBjbGFzc05hbWU9IndoaXRlc3BhY2UtcHJlLXdyYXAgYnJlYWstd29yZHMgdGV4dC1zbSBsZWFkaW5nLXJlbGF4ZWQiPntwb3N0LmNhcHRpb259PC9wPn0KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMSB0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+PE1hcFBpbiBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3NOYW1lPSJzaXplLTMuNSBzaHJpbmstMCIgLz48c3Bhbj57W3Bvc3QuYXV0aG9yPy5uZWlnaGJvcmhvb2QsIHBvc3QuYXV0aG9yPy5jaXR5XS5maWx0ZXIoQm9vbGVhbikuam9pbigiLCAiKSB8fCAiTG9jYWxpZGFkZSBuw6NvIGluZm9ybWFkYSJ9PC9zcGFuPjwvZGl2PgogICAgICAgICAgICAgICAgPExpbmsgdG89Ii9wLyRpZCIgcGFyYW1zPXt7IGlkOiBwb3N0LmF1dGhvcl9pZCB9fSBjbGFzc05hbWU9ImlubGluZS1ibG9jayB0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1wcmltYXJ5IHVuZGVybGluZSB1bmRlcmxpbmUtb2Zmc2V0LTQiPlZlciBwZXJmaWwgZSBhdmFsaWHDp8O1ZXM8L0xpbms+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDwvYXJ0aWNsZT57aW5kZXggPT09IDAgJiYgPFNwb25zb3JTcG90IHBsYWNlbWVudD0iZmVlZCIgLz59PC9GcmFnbWVudD4KICAgICAgICAgICkpfQogICAgICAgICAge3Bvc3RzLmxlbmd0aCA+IDAgJiYgPERlbW9Xb3JrcyAvPn0KICAgICAgICAgIHtpc0ZldGNoTmV4dFBhZ2VFcnJvciAmJiA8cCByb2xlPSJhbGVydCIgY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtZGVzdHJ1Y3RpdmUiPk7Do28gZm9pIHBvc3PDrXZlbCBjYXJyZWdhciBtYWlzIHRyYWJhbGhvcy4gVGVudGUgbm92YW1lbnRlLjwvcD59CiAgICAgICAgICB7aGFzTmV4dFBhZ2UgJiYgPEJ1dHRvbiB2YXJpYW50PSJzZWNvbmRhcnkiIGNsYXNzTmFtZT0idy1mdWxsIHJvdW5kZWQtZnVsbCIgb25DbGljaz17KCkgPT4gZmV0Y2hOZXh0UGFnZSgpfSBkaXNhYmxlZD17aXNGZXRjaGluZ05leHRQYWdlfT57aXNGZXRjaGluZ05leHRQYWdlID8gIkNhcnJlZ2FuZG/igKYiIDogIlZlciBtYWlzIHRyYWJhbGhvcyJ9PC9CdXR0b24+fQogICAgICAgIDwvc2VjdGlvbj4KICAgICAgPC9kaXY+CiAgICA8L21haW4+CiAgKTsKfQoKZnVuY3Rpb24gRGVsZXRlUG9zdCh7IHBvc3RJZCwgcGhvdG9QYXRoIH06IHsgcG9zdElkOiBzdHJpbmc7IHBob3RvUGF0aDogc3RyaW5nIH0pIHsKICBjb25zdCBxYyA9IHVzZVF1ZXJ5Q2xpZW50KCk7CiAgY29uc3QgcmVtb3ZlID0gdXNlTXV0YXRpb24oewogICAgbXV0YXRpb25GbjogYXN5bmMgKCkgPT4gewogICAgICBjb25zdCB7IGRhdGEsIGVycm9yIH0gPSBhd2FpdCBzdXBhYmFzZS5mcm9tKCJzZXJ2aWNlX3Bvc3RzIikuZGVsZXRlKCkuZXEoImlkIiwgcG9zdElkKS5zZWxlY3QoImlkIik7CiAgICAgIGlmIChlcnJvciB8fCAhZGF0YT8ubGVuZ3RoKSB0aHJvdyBuZXcgRXJyb3IoIk7Do28gZm9pIHBvc3PDrXZlbCBleGNsdWlyIGVzdGUgdHJhYmFsaG8uIik7CiAgICAgIGNvbnN0IHsgZXJyb3I6IHBob3RvRXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlLnN0b3JhZ2UuZnJvbShTRVJWSUNFX1BIT1RPU19CVUNLRVQpLnJlbW92ZShbcGhvdG9QYXRoXSk7CiAgICAgIHJldHVybiBCb29sZWFuKHBob3RvRXJyb3IpOwogICAgfSwKICAgIG9uU3VjY2VzczogYXN5bmMgKHBob3RvRXJyb3IpID0+IHsKICAgICAgdG9hc3Quc3VjY2VzcygiVHJhYmFsaG8gZXhjbHXDrWRvIGRvIGZlZWQuIik7CiAgICAgIGlmIChwaG90b0Vycm9yKSB0b2FzdC5lcnJvcigiTyBhcnF1aXZvIGRhIGZvdG8gbsOjbyBww7RkZSBzZXIgcmVtb3ZpZG8sIG1hcyBuw6NvIGFwYXJlY2UgbWFpcyBubyBmZWVkLiIpOwogICAgICBhd2FpdCBxYy5pbnZhbGlkYXRlUXVlcmllcyh7IHF1ZXJ5S2V5OiBbInNlcnZpY2UtcG9zdHMiXSB9KTsKICAgIH0sCiAgICBvbkVycm9yOiAoZXJyb3IpID0+IHRvYXN0LmVycm9yKGVycm9yLm1lc3NhZ2UpLAogIH0pOwogIHJldHVybiAoCiAgICA8QWxlcnREaWFsb2c+CiAgICAgIDxBbGVydERpYWxvZ1RyaWdnZXIgYXNDaGlsZD48QnV0dG9uIHZhcmlhbnQ9Imdob3N0IiBzaXplPSJzbSIgZGlzYWJsZWQ9e3JlbW92ZS5pc1BlbmRpbmd9PkV4Y2x1aXI8L0J1dHRvbj48L0FsZXJ0RGlhbG9nVHJpZ2dlcj4KICAgICAgPEFsZXJ0RGlhbG9nQ29udGVudD48QWxlcnREaWFsb2dIZWFkZXI+PEFsZXJ0RGlhbG9nVGl0bGU+RXhjbHVpciBlc3RlIHRyYWJhbGhvPzwvQWxlcnREaWFsb2dUaXRsZT48QWxlcnREaWFsb2dEZXNjcmlwdGlvbj5BIHB1YmxpY2HDp8OjbyBzZXLDoSByZW1vdmlkYSBkbyBmZWVkLiBFc3NhIGHDp8OjbyBuw6NvIHBvZGUgc2VyIGRlc2ZlaXRhLjwvQWxlcnREaWFsb2dEZXNjcmlwdGlvbj48L0FsZXJ0RGlhbG9nSGVhZGVyPjxBbGVydERpYWxvZ0Zvb3Rlcj48QWxlcnREaWFsb2dDYW5jZWw+Q2FuY2VsYXI8L0FsZXJ0RGlhbG9nQ2FuY2VsPjxBbGVydERpYWxvZ0FjdGlvbiBvbkNsaWNrPXsoKSA9PiByZW1vdmUubXV0YXRlKCl9PkV4Y2x1aXIgdHJhYmFsaG88L0FsZXJ0RGlhbG9nQWN0aW9uPjwvQWxlcnREaWFsb2dGb290ZXI+PC9BbGVydERpYWxvZ0NvbnRlbnQ+CiAgICA8L0FsZXJ0RGlhbG9nPgogICk7Cn0=
+import { demoMode } from "@/lib/demo-mode";
+import { ProfessionTags } from "@/components/ProfessionTags";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { useMutation, useQueryClient, useSuspenseInfiniteQuery } from "@tanstack/react-query";
+import { Fragment, Suspense } from "react";
+import { Camera, MapPin } from "lucide-react";
+import { toast } from "sonner";
+import { useSessionUser } from "@/hooks/use-session";
+import { servicePostsQuery, SERVICE_PHOTOS_BUCKET } from "@/lib/service-posts";
+import { supabase } from "@/integrations/supabase/client";
+import { PersonAvatar } from "@/components/Avatar";
+import { ServicePostComposer } from "@/components/ServicePostComposer";
+import { DemoWorks } from "@/components/DemoWorks";
+import { SponsorSpot } from "@/components/SponsorSpot";
+import { Button } from "@/components/ui/button";
+import { AlertDialog, AlertDialogTrigger, AlertDialogContent, AlertDialogHeader, AlertDialogTitle, AlertDialogDescription, AlertDialogFooter, AlertDialogCancel, AlertDialogAction } from "@/components/ui/alert-dialog";
+
+export const Route = createFileRoute("/feed")({
+  head: () => ({ meta: [
+    { title: "Feed de trabalhos — Confia" },
+    { name: "description", content: "Veja fotos dos serviços realizados pelos profissionais do bairro e compartilhe seus trabalhos no Confia." },
+    { property: "og:title", content: "Feed de trabalhos — Confia" },
+    { property: "og:description", content: "Talentos do bairro, resultados de verdade. Conheça os trabalhos dos profissionais no Confia." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary_large_image" },
+  ] }),
+  loader: ({ context }) => context.queryClient.ensureInfiniteQueryData(servicePostsQuery()),
+  pendingComponent: () => <p className="p-8 text-center" role="status">Carregando trabalhos…</p>,
+  errorComponent: () => <p className="p-8 text-center">Não foi possível carregar os trabalhos. Atualize a página para tentar novamente.</p>,
+  notFoundComponent: () => <p className="p-8 text-center">Feed não encontrado.</p>,
+  component: WorkFeed,
+});
+
+function WorkFeed() {
+  const { data, fetchNextPage, hasNextPage, isFetchingNextPage, isFetchNextPageError } = useSuspenseInfiniteQuery(servicePostsQuery());
+  const { user, ready } = useSessionUser();
+  const posts = data.pages.flatMap((page) => page.posts);
+  return (
+    <main className="mx-auto max-w-5xl px-4 pb-16">
+      <section className="py-8 sm:py-12">
+        <p className="text-sm font-semibold uppercase tracking-widest text-primary">Feito no bairro</p>
+        <h1 className="mt-2 text-4xl font-extrabold sm:text-5xl">Talento que dá para ver.</h1>
+        <p className="mt-4 max-w-2xl text-muted-foreground">Fotos de serviços realizados por quem faz acontecer. Conheça os resultados e encontre seu próximo profissional de confiança.</p>
+      </section>
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:has-[section:only-child]:grid-cols-1 lg:has-[section:only-child]:max-w-2xl lg:mx-auto">
+        {!demoMode && <aside className="lg:sticky lg:top-32 lg:col-start-2 lg:row-start-1">
+          {ready && user ? <Suspense fallback={<p role="status" className="rounded-2xl border p-5">Carregando seu perfil…</p>}><ServicePostComposer userId={user.id} /></Suspense> : ready ? (
+            <div className="rounded-2xl border bg-card p-5"><Camera aria-hidden="true" className="size-7 text-primary" /><h2 className="mt-3 text-lg font-bold">Seu trabalho merece ser visto</h2><p className="mt-2 text-sm text-muted-foreground">Entre na sua conta para publicar fotos dos serviços que você realizou.</p><Button asChild className="mt-4 rounded-full"><Link to="/entrar" search={{ voltar: "/feed" }}>Entrar para publicar</Link></Button></div>
+          ) : <p role="status" className="rounded-2xl border p-5">Carregando…</p>}
+        </aside>}
+        <section aria-label="Trabalhos publicados" className="min-w-0 space-y-5 lg:col-start-1 lg:row-start-1">
+          {posts.length === 0 ? <DemoWorks withAdvertisement /> : posts.map((post, index) => (
+            <Fragment key={post.id}><article className="overflow-hidden rounded-2xl border bg-card shadow-sm">
+              <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 p-4">
+                <div className="flex min-w-0 items-center gap-3 rounded-lg">
+                  <PersonAvatar name={post.author?.display_name ?? "Profissional"} url={post.author?.avatarUrl} size={44} />
+                  <div className="min-w-0"><h2 className="truncate font-bold">{post.author?.display_name ?? "Profissional"}</h2><ProfessionTags profile={post.author} /></div>
+                </div>
+                {user?.id === post.author_id && <DeletePost postId={post.id} photoPath={post.photo_path} />}
+              </div>
+              {post.photoUrl ? <img src={post.photoUrl} alt={post.caption || `Serviço realizado por ${post.author?.display_name ?? "profissional do bairro"}`} width={800} height={600} loading={index === 0 ? "eager" : "lazy"} fetchPriority={index === 0 ? "high" : "auto"} className="aspect-[4/3] w-full bg-secondary object-contain" /> : <div className="flex aspect-[4/3] items-center justify-center bg-secondary p-4 text-sm text-muted-foreground">Foto indisponível. Atualize a página para tentar novamente.</div>}
+              <div className="space-y-3 p-4">
+                {post.caption && <p className="whitespace-pre-wrap break-words text-sm leading-relaxed">{post.caption}</p>}
+                <div className="flex items-center gap-1 text-xs text-muted-foreground"><MapPin aria-hidden="true" className="size-3.5 shrink-0" /><span>{[post.author?.neighborhood, post.author?.city].filter(Boolean).join(", ") || "Localidade não informada"}</span></div>
+                {post.author?.is_provider && <Link to="/p/$id" params={{ id: post.author_id }} className="inline-block text-sm font-semibold text-primary underline underline-offset-4">Ver perfil e avaliações</Link>}
+              </div>
+            </article>{index === 0 && <SponsorSpot placement="feed" />}</Fragment>
+          ))}
+          {posts.length > 0 && <DemoWorks />}
+          {isFetchNextPageError && <p role="alert" className="text-sm text-destructive">Não foi possível carregar mais trabalhos. Tente novamente.</p>}
+          {hasNextPage && <Button variant="secondary" className="w-full rounded-full" onClick={() => fetchNextPage()} disabled={isFetchingNextPage}>{isFetchingNextPage ? "Carregando…" : "Ver mais trabalhos"}</Button>}
+        </section>
+      </div>
+    </main>
+  );
+}
+
+function DeletePost({ postId, photoPath }: { postId: string; photoPath: string }) {
+  const qc = useQueryClient();
+  const remove = useMutation({
+    mutationFn: async () => {
+      const { data, error } = await supabase.from("service_posts").delete().eq("id", postId).select("id");
+      if (error || !data?.length) throw new Error("Não foi possível excluir este trabalho.");
+      const { error: photoError } = await supabase.storage.from(SERVICE_PHOTOS_BUCKET).remove([photoPath]);
+      return Boolean(photoError);
+    },
+    onSuccess: async (photoError) => {
+      toast.success("Trabalho excluído do feed.");
+      if (photoError) toast.error("O arquivo da foto não pôde ser removido, mas não aparece mais no feed.");
+      await qc.invalidateQueries({ queryKey: ["service-posts"] });
+    },
+    onError: (error) => toast.error(error.message),
+  });
+  return (
+    <AlertDialog>
+      <AlertDialogTrigger asChild><Button variant="ghost" size="sm" disabled={remove.isPending}>Excluir</Button></AlertDialogTrigger>
+      <AlertDialogContent><AlertDialogHeader><AlertDialogTitle>Excluir este trabalho?</AlertDialogTitle><AlertDialogDescription>A publicação será removida do feed. Essa ação não pode ser desfeita.</AlertDialogDescription></AlertDialogHeader><AlertDialogFooter><AlertDialogCancel>Cancelar</AlertDialogCancel><AlertDialogAction onClick={() => remove.mutate()}>Excluir trabalho</AlertDialogAction></AlertDialogFooter></AlertDialogContent>
+    </AlertDialog>
+  );
+}

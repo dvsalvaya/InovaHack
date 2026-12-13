@@ -1,1 +1,23 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyBnZXRQcm9mZXNzaW9uVGFncywgcHJvZmVzc2lvblRhZ3NTY2hlbWEsIFNVR0dFU1RFRF9QUk9GRVNTSU9OUyB9IGZyb20gIkAvbGliL3Byb2Zlc3Npb24tdGFncyI7CgpkZXNjcmliZSgiVGFncyBkZSBwcm9maXNzw6NvIiwgKCkgPT4gewogIGl0KCJwZXJtaXRlIHNlbGVjaW9uYXIgYXMgdHLDqnMgcHJvZmlzc8O1ZXMganVudGFzIiwgKCkgPT4gewogICAgZXhwZWN0KHByb2Zlc3Npb25UYWdzU2NoZW1hLnBhcnNlKFsiVHJhbmNpc3RhIiwgIk1hbmljdXJlIiwgIkNhYmVsZWlyZWlyYSJdKSkudG9FcXVhbChTVUdHRVNURURfUFJPRkVTU0lPTlMpOwogIH0pOwogIGl0KCJwZXJtaXRlIHByb2Zpc3PDtWVzIHBlcnNvbmFsaXphZGFzIGFsw6ltIGRhcyBzdWdlc3TDtWVzIiwgKCkgPT4gewogICAgZXhwZWN0KHByb2Zlc3Npb25UYWdzU2NoZW1hLnBhcnNlKFsiTWFuaWN1cmUiLCAiRGVzaWduZXIgZGUgc29icmFuY2VsaGFzIl0pKS50b0VxdWFsKFsiTWFuaWN1cmUiLCAiRGVzaWduZXIgZGUgc29icmFuY2VsaGFzIl0pOwogIH0pOwogIGl0KCJuw6NvIHJlcGV0ZSB1bWEgcHJvZmlzc8OjbyBhcGVuYXMgcG9yIGVzcGHDp29zIG91IGxldHJhcyBtYWnDunNjdWxhcyIsICgpID0+IHsKICAgIGV4cGVjdChwcm9mZXNzaW9uVGFnc1NjaGVtYS5wYXJzZShbIiBNYW5pY3VyZSAiLCAibWFuaWN1cmUiLCAiVHJhbmNpc3RhIl0pKS50b0VxdWFsKFsiTWFuaWN1cmUiLCAiVHJhbmNpc3RhIl0pOwogIH0pOwogIGl0KCJwcmVzZXJ2YSBhIHByb2Zpc3PDo28gYW50aWdhIGUgcGVybWl0ZSByZW1vdmVyIHRvZGFzIGFzIHRhZ3MiLCAoKSA9PiB7CiAgICBleHBlY3QoZ2V0UHJvZmVzc2lvblRhZ3MoeyBwcm9mZXNzaW9uOiAiVHJhbmNpc3RhIiB9KSkudG9FcXVhbChbIlRyYW5jaXN0YSJdKTsKICAgIGV4cGVjdChnZXRQcm9mZXNzaW9uVGFncyh7IHByb2Zlc3Npb246ICJUcmFuY2lzdGEiLCBwcm9mZXNzaW9uX3RhZ3M6IFtdIH0pKS50b0VxdWFsKFtdKTsKICAgIGV4cGVjdChwcm9mZXNzaW9uVGFnc1NjaGVtYS5wYXJzZShbXSkpLnRvRXF1YWwoW10pOwogIH0pOwogIGl0KCJyZWplaXRhIHRhZ3MgdmF6aWFzIG91IGxvbmdhcyBkZW1haXMiLCAoKSA9PiB7CiAgICBleHBlY3QocHJvZmVzc2lvblRhZ3NTY2hlbWEuc2FmZVBhcnNlKFsiICJdKS5zdWNjZXNzKS50b0JlKGZhbHNlKTsKICAgIGV4cGVjdChwcm9mZXNzaW9uVGFnc1NjaGVtYS5zYWZlUGFyc2UoWyJhIi5yZXBlYXQoODEpXSkuc3VjY2VzcykudG9CZShmYWxzZSk7CiAgfSk7Cn0pOw==
+import { describe, expect, it } from "vitest";
+import { getProfessionTags, professionTagsSchema, SUGGESTED_PROFESSIONS } from "@/lib/profession-tags";
+
+describe("Tags de profissão", () => {
+  it("permite selecionar as três profissões juntas", () => {
+    expect(professionTagsSchema.parse(["Trancista", "Manicure", "Cabeleireira"])).toEqual(SUGGESTED_PROFESSIONS);
+  });
+  it("permite profissões personalizadas além das sugestões", () => {
+    expect(professionTagsSchema.parse(["Manicure", "Designer de sobrancelhas"])).toEqual(["Manicure", "Designer de sobrancelhas"]);
+  });
+  it("não repete uma profissão apenas por espaços ou letras maiúsculas", () => {
+    expect(professionTagsSchema.parse([" Manicure ", "manicure", "Trancista"])).toEqual(["Manicure", "Trancista"]);
+  });
+  it("preserva a profissão antiga e permite remover todas as tags", () => {
+    expect(getProfessionTags({ profession: "Trancista" })).toEqual(["Trancista"]);
+    expect(getProfessionTags({ profession: "Trancista", profession_tags: [] })).toEqual([]);
+    expect(professionTagsSchema.parse([])).toEqual([]);
+  });
+  it("rejeita tags vazias ou longas demais", () => {
+    expect(professionTagsSchema.safeParse([" "]).success).toBe(false);
+    expect(professionTagsSchema.safeParse(["a".repeat(81)]).success).toBe(false);
+  });
+});

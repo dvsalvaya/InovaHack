@@ -1,1 +1,76 @@
-aW1wb3J0IHsgY3JlYXRlU2VydmVyRm4gfSBmcm9tICJAdGFuc3RhY2svcmVhY3Qtc3RhcnQiOwppbXBvcnQgeyB6IH0gZnJvbSAiem9kIjsKaW1wb3J0IHsgQVZBVEFSX0JVQ0tFVCwgaXNFeHRlcm5hbEF2YXRhclVybCwgaXNTdG9yYWdlQXZhdGFyUGF0aCB9IGZyb20gIkAvbGliL2F2YXRhciI7CgovLyBQdWJsaWMsIHJlYWQtb25seSB2aWV3cy4gUm93cyBhcmUgcmVhZGFibGUgb25seSBieSB0aGVpciBhdXRob3JzIHRocm91Z2ggdGhlIGRhdGFiYXNlCi8vIHJ1bGVzOyB0aGVzZSBoYW5kbGVycyBleHBvc2UgZXhhY3RseSB0aGUgcHVibGlzaGVkIGNvbHVtbnMgdG8gdmlzaXRvcnMuCmNvbnN0IFBBR0VfU0laRSA9IDIwOwpjb25zdCBTSUdOX1NFQ09ORFMgPSAzNjAwOwoKZnVuY3Rpb24gYXZhdGFyVXJsRm9yKHZhbHVlOiBzdHJpbmcgfCBudWxsIHwgdW5kZWZpbmVkLCB1cmxzOiBNYXA8c3RyaW5nIHwgbnVsbCwgc3RyaW5nIHwgbnVsbD4pIHsKICBpZiAoaXNFeHRlcm5hbEF2YXRhclVybCh2YWx1ZSkpIHJldHVybiB2YWx1ZTsKICBpZiAoaXNTdG9yYWdlQXZhdGFyUGF0aCh2YWx1ZSkpIHJldHVybiB1cmxzLmdldCh2YWx1ZSkgPz8gbnVsbDsKICByZXR1cm4gbnVsbDsKfQpjb25zdCBvZmZzZXQgPSB6Lm9iamVjdCh7IG9mZnNldDogei5udW1iZXIoKS5pbnQoKS5taW4oMCkubWF4KDEwMDAwMCkgfSk7CmNvbnN0IHRvcGljRmllbGRzID0gImlkLCBhdXRob3JfaWQsIHRpdGxlLCBhcmVhLCBib2R5LCBjcmVhdGVkX2F0LCBhdXRob3I6cHJvZmlsZXMhY29tbXVuaXR5X3RvcGljc19hdXRob3JfaWRfZmtleShkaXNwbGF5X25hbWUsIHByb2Zlc3Npb25fdGFncyksIGNvbW11bml0eV9yZXBsaWVzKGNvdW50KSIgYXMgY29uc3Q7CgpleHBvcnQgY29uc3QgbGlzdFNlcnZpY2VQb3N0cyA9IGNyZWF0ZVNlcnZlckZuKHsgbWV0aG9kOiAiR0VUIiB9KQogIC5pbnB1dFZhbGlkYXRvcigoZCkgPT4gb2Zmc2V0LnBhcnNlKGQpKQogIC5oYW5kbGVyKGFzeW5jICh7IGRhdGEgfSkgPT4gewogICAgY29uc3QgeyBzdXBhYmFzZUFkbWluIH0gPSBhd2FpdCBpbXBvcnQoIkAvaW50ZWdyYXRpb25zL3N1cGFiYXNlL2NsaWVudC5zZXJ2ZXIiKTsKICAgIGNvbnN0IHsgZGF0YTogcm93cywgZXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlQWRtaW4uZnJvbSgic2VydmljZV9wb3N0cyIpCiAgICAgIC5zZWxlY3QoImlkLCBhdXRob3JfaWQsIHBob3RvX3BhdGgsIGNhcHRpb24sIGNyZWF0ZWRfYXQsIGF1dGhvcjpwcm9maWxlcyFzZXJ2aWNlX3Bvc3RzX2F1dGhvcl9pZF9ma2V5KGlkLCBkaXNwbGF5X25hbWUsIGF2YXRhcl91cmwsIHByb2Zlc3Npb25fdGFncywgbmVpZ2hib3Job29kLCBjaXR5KSIpCiAgICAgIC5vcmRlcigiY3JlYXRlZF9hdCIsIHsgYXNjZW5kaW5nOiBmYWxzZSB9KS5vcmRlcigiaWQiLCB7IGFzY2VuZGluZzogZmFsc2UgfSkKICAgICAgLnJhbmdlKGRhdGEub2Zmc2V0LCBkYXRhLm9mZnNldCArIFBBR0VfU0laRSAtIDEpOwogICAgaWYgKGVycm9yKSB7IGNvbnNvbGUuZXJyb3IoZXJyb3IpOyB0aHJvdyBuZXcgRXJyb3IoIk7Do28gZm9pIHBvc3PDrXZlbCBjYXJyZWdhciBvcyB0cmFiYWxob3MuIik7IH0KICAgIGNvbnN0IGxpc3QgPSByb3dzID8/IFtdOwogICAgY29uc3QgcGhvdG9QYXRocyA9IEFycmF5LmZyb20obmV3IFNldChsaXN0Lm1hcCgocCkgPT4gcC5waG90b19wYXRoKSkpOwogICAgY29uc3QgYXZhdGFyUGF0aHMgPSBBcnJheS5mcm9tKG5ldyBTZXQobGlzdC5tYXAoKHApID0+IHAuYXV0aG9yPy5hdmF0YXJfdXJsKS5maWx0ZXIoaXNTdG9yYWdlQXZhdGFyUGF0aCkpKTsKICAgIGNvbnN0IHsgZGF0YTogcGhvdG9zIH0gPSBwaG90b1BhdGhzLmxlbmd0aAogICAgICA/IGF3YWl0IHN1cGFiYXNlQWRtaW4uc3RvcmFnZS5mcm9tKCJzZXJ2aWNlLXBob3RvcyIpLmNyZWF0ZVNpZ25lZFVybHMocGhvdG9QYXRocywgU0lHTl9TRUNPTkRTKQogICAgICA6IHsgZGF0YTogW10gfTsKICAgIGNvbnN0IHsgZGF0YTogYXZhdGFycyB9ID0gYXZhdGFyUGF0aHMubGVuZ3RoCiAgICAgID8gYXdhaXQgc3VwYWJhc2VBZG1pbi5zdG9yYWdlLmZyb20oQVZBVEFSX0JVQ0tFVCkuY3JlYXRlU2lnbmVkVXJscyhhdmF0YXJQYXRocywgU0lHTl9TRUNPTkRTKQogICAgICA6IHsgZGF0YTogW10gfTsKICAgIGNvbnN0IHVybHMgPSBuZXcgTWFwKChwaG90b3MgPz8gW10pLm1hcCgocCkgPT4gW3AucGF0aCwgcC5zaWduZWRVcmxdKSk7CiAgICBjb25zdCBhdmF0YXJVcmxzID0gbmV3IE1hcCgoYXZhdGFycyA/PyBbXSkubWFwKChhKSA9PiBbYS5wYXRoLCBhLnNpZ25lZFVybF0pKTsKICAgIHJldHVybiB7CiAgICAgIHBvc3RzOiBsaXN0Lm1hcCgocCkgPT4gKHsKICAgICAgICAuLi5wLAogICAgICAgIHBob3RvVXJsOiB1cmxzLmdldChwLnBob3RvX3BhdGgpID8/IG51bGwsCiAgICAgICAgYXV0aG9yOiBwLmF1dGhvciA/IHsgLi4ucC5hdXRob3IsIGF2YXRhclVybDogYXZhdGFyVXJsRm9yKHAuYXV0aG9yLmF2YXRhcl91cmwsIGF2YXRhclVybHMpIH0gOiBwLmF1dGhvciwKICAgICAgfSkpLAogICAgICBuZXh0T2Zmc2V0OiBsaXN0Lmxlbmd0aCA9PT0gUEFHRV9TSVpFID8gZGF0YS5vZmZzZXQgKyBQQUdFX1NJWkUgOiB1bmRlZmluZWQsCiAgICB9OwogIH0pOwoKZXhwb3J0IGNvbnN0IGxpc3RDb21tdW5pdHlUb3BpY3MgPSBjcmVhdGVTZXJ2ZXJGbih7IG1ldGhvZDogIkdFVCIgfSkKICAuaW5wdXRWYWxpZGF0b3IoKGQpID0+IG9mZnNldC5wYXJzZShkKSkKICAuaGFuZGxlcihhc3luYyAoeyBkYXRhIH0pID0+IHsKICAgIGNvbnN0IHsgc3VwYWJhc2VBZG1pbiB9ID0gYXdhaXQgaW1wb3J0KCJAL2ludGVncmF0aW9ucy9zdXBhYmFzZS9jbGllbnQuc2VydmVyIik7CiAgICBjb25zdCB7IGRhdGE6IHJvd3MsIGVycm9yIH0gPSBhd2FpdCBzdXBhYmFzZUFkbWluLmZyb20oImNvbW11bml0eV90b3BpY3MiKS5zZWxlY3QodG9waWNGaWVsZHMpLm9yZGVyKCJjcmVhdGVkX2F0IiwgeyBhc2NlbmRpbmc6IGZhbHNlIH0pLm9yZGVyKCJpZCIsIHsgYXNjZW5kaW5nOiBmYWxzZSB9KS5yYW5nZShkYXRhLm9mZnNldCwgZGF0YS5vZmZzZXQgKyBQQUdFX1NJWkUgLSAxKTsKICAgIGlmIChlcnJvcikgeyBjb25zb2xlLmVycm9yKGVycm9yKTsgdGhyb3cgbmV3IEVycm9yKCJOw6NvIGZvaSBwb3Nzw612ZWwgY2FycmVnYXIgYSBjb211bmlkYWRlLiIpOyB9CiAgICByZXR1cm4geyByb3dzOiByb3dzID8/IFtdLCBuZXh0OiByb3dzPy5sZW5ndGggPT09IFBBR0VfU0laRSA/IGRhdGEub2Zmc2V0ICsgUEFHRV9TSVpFIDogdW5kZWZpbmVkIH07CiAgfSk7CgpleHBvcnQgY29uc3QgZ2V0Q29tbXVuaXR5VG9waWMgPSBjcmVhdGVTZXJ2ZXJGbih7IG1ldGhvZDogIkdFVCIgfSkKICAuaW5wdXRWYWxpZGF0b3IoKGQpID0+IHoub2JqZWN0KHsgaWQ6IHoudXVpZCgpIH0pLnBhcnNlKGQpKQogIC5oYW5kbGVyKGFzeW5jICh7IGRhdGEgfSkgPT4gewogICAgY29uc3QgeyBzdXBhYmFzZUFkbWluIH0gPSBhd2FpdCBpbXBvcnQoIkAvaW50ZWdyYXRpb25zL3N1cGFiYXNlL2NsaWVudC5zZXJ2ZXIiKTsKICAgIGNvbnN0IHsgZGF0YTogcm93LCBlcnJvciB9ID0gYXdhaXQgc3VwYWJhc2VBZG1pbi5mcm9tKCJjb21tdW5pdHlfdG9waWNzIikuc2VsZWN0KHRvcGljRmllbGRzKS5lcSgiaWQiLCBkYXRhLmlkKS5tYXliZVNpbmdsZSgpOwogICAgaWYgKGVycm9yKSB7IGNvbnNvbGUuZXJyb3IoZXJyb3IpOyB0aHJvdyBuZXcgRXJyb3IoIk7Do28gZm9pIHBvc3PDrXZlbCBjYXJyZWdhciBhIGNvbnZlcnNhLiIpOyB9CiAgICByZXR1cm4gcm93OwogIH0pOwoKZXhwb3J0IGNvbnN0IGxpc3RDb21tdW5pdHlSZXBsaWVzID0gY3JlYXRlU2VydmVyRm4oeyBtZXRob2Q6ICJHRVQiIH0pCiAgLmlucHV0VmFsaWRhdG9yKChkKSA9PiBvZmZzZXQuZXh0ZW5kKHsgaWQ6IHoudXVpZCgpIH0pLnBhcnNlKGQpKQogIC5oYW5kbGVyKGFzeW5jICh7IGRhdGEgfSkgPT4gewogICAgY29uc3QgeyBzdXBhYmFzZUFkbWluIH0gPSBhd2FpdCBpbXBvcnQoIkAvaW50ZWdyYXRpb25zL3N1cGFiYXNlL2NsaWVudC5zZXJ2ZXIiKTsKICAgIGNvbnN0IHsgZGF0YTogcm93cywgZXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlQWRtaW4uZnJvbSgiY29tbXVuaXR5X3JlcGxpZXMiKS5zZWxlY3QoImlkLCBhdXRob3JfaWQsIGJvZHksIGNyZWF0ZWRfYXQsIGF1dGhvcjpwcm9maWxlcyFjb21tdW5pdHlfcmVwbGllc19hdXRob3JfaWRfZmtleShkaXNwbGF5X25hbWUsIHByb2Zlc3Npb25fdGFncykiKS5lcSgidG9waWNfaWQiLCBkYXRhLmlkKS5vcmRlcigiY3JlYXRlZF9hdCIpLm9yZGVyKCJpZCIpLnJhbmdlKGRhdGEub2Zmc2V0LCBkYXRhLm9mZnNldCArIFBBR0VfU0laRSAtIDEpOwogICAgaWYgKGVycm9yKSB7IGNvbnNvbGUuZXJyb3IoZXJyb3IpOyB0aHJvdyBuZXcgRXJyb3IoIk7Do28gZm9pIHBvc3PDrXZlbCBjYXJyZWdhciBhcyByZXNwb3N0YXMuIik7IH0KICAgIHJldHVybiB7IHJvd3M6IHJvd3MgPz8gW10sIG5leHQ6IHJvd3M/Lmxlbmd0aCA9PT0gUEFHRV9TSVpFID8gZGF0YS5vZmZzZXQgKyBQQUdFX1NJWkUgOiB1bmRlZmluZWQgfTsKICB9KTsK
+import { createServerFn } from "@tanstack/react-start";
+import { uuidText } from "./uuid-text";
+import { z } from "zod";
+import { AVATAR_BUCKET, isExternalAvatarUrl, isStorageAvatarPath } from "@/lib/avatar";
+
+// Public, read-only views. Rows are readable only by their authors through the database
+// rules; these handlers expose exactly the published columns to visitors.
+const PAGE_SIZE = 20;
+const SIGN_SECONDS = 3600;
+
+function avatarUrlFor(value: string | null | undefined, urls: Map<string | null, string | null>) {
+  if (isExternalAvatarUrl(value)) return value;
+  if (isStorageAvatarPath(value)) return urls.get(value) ?? null;
+  return null;
+}
+
+const offset = z.object({ offset: z.number().int().min(0).max(100000) });
+const topicFields = "id, author_id, title, area, body, created_at, author:profiles!community_topics_author_id_fkey(display_name, profession_tags, is_provider), community_replies(count)" as const;
+
+export const listServicePosts = createServerFn({ method: "GET" })
+  .inputValidator((d) => offset.extend({ authorId: uuidText.optional() }).parse(d))
+  .handler(async ({ data }) => {
+    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+    const posts = supabaseAdmin.from("service_posts")
+      .select("id, author_id, photo_path, caption, created_at, author:profiles!service_posts_author_id_fkey(id, display_name, avatar_url, profession_tags, neighborhood, city, is_provider)")
+      .order("created_at", { ascending: false }).order("id", { ascending: false });
+    if (data.authorId) posts.eq("author_id", data.authorId);
+    const { data: rows, error } = await posts.range(data.offset, data.offset + (data.authorId ? 3 : PAGE_SIZE) - 1);
+    if (error) { console.error(error); throw new Error("Não foi possível carregar os trabalhos."); }
+    const list = rows ?? [];
+    const photoPaths = Array.from(new Set(list.map((p) => p.photo_path)));
+    const avatarPaths = Array.from(new Set(list.map((p) => p.author?.is_provider ? p.author.avatar_url : null).filter(isStorageAvatarPath)));
+    const { data: photos } = photoPaths.length
+      ? await supabaseAdmin.storage.from("service-photos").createSignedUrls(photoPaths, SIGN_SECONDS)
+      : { data: [] };
+    const { data: avatars } = avatarPaths.length
+      ? await supabaseAdmin.storage.from(AVATAR_BUCKET).createSignedUrls(avatarPaths, SIGN_SECONDS)
+      : { data: [] };
+    const urls = new Map((photos ?? []).map((p) => [p.path, p.signedUrl]));
+    const avatarUrls = new Map((avatars ?? []).map((a) => [a.path, a.signedUrl]));
+    return {
+      posts: list.map((p) => ({
+        ...p,
+        photoUrl: urls.get(p.photo_path) ?? null,
+        author: p.author ? { ...p.author, avatarUrl: p.author.is_provider ? avatarUrlFor(p.author.avatar_url, avatarUrls) : null } : p.author,
+      })),
+      nextOffset: list.length === PAGE_SIZE ? data.offset + PAGE_SIZE : undefined,
+    };
+  });
+
+export const listCommunityTopics = createServerFn({ method: "GET" })
+  .inputValidator((d) => offset.parse(d))
+  .handler(async ({ data }) => {
+    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+    const { data: rows, error } = await supabaseAdmin.from("community_topics").select(topicFields).order("created_at", { ascending: false }).order("id", { ascending: false }).range(data.offset, data.offset + PAGE_SIZE - 1);
+    if (error) { console.error(error); throw new Error("Não foi possível carregar a comunidade."); }
+    return { rows: rows ?? [], next: rows?.length === PAGE_SIZE ? data.offset + PAGE_SIZE : undefined };
+  });
+
+export const getCommunityTopic = createServerFn({ method: "GET" })
+  .inputValidator((d) => z.object({ id: uuidText }).parse(d))
+  .handler(async ({ data }) => {
+    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+    const { data: row, error } = await supabaseAdmin.from("community_topics").select(topicFields).eq("id", data.id).maybeSingle();
+    if (error) { console.error(error); throw new Error("Não foi possível carregar a conversa."); }
+    return row;
+  });
+
+export const listCommunityReplies = createServerFn({ method: "GET" })
+  .inputValidator((d) => offset.extend({ id: uuidText }).parse(d))
+  .handler(async ({ data }) => {
+    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+    const { data: rows, error } = await supabaseAdmin.from("community_replies").select("id, author_id, body, created_at, author:profiles!community_replies_author_id_fkey(display_name, profession_tags, is_provider)").eq("topic_id", data.id).order("created_at").order("id").range(data.offset, data.offset + PAGE_SIZE - 1);
+    if (error) { console.error(error); throw new Error("Não foi possível carregar as respostas."); }
+    return { rows: rows ?? [], next: rows?.length === PAGE_SIZE ? data.offset + PAGE_SIZE : undefined };
+  });

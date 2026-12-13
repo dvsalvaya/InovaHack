@@ -1,1 +1,52 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlLCB1c2VOYXZpZ2F0ZSB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgdG9hc3QgfSBmcm9tICJzb25uZXIiOwppbXBvcnQgeyBzdXBhYmFzZSB9IGZyb20gIkAvaW50ZWdyYXRpb25zL3N1cGFiYXNlL2NsaWVudCI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwppbXBvcnQgeyBJbnB1dCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9pbnB1dCI7CmltcG9ydCB7IExhYmVsIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2xhYmVsIjsKCmV4cG9ydCBjb25zdCBSb3V0ZSA9IGNyZWF0ZUZpbGVSb3V0ZSgiL3Jlc2V0LXBhc3N3b3JkIikoewogIGhlYWQ6ICgpID0+ICh7CiAgICBtZXRhOiBbCiAgICAgIHsgdGl0bGU6ICJOb3ZhIHNlbmhhIHwgQ29uZmlhIiB9LAogICAgICB7IG5hbWU6ICJkZXNjcmlwdGlvbiIsIGNvbnRlbnQ6ICJEZWZpbmEgdW1hIG5vdmEgc2VuaGEuIiB9LAogICAgICB7IHByb3BlcnR5OiAib2c6dGl0bGUiLCBjb250ZW50OiAiTm92YSBzZW5oYSB8IENvbmZpYSIgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOmRlc2NyaXB0aW9uIiwgY29udGVudDogIkRlZmluYSB1bWEgbm92YSBzZW5oYS4iIH0sCiAgICAgIHsgcHJvcGVydHk6ICJvZzp0eXBlIiwgY29udGVudDogIndlYnNpdGUiIH0sCiAgICAgIHsgbmFtZTogInR3aXR0ZXI6Y2FyZCIsIGNvbnRlbnQ6ICJzdW1tYXJ5IiB9LAogICAgICB7IG5hbWU6ICJyb2JvdHMiLCBjb250ZW50OiAibm9pbmRleCIgfSwKICAgIF0sCiAgfSksCiAgY29tcG9uZW50OiBSZXNldCwKfSk7CgpmdW5jdGlvbiBSZXNldCgpIHsKICBjb25zdCBbcHcsIHNldFB3XSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBuYXZpZ2F0ZSA9IHVzZU5hdmlnYXRlKCk7CiAgYXN5bmMgZnVuY3Rpb24gc3VibWl0KGU6IFJlYWN0LkZvcm1FdmVudCkgewogICAgZS5wcmV2ZW50RGVmYXVsdCgpOwogICAgaWYgKHB3Lmxlbmd0aCA8IDYpIHsgdG9hc3QuZXJyb3IoIkEgc2VuaGEgcHJlY2lzYSBkZSBwZWxvIG1lbm9zIDYgY2FyYWN0ZXJlcyIpOyByZXR1cm47IH0KICAgIGNvbnN0IHsgZXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlLmF1dGgudXBkYXRlVXNlcih7IHBhc3N3b3JkOiBwdyB9KTsKICAgIGlmIChlcnJvcikgeyB0b2FzdC5lcnJvcihlcnJvci5tZXNzYWdlKTsgcmV0dXJuOyB9CiAgICB0b2FzdC5zdWNjZXNzKCJTZW5oYSBhdHVhbGl6YWRhISIpOwogICAgbmF2aWdhdGUoeyB0bzogIi9tZXUtcGVyZmlsIiB9KTsKICB9CiAgcmV0dXJuICgKICAgIDxtYWluIGNsYXNzTmFtZT0ibXgtYXV0byBtYXgtdy1tZCBweC00IHB5LTEyIj4KICAgICAgPGgxIGNsYXNzTmFtZT0idGV4dC0zeGwgZm9udC1leHRyYWJvbGQiPk5vdmEgc2VuaGE8L2gxPgogICAgICA8Zm9ybSBvblN1Ym1pdD17c3VibWl0fSBjbGFzc05hbWU9Im10LTYgc3BhY2UteS00Ij4KICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0xLjUiPjxMYWJlbCBodG1sRm9yPSJwdyI+Tm92YSBzZW5oYTwvTGFiZWw+PElucHV0IGlkPSJwdyIgdHlwZT0icGFzc3dvcmQiIHZhbHVlPXtwd30gb25DaGFuZ2U9eyhlKSA9PiBzZXRQdyhlLnRhcmdldC52YWx1ZSl9IC8+PC9kaXY+CiAgICAgICAgPEJ1dHRvbiB0eXBlPSJzdWJtaXQiIGNsYXNzTmFtZT0idy1mdWxsIHJvdW5kZWQtZnVsbCI+U2FsdmFyIHNlbmhhPC9CdXR0b24+CiAgICAgIDwvZm9ybT4KICAgIDwvbWFpbj4KICApOwp9Cg==
+import { demoMode } from "@/lib/demo-mode";
+import { useSessionUser } from "@/hooks/use-session";
+import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
+import { useState } from "react";
+import { toast } from "sonner";
+import { supabase } from "@/integrations/supabase/client";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+
+export const Route = createFileRoute("/reset-password")({
+  head: () => ({
+    meta: [
+      { title: "Nova senha | Confia" },
+      { name: "description", content: "Defina uma nova senha." },
+      { property: "og:title", content: "Nova senha | Confia" },
+      { property: "og:description", content: "Defina uma nova senha." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+      { name: "robots", content: "noindex" },
+    ],
+  }),
+  component: Reset,
+});
+
+function Reset() {
+  const [pw, setPw] = useState("");
+  const navigate = useNavigate();
+  const { ready, user } = useSessionUser();
+  if (!ready) return <p className="p-8 text-center">Verificando link…</p>;
+  if (!user) return <main className="mx-auto max-w-md px-4 py-12">
+    <p>{demoMode ? "Recuperação indisponível na demonstração." : "Link inválido ou expirado. Solicite uma nova recuperação de senha."}</p>
+    <Link className="text-primary underline" to={demoMode ? "/" : "/entrar"}>Voltar</Link>
+  </main>;
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    if (pw.length < 6) { toast.error("A senha precisa de pelo menos 6 caracteres"); return; }
+    const { error } = await supabase.auth.updateUser({ password: pw });
+    if (error) { toast.error(error.message); return; }
+    toast.success("Senha atualizada!");
+    navigate({ to: "/meu-perfil" });
+  }
+  return (
+    <main className="mx-auto max-w-md px-4 py-12">
+      <h1 className="text-3xl font-extrabold">Nova senha</h1>
+      <form onSubmit={submit} className="mt-6 space-y-4">
+        <div className="space-y-1.5"><Label htmlFor="pw">Nova senha</Label><Input id="pw" type="password" value={pw} onChange={(e) => setPw(e.target.value)} /></div>
+        <Button type="submit" className="w-full rounded-full">Salvar senha</Button>
+      </form>
+    </main>
+  );
+}

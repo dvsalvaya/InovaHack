@@ -1,1 +1,13 @@
-aW1wb3J0IHsgaW5maW5pdGVRdWVyeU9wdGlvbnMgfSBmcm9tICJAdGFuc3RhY2svcmVhY3QtcXVlcnkiOwppbXBvcnQgeyBsaXN0U2VydmljZVBvc3RzIH0gZnJvbSAiQC9saWIvcHVibGljLXJlYWRzLmZ1bmN0aW9ucyI7CgpleHBvcnQgY29uc3QgU0VSVklDRV9QSE9UT1NfQlVDS0VUID0gInNlcnZpY2UtcGhvdG9zIjsKCmV4cG9ydCBjb25zdCBzZXJ2aWNlUG9zdHNRdWVyeSA9ICgpID0+IGluZmluaXRlUXVlcnlPcHRpb25zKHsKICBxdWVyeUtleTogWyJzZXJ2aWNlLXBvc3RzIl0sCiAgaW5pdGlhbFBhZ2VQYXJhbTogMCwKICBzdGFsZVRpbWU6IDUgKiA2MCAqIDEwMDAsCiAgcXVlcnlGbjogKHsgcGFnZVBhcmFtIH0pID0+IGxpc3RTZXJ2aWNlUG9zdHMoeyBkYXRhOiB7IG9mZnNldDogcGFnZVBhcmFtIH0gfSksCiAgZ2V0TmV4dFBhZ2VQYXJhbTogKGxhc3RQYWdlKSA9PiBsYXN0UGFnZS5uZXh0T2Zmc2V0LAp9KTsK
+import { demoMode } from "@/lib/demo-mode";
+import { infiniteQueryOptions } from "@tanstack/react-query";
+import { listServicePosts } from "@/lib/public-reads.functions";
+
+export const SERVICE_PHOTOS_BUCKET = "service-photos";
+
+export const servicePostsQuery = () => infiniteQueryOptions({
+  queryKey: ["service-posts"],
+  initialPageParam: 0,
+  staleTime: 5 * 60 * 1000,
+  queryFn: ({ pageParam }) => demoMode ? Promise.resolve({ posts: [], nextOffset: undefined }) : listServicePosts({ data: { offset: pageParam } }),
+  getNextPageParam: (lastPage) => lastPage.nextOffset,
+});

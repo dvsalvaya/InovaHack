@@ -1,1 +1,11 @@
-ewogICJ2ZXJzaW9uIjogMSwKICAiYXNzZXRfaWQiOiAiN2I4YjMxZGItMGY5OS00MzE3LTgzZjYtYTA3Yzg4YjA0MzA5IiwKICAicHJvamVjdF9pZCI6ICJiODE5MDg1ZC1jNTBjLTQ0YzYtOWMwNy00OGRmYTM2ZDc4MDYiLAogICJ1cmwiOiAiL19fbDVlL2Fzc2V0cy12MS83YjhiMzFkYi0wZjk5LTQzMTctODNmNi1hMDdjODhiMDQzMDkvZGVtby1iYXJiZXIuanBnIiwKICAicjJfa2V5IjogImEvdjEvYjgxOTA4NWQtYzUwYy00NGM2LTljMDctNDhkZmEzNmQ3ODA2LzdiOGIzMWRiLTBmOTktNDMxNy04M2Y2LWEwN2M4OGIwNDMwOS9kZW1vLWJhcmJlci5qcGciLAogICJvcmlnaW5hbF9maWxlbmFtZSI6ICJkZW1vLWJhcmJlci5qcGciLAogICJzaXplIjogNTI2ODMwLAogICJjb250ZW50X3R5cGUiOiAiaW1hZ2UvanBlZyIsCiAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMi0xMlQyMDoyMzoxMFoiCn0K
+{
+  "version": 1,
+  "asset_id": "7b8b31db-0f99-4317-83f6-a07c88b04309",
+  "project_id": "b819085d-c50c-44c6-9c07-48dfa36d7806",
+  "url": "/__l5e/assets-v1/7b8b31db-0f99-4317-83f6-a07c88b04309/demo-barber.jpg",
+  "r2_key": "a/v1/b819085d-c50c-44c6-9c07-48dfa36d7806/7b8b31db-0f99-4317-83f6-a07c88b04309/demo-barber.jpg",
+  "original_filename": "demo-barber.jpg",
+  "size": 526830,
+  "content_type": "image/jpeg",
+  "created_at": "2026-12-12T20:23:10Z"
+}

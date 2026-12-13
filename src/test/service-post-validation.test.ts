@@ -1,1 +1,30 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyBjYW5QdWJsaXNoU2VydmljZVBvc3QsIE1BWF9QSE9UT19TSVpFLCBwb3N0Q2FwdGlvblNjaGVtYSwgdmFsaWRhdGVTZXJ2aWNlUGhvdG8gfSBmcm9tICJAL2xpYi9zZXJ2aWNlLXBvc3QtdmFsaWRhdGlvbiI7CgpkZXNjcmliZSgiRm90b3MgZG9zIHNlcnZpw6dvcyByZWFsaXphZG9zIiwgKCkgPT4gewogIGl0KCJleGlnZSB1bWEgZm90byBwYXJhIHB1YmxpY2FyIiwgKCkgPT4geyBleHBlY3QoKCkgPT4gdmFsaWRhdGVTZXJ2aWNlUGhvdG8obnVsbCkpLnRvVGhyb3coIkVzY29saGEgdW1hIGZvdG8iKTsgfSk7CiAgaXQoImFjZWl0YSBKUEcsIFBORyBlIFdlYlAiLCAoKSA9PiB7CiAgICBleHBlY3QodmFsaWRhdGVTZXJ2aWNlUGhvdG8oeyB0eXBlOiAiaW1hZ2UvanBlZyIsIHNpemU6IDEwMCB9KSkudG9CZSgianBnIik7CiAgICBleHBlY3QodmFsaWRhdGVTZXJ2aWNlUGhvdG8oeyB0eXBlOiAiaW1hZ2UvcG5nIiwgc2l6ZTogMTAwIH0pKS50b0JlKCJwbmciKTsKICAgIGV4cGVjdCh2YWxpZGF0ZVNlcnZpY2VQaG90byh7IHR5cGU6ICJpbWFnZS93ZWJwIiwgc2l6ZTogMTAwIH0pKS50b0JlKCJ3ZWJwIik7CiAgICBleHBlY3QoKCkgPT4gdmFsaWRhdGVTZXJ2aWNlUGhvdG8oeyB0eXBlOiAiaW1hZ2Uvc3ZnK3htbCIsIHNpemU6IDEwMCB9KSkudG9UaHJvdygiSlBHLCBQTkcgb3UgV2ViUCIpOwogIH0pOwogIGl0KCJsaW1pdGEgbyBhcnF1aXZvIGEgNSBNQiBlIHJlamVpdGEgYXJxdWl2b3MgdmF6aW9zIiwgKCkgPT4gewogICAgZXhwZWN0KHZhbGlkYXRlU2VydmljZVBob3RvKHsgdHlwZTogImltYWdlL2pwZWciLCBzaXplOiBNQVhfUEhPVE9fU0laRSB9KSkudG9CZSgianBnIik7CiAgICBleHBlY3QoKCkgPT4gdmFsaWRhdGVTZXJ2aWNlUGhvdG8oeyB0eXBlOiAiaW1hZ2UvanBlZyIsIHNpemU6IE1BWF9QSE9UT19TSVpFICsgMSB9KSkudG9UaHJvdygiNSBNQiIpOwogICAgZXhwZWN0KCgpID0+IHZhbGlkYXRlU2VydmljZVBob3RvKHsgdHlwZTogImltYWdlL2pwZWciLCBzaXplOiAwIH0pKS50b1Rocm93KCJ2YXppYSIpOwogIH0pOwogIGl0KCJhY2VpdGEgbGVnZW5kYSBvcGNpb25hbCBjb20gYXTDqSBtaWwgY2FyYWN0ZXJlcyIsICgpID0+IHsKICAgIGV4cGVjdChwb3N0Q2FwdGlvblNjaGVtYS5wYXJzZSgiIikpLnRvQmUoIiIpOwogICAgZXhwZWN0KHBvc3RDYXB0aW9uU2NoZW1hLnBhcnNlKCIgIFVuaGFzIHJlYWxpemFkYXMgICIpKS50b0JlKCJVbmhhcyByZWFsaXphZGFzIik7CiAgICBleHBlY3QocG9zdENhcHRpb25TY2hlbWEucGFyc2UoImEiLnJlcGVhdCgxMDAwKSkpLnRvSGF2ZUxlbmd0aCgxMDAwKTsKICAgIGV4cGVjdChwb3N0Q2FwdGlvblNjaGVtYS5zYWZlUGFyc2UoImEiLnJlcGVhdCgxMDAxKSkuc3VjY2VzcykudG9CZShmYWxzZSk7CiAgfSk7CiAgaXQoInNvbWVudGUgcGVybWl0ZSBwdWJsaWNhciBlbSBub21lIGRvIHByw7NwcmlvIHByZXN0YWRvciBjb25lY3RhZG8iLCAoKSA9PiB7CiAgICBleHBlY3QoY2FuUHVibGlzaFNlcnZpY2VQb3N0KCJhIiwgeyBpZDogImEiLCBpc19wcm92aWRlcjogdHJ1ZSB9KSkudG9CZSh0cnVlKTsKICAgIGV4cGVjdChjYW5QdWJsaXNoU2VydmljZVBvc3QoImEiLCB7IGlkOiAiYSIsIGlzX3Byb3ZpZGVyOiBmYWxzZSB9KSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QoY2FuUHVibGlzaFNlcnZpY2VQb3N0KHVuZGVmaW5lZCwgeyBpZDogImEiLCBpc19wcm92aWRlcjogdHJ1ZSB9KSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QoY2FuUHVibGlzaFNlcnZpY2VQb3N0KCJiIiwgeyBpZDogImEiLCBpc19wcm92aWRlcjogdHJ1ZSB9KSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QoY2FuUHVibGlzaFNlcnZpY2VQb3N0KCJhIiwgbnVsbCkpLnRvQmUoZmFsc2UpOwogIH0pOwp9KTs=
+import { describe, expect, it } from "vitest";
+import { canPublishServicePost, MAX_PHOTO_SIZE, postCaptionSchema, validateServicePhoto } from "@/lib/service-post-validation";
+
+describe("Fotos dos serviços realizados", () => {
+  it("exige uma foto para publicar", () => { expect(() => validateServicePhoto(null)).toThrow("Escolha uma foto"); });
+  it("aceita JPG, PNG e WebP", () => {
+    expect(validateServicePhoto({ type: "image/jpeg", size: 100 })).toBe("jpg");
+    expect(validateServicePhoto({ type: "image/png", size: 100 })).toBe("png");
+    expect(validateServicePhoto({ type: "image/webp", size: 100 })).toBe("webp");
+    expect(() => validateServicePhoto({ type: "image/svg+xml", size: 100 })).toThrow("JPG, PNG ou WebP");
+  });
+  it("limita o arquivo a 5 MB e rejeita arquivos vazios", () => {
+    expect(validateServicePhoto({ type: "image/jpeg", size: MAX_PHOTO_SIZE })).toBe("jpg");
+    expect(() => validateServicePhoto({ type: "image/jpeg", size: MAX_PHOTO_SIZE + 1 })).toThrow("5 MB");
+    expect(() => validateServicePhoto({ type: "image/jpeg", size: 0 })).toThrow("vazia");
+  });
+  it("aceita legenda opcional com até mil caracteres", () => {
+    expect(postCaptionSchema.parse("")).toBe("");
+    expect(postCaptionSchema.parse("  Unhas realizadas  ")).toBe("Unhas realizadas");
+    expect(postCaptionSchema.parse("a".repeat(1000))).toHaveLength(1000);
+    expect(postCaptionSchema.safeParse("a".repeat(1001)).success).toBe(false);
+  });
+  it("somente permite publicar em nome do próprio prestador conectado", () => {
+    expect(canPublishServicePost("a", { id: "a", is_provider: true })).toBe(true);
+    expect(canPublishServicePost("a", { id: "a", is_provider: false })).toBe(false);
+    expect(canPublishServicePost(undefined, { id: "a", is_provider: true })).toBe(false);
+    expect(canPublishServicePost("b", { id: "a", is_provider: true })).toBe(false);
+    expect(canPublishServicePost("a", null)).toBe(false);
+  });
+});

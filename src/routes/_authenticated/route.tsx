@@ -1,1 +1,14 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlLCBPdXRsZXQsIHJlZGlyZWN0IH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHN1cGFiYXNlIH0gZnJvbSAiQC9pbnRlZ3JhdGlvbnMvc3VwYWJhc2UvY2xpZW50IjsKCmV4cG9ydCBjb25zdCBSb3V0ZSA9IGNyZWF0ZUZpbGVSb3V0ZSgiL19hdXRoZW50aWNhdGVkIikoewogIHNzcjogZmFsc2UsCiAgYmVmb3JlTG9hZDogYXN5bmMgKCkgPT4gewogICAgY29uc3QgeyBkYXRhIH0gPSBhd2FpdCBzdXBhYmFzZS5hdXRoLmdldFVzZXIoKTsKICAgIGlmICghZGF0YS51c2VyKSB0aHJvdyByZWRpcmVjdCh7IHRvOiAiL2VudHJhciIgfSk7CiAgICByZXR1cm4geyB1c2VySWQ6IGRhdGEudXNlci5pZCB9OwogIH0sCiAgY29tcG9uZW50OiAoKSA9PiA8T3V0bGV0IC8+LAp9KTsK
+import { demoMode } from "@/lib/demo-mode";
+import { createFileRoute, Outlet, redirect } from "@tanstack/react-router";
+import { supabase } from "@/integrations/supabase/client";
+
+export const Route = createFileRoute("/_authenticated")({
+  ssr: false,
+  beforeLoad: async ({ location }) => {
+    if (demoMode) throw redirect({ to: "/entrar" });
+    const { data } = await supabase.auth.getUser();
+    if (!data.user) throw redirect({ to: "/entrar", search: { voltar: location.pathname } });
+    return { userId: data.user.id };
+  },
+  component: () => <Outlet />,
+});

@@ -1,1 +1,284 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlLCBMaW5rLCB1c2VIeWRyYXRlZCB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyB1c2VFZmZlY3QsIHVzZVJlZiwgdXNlU3RhdGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IHVzZVF1ZXJ5LCB1c2VTdXNwZW5zZVF1ZXJ5IH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXF1ZXJ5IjsKaW1wb3J0IHsgeiB9IGZyb20gInpvZCI7CmltcG9ydCB7IEFycm93UmlnaHQsIExvY2F0ZUZpeGVkLCBTZWFyY2gsIFNsaWRlcnNIb3Jpem9udGFsLCBTdGFyLCBYIH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKaW1wb3J0IHsgcHJvZmlsZVF1ZXJ5LCBwcm92aWRlcnNRdWVyeSB9IGZyb20gIkAvbGliL3F1ZXJpZXMiOwppbXBvcnQgeyB1c2VTZXNzaW9uVXNlciB9IGZyb20gIkAvaG9va3MvdXNlLXNlc3Npb24iOwppbXBvcnQgeyB1c2VQcm9maWxlQXZhdGFyVXJscyB9IGZyb20gIkAvaG9va3MvdXNlLWF2YXRhci11cmxzIjsKaW1wb3J0IHsgUEFZTUVOVF9NRVRIT0RTLCBwYXltZW50TGFiZWwgfSBmcm9tICJAL2xpYi9wYXltZW50cyI7CmltcG9ydCB7IFBlcnNvbkF2YXRhciB9IGZyb20gIkAvY29tcG9uZW50cy9BdmF0YXIiOwppbXBvcnQgeyBJbnB1dCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9pbnB1dCI7CmltcG9ydCB7IGlzRGVtb1Byb2ZpbGUgfSBmcm9tICJAL2xpYi9kZW1vLXByb2ZpbGVzIjsKaW1wb3J0IHsgY24gfSBmcm9tICJAL2xpYi91dGlscyI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwppbXBvcnQgeyBnZXRQcm9mZXNzaW9uVGFncywgU1VHR0VTVEVEX1BST0ZFU1NJT05TIH0gZnJvbSAiQC9saWIvcHJvZmVzc2lvbi10YWdzIjsKaW1wb3J0IHsgZmlsdGVyU2VydmljZXMsIHByb3hpbWl0eVJhbmssIHNlcnZpY2VGaWx0ZXJPcHRpb25zIH0gZnJvbSAiQC9saWIvc2VydmljZS1maWx0ZXJzIjsKaW1wb3J0IHsgaXNOZXdPbkNvbmZpYSwgcHJvZmVzc2lvbmFsSGlzdG9yeSB9IGZyb20gIkAvbGliL3Byb2Zlc3Npb25hbC1oaXN0b3J5IjsKCmNvbnN0IHNlYXJjaFNjaGVtYSA9IHoub2JqZWN0KHsKICBxOiB6LnN0cmluZygpLm9wdGlvbmFsKCksCiAgcGFnYW1lbnRvOiB6LnN0cmluZygpLm9wdGlvbmFsKCksCiAgcHJvZmlzc2FvOiB6LnN0cmluZygpLm9wdGlvbmFsKCksCiAgY2F0ZWdvcmlhOiB6LnN0cmluZygpLm9wdGlvbmFsKCksCiAgYmFpcnJvOiB6LnN0cmluZygpLm9wdGlvbmFsKCksCiAgY2lkYWRlOiB6LnN0cmluZygpLm9wdGlvbmFsKCksCiAgb3JkZW06IHouc3RyaW5nKCkub3B0aW9uYWwoKSwKICBwZXJ0bzogei5udW1iZXIoKS5vcHRpb25hbCgpLAp9KTsKCmV4cG9ydCBjb25zdCBSb3V0ZSA9IGNyZWF0ZUZpbGVSb3V0ZSgiLyIpKHsKICB2YWxpZGF0ZVNlYXJjaDogc2VhcmNoU2NoZW1hLAogIGhlYWQ6ICgpID0+ICh7CiAgICBtZXRhOiBbCiAgICAgIHsgdGl0bGU6ICJRdWVtIG8gYmFpcnJvIGluZGljYSB8IENvbmZpYSIgfSwKICAgICAgeyBuYW1lOiAiZGVzY3JpcHRpb24iLCBjb250ZW50OiAiQWNoZSBtYW5pY3VyZSwgdHJhbmNpc3RhLCBiYXJiZWlybyBlIG1haXMsIHBlcnRvIGRlIHZvY8OqLCBjb20gYXZhbGlhw6fDtWVzIGRlIHF1ZW0gw6kgZG8gYmFpcnJvLiIgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOnRpdGxlIiwgY29udGVudDogIlF1ZW0gbyBiYWlycm8gaW5kaWNhIHwgQ29uZmlhIiB9LAogICAgICB7IHByb3BlcnR5OiAib2c6ZGVzY3JpcHRpb24iLCBjb250ZW50OiAiUHJvZmlzc2lvbmFpcyBkYSBwZXJpZmVyaWEgYXZhbGlhZG9zIHBvciBxdWVtIMOpIGRvIGJhaXJyby4iIH0sCiAgICAgIHsgcHJvcGVydHk6ICJvZzp0eXBlIiwgY29udGVudDogIndlYnNpdGUiIH0sCiAgICAgIHsgbmFtZTogInR3aXR0ZXI6Y2FyZCIsIGNvbnRlbnQ6ICJzdW1tYXJ5X2xhcmdlX2ltYWdlIiB9LAogICAgXSwKICB9KSwKICBsb2FkZXI6ICh7IGNvbnRleHQgfSkgPT4gY29udGV4dC5xdWVyeUNsaWVudC5lbnN1cmVRdWVyeURhdGEocHJvdmlkZXJzUXVlcnkoKSksCiAgZXJyb3JDb21wb25lbnQ6ICgpID0+IDxwIGNsYXNzTmFtZT0icC04IHRleHQtY2VudGVyIj5Ow6NvIGZvaSBwb3Nzw612ZWwgY2FycmVnYXIgb3Mgc2VydmnDp29zLjwvcD4sCiAgbm90Rm91bmRDb21wb25lbnQ6ICgpID0+IDxwIGNsYXNzTmFtZT0icC04IHRleHQtY2VudGVyIj5OYWRhIGFxdWkuPC9wPiwKICBjb21wb25lbnQ6IEZlZWQsCn0pOwoKY29uc3QgY2F0ZWdvcmllcyA9IFsKICB7IGlkOiAiIiwgbGFiZWw6ICJUb2RhcyIgfSwKICB7IGlkOiAibWFuaWN1cmUiLCBsYWJlbDogIk1hbmljdXJlIiB9LAogIHsgaWQ6ICJ0cmFuY2EiLCBsYWJlbDogIlRyYW7Dp2EiIH0sCiAgeyBpZDogImNhYmVsbyIsIGxhYmVsOiAiQ2FiZWxvIiB9LApdOwoKZnVuY3Rpb24gRmVlZCgpIHsKICBjb25zdCBoeWRyYXRlZCA9IHVzZUh5ZHJhdGVkKCk7CiAgY29uc3QgeyBkYXRhIH0gPSB1c2VTdXNwZW5zZVF1ZXJ5KHByb3ZpZGVyc1F1ZXJ5KCkpOwogIGNvbnN0IGZpbHRlcnMgPSBSb3V0ZS51c2VTZWFyY2goKTsKICBjb25zdCB7IHEgPSAiIiwgcGFnYW1lbnRvLCBwcm9maXNzYW8gPSAiIiwgY2F0ZWdvcmlhID0gIiIsIGJhaXJybyA9ICIiLCBjaWRhZGUgPSAiIiwgb3JkZW0gPSAiYXRlbmRpbWVudG9zIiwgcGVydG8gfSA9IGZpbHRlcnM7CiAgY29uc3QgbmF2aWdhdGUgPSBSb3V0ZS51c2VOYXZpZ2F0ZSgpOwogIGNvbnN0IHsgdXNlciwgcmVhZHkgfSA9IHVzZVNlc3Npb25Vc2VyKCk7CiAgY29uc3QgeyBkYXRhOiBtZSB9ID0gdXNlUXVlcnkoeyAuLi5wcm9maWxlUXVlcnkodXNlcj8uaWQgPz8gIiIpLCBlbmFibGVkOiBCb29sZWFuKHVzZXIpIH0pOwogIGNvbnN0IG5lYXJPbiA9IHBlcnRvID09PSAxIHx8IG9yZGVtID09PSAicGVydG8iOwogIGNvbnN0IG9yaWdpbiA9IG5lYXJPbiAmJiBtZSAmJiAobWUubmVpZ2hib3Job29kPy50cmltKCkgfHwgbWUuY2l0eT8udHJpbSgpKSA/IHsgbmVpZ2hib3Job29kOiBtZS5uZWlnaGJvcmhvb2QsIGNpdHk6IG1lLmNpdHkgfSA6IG51bGw7CiAgY29uc3QgbGlzdCA9IGZpbHRlclNlcnZpY2VzKGRhdGEsIGZpbHRlcnMsIG9yaWdpbik7CiAgY29uc3QgYXZhdGFyVXJscyA9IHVzZVByb2ZpbGVBdmF0YXJVcmxzKGxpc3QubWFwKChwKSA9PiBwLmlkKSk7CiAgY29uc3QgcHJvZmVzc2lvbnMgPSBzZXJ2aWNlRmlsdGVyT3B0aW9ucyhbLi4uU1VHR0VTVEVEX1BST0ZFU1NJT05TLCAuLi5kYXRhLmZsYXRNYXAoZ2V0UHJvZmVzc2lvblRhZ3MpXSk7CiAgY29uc3QgbmVpZ2hib3Job29kcyA9IHNlcnZpY2VGaWx0ZXJPcHRpb25zKGRhdGEubWFwKChwKSA9PiBwLm5laWdoYm9yaG9vZCkpOwogIGNvbnN0IGNpdGllcyA9IHNlcnZpY2VGaWx0ZXJPcHRpb25zKGRhdGEubWFwKChwKSA9PiBwLmNpdHkpKTsKICBjb25zdCBoYXNGaWx0ZXJzID0gQm9vbGVhbihxIHx8IG5lYXJPbiB8fCBwYWdhbWVudG8gfHwgcHJvZmlzc2FvIHx8IGNhdGVnb3JpYSB8fCBiYWlycm8gfHwgY2lkYWRlIHx8IChvcmRlbSAhPT0gImF0ZW5kaW1lbnRvcyIpKTsKICBjb25zdCBjbGVhckZpbHRlcnMgPSAoKSA9PiBuYXZpZ2F0ZSh7IHRvOiAiLiIsIHNlYXJjaDoge30sIHJlcGxhY2U6IHRydWUgfSk7CiAgY29uc3Qgc2VsZWN0Q2xhc3MgPSAibXQtMS41IG1pbi1oLTEyIHctZnVsbCBtaW4tdy0wIHJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1pbnB1dCBiZy1jYXJkIHB4LTMgdGV4dC1zbSBkaXNhYmxlZDpvcGFjaXR5LTUwIjsKICBjb25zdCBbZmlsdGVyc09wZW4sIHNldEZpbHRlcnNPcGVuXSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBmaWx0ZXJzUmVmID0gdXNlUmVmPEhUTUxEaXZFbGVtZW50PihudWxsKTsKICBjb25zdCBhY3RpdmVGaWx0ZXJzID0gW25lYXJPbiA/ICJwZXJ0byIgOiAiIiwgcGFnYW1lbnRvLCBwcm9maXNzYW8sIGNhdGVnb3JpYSwgYmFpcnJvLCBjaWRhZGUsIG9yZGVtICE9PSAiYXRlbmRpbWVudG9zIiAmJiBvcmRlbSAhPT0gInBlcnRvIiA/IG9yZGVtIDogIiJdLmZpbHRlcihCb29sZWFuKS5sZW5ndGg7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpZiAoIWZpbHRlcnNPcGVuKSByZXR1cm47CiAgICBjb25zdCBjbG9zZU9uT3V0c2lkZSA9IChldmVudDogUG9pbnRlckV2ZW50KSA9PiB7CiAgICAgIGlmIChmaWx0ZXJzUmVmLmN1cnJlbnQgJiYgIWZpbHRlcnNSZWYuY3VycmVudC5jb250YWlucyhldmVudC50YXJnZXQgYXMgTm9kZSkpIHNldEZpbHRlcnNPcGVuKGZhbHNlKTsKICAgIH07CiAgICBjb25zdCBjbG9zZU9uRXNjYXBlID0gKGV2ZW50OiBLZXlib2FyZEV2ZW50KSA9PiB7CiAgICAgIGlmIChldmVudC5rZXkgPT09ICJFc2NhcGUiKSBzZXRGaWx0ZXJzT3BlbihmYWxzZSk7CiAgICB9OwogICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcigicG9pbnRlcmRvd24iLCBjbG9zZU9uT3V0c2lkZSk7CiAgICBkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCJrZXlkb3duIiwgY2xvc2VPbkVzY2FwZSk7CiAgICByZXR1cm4gKCkgPT4gewogICAgICBkb2N1bWVudC5yZW1vdmVFdmVudExpc3RlbmVyKCJwb2ludGVyZG93biIsIGNsb3NlT25PdXRzaWRlKTsKICAgICAgZG9jdW1lbnQucmVtb3ZlRXZlbnRMaXN0ZW5lcigia2V5ZG93biIsIGNsb3NlT25Fc2NhcGUpOwogICAgfTsKICB9LCBbZmlsdGVyc09wZW5dKTsKCiAgZnVuY3Rpb24gY2hvb3NlT3JkZXIodmFsdWU6IHN0cmluZykgewogICAgaWYgKHZhbHVlID09PSAicGVydG8iICYmIHJlYWR5ICYmICF1c2VyKSB7CiAgICAgIG5hdmlnYXRlKHsgdG86ICIvZW50cmFyIiB9KTsKICAgICAgcmV0dXJuOwogICAgfQogICAgbmF2aWdhdGUoeyB0bzogIi4iLCBzZWFyY2g6IChwcmV2aW91cykgPT4gKHsgLi4ucHJldmlvdXMsIG9yZGVtOiB2YWx1ZSA9PT0gImF0ZW5kaW1lbnRvcyIgPyB1bmRlZmluZWQgOiB2YWx1ZSwgcGVydG86IHVuZGVmaW5lZCB9KSB9KTsKICB9CgogIHJldHVybiAoCiAgICA8bWFpbiBjbGFzc05hbWU9Im14LWF1dG8gbWF4LXctNXhsIHB4LTQgcGItMTAiPgogICAgICA8cCBjbGFzc05hbWU9Im10LTUgcm91bmRlZC0yeGwgYmctc2Vjb25kYXJ5IHB4LTQgcHktMyB0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1zZWNvbmRhcnktZm9yZWdyb3VuZCI+UGVyZmlzIGZpY3TDrWNpb3MgZGUgZGVtb25zdHJhw6fDo288L3A+CiAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0icHktNyBzbTpweS0xMCI+CiAgICAgICAgPGgxIGNsYXNzTmFtZT0ibWF4LXctMnhsIHRleHQtNHhsIGZvbnQtZXh0cmFib2xkIGxlYWRpbmctdGlnaHQgc206dGV4dC01eGwiPlF1ZW0gbyBiYWlycm8gaW5kaWNhPC9oMT4KICAgICAgICA8cCBjbGFzc05hbWU9Im10LTMgbWF4LXcteGwgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5BY2hlIG1hbmljdXJlLCB0cmFuY2lzdGEsIGJhcmJlaXJvIGUgbWFpcywgcGVydG8gZGUgdm9jw6ouPC9wPgogICAgICAgIDxkaXYgcmVmPXtmaWx0ZXJzUmVmfSBjbGFzc05hbWU9Im10LTYgcm91bmRlZC0yeGwgYm9yZGVyIGJnLWNhcmQgcC00IHNoYWRvdy1zbSI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LWNvbCBpdGVtcy1zdHJldGNoIGdhcC0yIHNtOmZsZXgtcm93IHNtOml0ZW1zLWNlbnRlciI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyZWxhdGl2ZSBtaW4tdy0wIGZsZXgtMSI+CiAgICAgICAgICAgICAgPFNlYXJjaCBjbGFzc05hbWU9ImFic29sdXRlIGxlZnQtNCB0b3AtMS8yIHNpemUtNSAtdHJhbnNsYXRlLXktMS8yIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCIgYXJpYS1oaWRkZW49InRydWUiIC8+CiAgICAgICAgICAgICAgPElucHV0CiAgICAgICAgICAgICAgICBhcmlhLWxhYmVsPSJCdXNjYXIgc2VydmnDp28iCiAgICAgICAgICAgICAgICBwbGFjZWhvbGRlcj0iTm9tZSwgcHJvZmlzc8OjbywgYmFpcnJvIG91IGNpZGFkZSIKICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17Y24oImgtMTIgcm91bmRlZC1mdWxsIHBsLTExIHRleHQteHMgc206dGV4dC1zbSIsIHEgPyAicHItMTAiIDogInByLTQiKX0KICAgICAgICAgICAgICAgIHZhbHVlPXtxfQogICAgICAgICAgICAgICAgZGlzYWJsZWQ9eyFoeWRyYXRlZH0KICAgICAgICAgICAgICAgIG9uQ2hhbmdlPXsoZXZlbnQpID0+IHsKICAgICAgICAgICAgICAgICAgY29uc3QgdmFsdWUgPSBldmVudC50YXJnZXQudmFsdWU7CiAgICAgICAgICAgICAgICAgIG5hdmlnYXRlKHsgdG86ICIuIiwgc2VhcmNoOiAocHJldmlvdXMpID0+ICh7IC4uLnByZXZpb3VzLCBxOiB2YWx1ZSB8fCB1bmRlZmluZWQgfSksIHJlcGxhY2U6IHRydWUgfSk7CiAgICAgICAgICAgICAgICB9fQogICAgICAgICAgICAgIC8+CiAgICAgICAgICAgICAge3EgJiYgPGJ1dHRvbiB0eXBlPSJidXR0b24iIGFyaWEtbGFiZWw9IkxpbXBhciBwZXNxdWlzYSIgY2xhc3NOYW1lPSJhYnNvbHV0ZSByaWdodC0xIHRvcC0xLzIgZmxleCBzaXplLTEwIC10cmFuc2xhdGUteS0xLzIgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtZnVsbCB0ZXh0LW11dGVkLWZvcmVncm91bmQgaG92ZXI6YmctYWNjZW50IiBvbkNsaWNrPXsoKSA9PiBuYXZpZ2F0ZSh7IHRvOiAiLiIsIHNlYXJjaDogKHByZXZpb3VzKSA9PiAoeyAuLi5wcmV2aW91cywgcTogdW5kZWZpbmVkIH0pLCByZXBsYWNlOiB0cnVlIH0pfT48WCBjbGFzc05hbWU9InNpemUtNCIgLz48L2J1dHRvbj59CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8QnV0dG9uCiAgICAgICAgICAgICAgdHlwZT0iYnV0dG9uIgogICAgICAgICAgICAgIHZhcmlhbnQ9Im91dGxpbmUiCiAgICAgICAgICAgICAgY2xhc3NOYW1lPSJoLTEyIHNocmluay0wIGdhcC0xLjUgc2VsZi1lbmQgcHgtNCBzbTpzZWxmLWF1dG8iCiAgICAgICAgICAgICAgYXJpYS1leHBhbmRlZD17ZmlsdGVyc09wZW59CiAgICAgICAgICAgICAgYXJpYS1jb250cm9scz0ic2Vydmljb3MtZmlsdHJvcyIKICAgICAgICAgICAgICBkaXNhYmxlZD17IWh5ZHJhdGVkfQogICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldEZpbHRlcnNPcGVuKChvcGVuKSA9PiAhb3Blbil9CiAgICAgICAgICAgID4KICAgICAgICAgICAgICA8U2xpZGVyc0hvcml6b250YWwgY2xhc3NOYW1lPSJzaXplLTQiIC8+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJoaWRkZW4gbWluLVszNjBweF06aW5saW5lIj5GaWx0cm9zPC9zcGFuPgogICAgICAgICAgICAgIHthY3RpdmVGaWx0ZXJzID4gMCAmJiA8c3BhbiBjbGFzc05hbWU9ImZsZXggc2l6ZS01IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLWZ1bGwgYmctcHJpbWFyeSB0ZXh0LXhzIGZvbnQtYm9sZCB0ZXh0LXByaW1hcnktZm9yZWdyb3VuZCI+e2FjdGl2ZUZpbHRlcnN9PC9zcGFuPn0KICAgICAgICAgICAgPC9CdXR0b24+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIHtmaWx0ZXJzT3BlbiAmJiAoCiAgICAgICAgICAgIDxkaXYgaWQ9InNlcnZpY29zLWZpbHRyb3MiIGNsYXNzTmFtZT0ibXQtNCBib3JkZXItdCBwdC00Ij4KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gZm9udC1zZW1pYm9sZCI+RmlsdHJhciBwcm9maXNzaW9uYWlzPC9wPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC0zIj4KICAgICAgICAgICAgICAgIHtyZWFkeSAmJiAhdXNlciA/ICgKICAgICAgICAgICAgICAgICAgPExpbmsgdG89Ii9lbnRyYXIiIGNsYXNzTmFtZT0iaW5saW5lLWZsZXggbWluLWgtMTEgaXRlbXMtY2VudGVyIGdhcC0xLjUgcm91bmRlZC1mdWxsIGJvcmRlciBiZy1jYXJkIHB4LTQgcHktMS41IHRleHQtc20gZm9udC1tZWRpdW0gaG92ZXI6YmctYWNjZW50Ij48TG9jYXRlRml4ZWQgY2xhc3NOYW1lPSJzaXplLTQiIC8+IFBlcnRvIGRlIG1pbTwvTGluaz4KICAgICAgICAgICAgICAgICkgOiAoCiAgICAgICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgICAgICAgYXJpYS1wcmVzc2VkPXtuZWFyT259CiAgICAgICAgICAgICAgICAgICAgZGlzYWJsZWQ9eyFoeWRyYXRlZH0KICAgICAgICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBjaG9vc2VPcmRlcihuZWFyT24gPyAiYXRlbmRpbWVudG9zIiA6ICJwZXJ0byIpfQogICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17Y24oImlubGluZS1mbGV4IG1pbi1oLTExIGl0ZW1zLWNlbnRlciBnYXAtMS41IHJvdW5kZWQtZnVsbCBib3JkZXIgcHgtNCBweS0xLjUgdGV4dC1zbSBmb250LW1lZGl1bSB0cmFuc2l0aW9uLWNvbG9ycyIsIG5lYXJPbiA/ICJib3JkZXItcHJpbWFyeSBiZy1wcmltYXJ5IHRleHQtcHJpbWFyeS1mb3JlZ3JvdW5kIiA6ICJiZy1jYXJkIGhvdmVyOmJnLWFjY2VudCIpfQogICAgICAgICAgICAgICAgICA+CiAgICAgICAgICAgICAgICAgICAgPExvY2F0ZUZpeGVkIGNsYXNzTmFtZT0ic2l6ZS00IiAvPiBQZXJ0byBkZSBtaW0KICAgICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgICAgICApfQogICAgICAgICAgICAgICAge3JlYWR5ICYmICF1c2VyICYmIDxwIGNsYXNzTmFtZT0ibXQtMS41IHRleHQteHMgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5FbnRyZSBwYXJhIHZlciBwcmltZWlybyBxdWVtIMOpIGRvIHNldSBiYWlycm8uPC9wPn0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtMyBncmlkIGdyaWQtY29scy0xIGdhcC0zIHNtOmdyaWQtY29scy0yIGxnOmdyaWQtY29scy0zIj4KICAgICAgICAgICAgICAgIHsoWwogICAgICAgICAgICAgICAgICB7IGtleTogInByb2Zpc3NhbyIsIGxhYmVsOiAiUHJvZmlzc8OjbyIsIHZhbHVlOiBwcm9maXNzYW8sIGFsbDogIlRvZGFzIGFzIHByb2Zpc3PDtWVzIiwgb3B0aW9uczogcHJvZmVzc2lvbnMgfSwKICAgICAgICAgICAgICAgICAgeyBrZXk6ICJjaWRhZGUiLCBsYWJlbDogIkNpZGFkZSIsIHZhbHVlOiBjaWRhZGUsIGFsbDogIlRvZGFzIGFzIGNpZGFkZXMiLCBvcHRpb25zOiBjaXRpZXMgfSwKICAgICAgICAgICAgICAgICAgeyBrZXk6ICJiYWlycm8iLCBsYWJlbDogIkJhaXJybyIsIHZhbHVlOiBiYWlycm8sIGFsbDogIlRvZG9zIG9zIGJhaXJyb3MiLCBvcHRpb25zOiBuZWlnaGJvcmhvb2RzIH0sCiAgICAgICAgICAgICAgICBdIGFzIGNvbnN0KS5tYXAoKGZpbHRlcikgPT4gKAogICAgICAgICAgICAgICAgICA8bGFiZWwga2V5PXtmaWx0ZXIua2V5fSBjbGFzc05hbWU9Im1pbi13LTAgdGV4dC1zbSBmb250LW1lZGl1bSI+e2ZpbHRlci5sYWJlbH0KICAgICAgICAgICAgICAgICAgICA8c2VsZWN0IGNsYXNzTmFtZT17c2VsZWN0Q2xhc3N9IHZhbHVlPXtmaWx0ZXIudmFsdWV9IGRpc2FibGVkPXshaHlkcmF0ZWR9IG9uQ2hhbmdlPXsoZXZlbnQpID0+IHsKICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHZhbHVlID0gZXZlbnQudGFyZ2V0LnZhbHVlOwogICAgICAgICAgICAgICAgICAgICAgbmF2aWdhdGUoeyB0bzogIi4iLCBzZWFyY2g6IChwcmV2aW91cykgPT4gKHsgLi4ucHJldmlvdXMsIFtmaWx0ZXIua2V5XTogdmFsdWUgfHwgdW5kZWZpbmVkLCAuLi4oZmlsdGVyLmtleSA9PT0gInByb2Zpc3NhbyIgPyB7IGNhdGVnb3JpYTogdW5kZWZpbmVkIH0gOiB7fSkgfSkgfSk7CiAgICAgICAgICAgICAgICAgICAgfX0+CiAgICAgICAgICAgICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSIiPntmaWx0ZXIuYWxsfTwvb3B0aW9uPgogICAgICAgICAgICAgICAgICAgICAge2ZpbHRlci52YWx1ZSAmJiAhZmlsdGVyLm9wdGlvbnMuaW5jbHVkZXMoZmlsdGVyLnZhbHVlKSAmJiA8b3B0aW9uIHZhbHVlPXtmaWx0ZXIudmFsdWV9PntmaWx0ZXIudmFsdWV9PC9vcHRpb24+fQogICAgICAgICAgICAgICAgICAgICAge2ZpbHRlci5vcHRpb25zLm1hcCgob3B0aW9uKSA9PiA8b3B0aW9uIGtleT17b3B0aW9ufSB2YWx1ZT17b3B0aW9ufT57b3B0aW9ufTwvb3B0aW9uPil9CiAgICAgICAgICAgICAgICAgICAgPC9zZWxlY3Q+CiAgICAgICAgICAgICAgICAgIDwvbGFiZWw+CiAgICAgICAgICAgICAgICApKX0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTQgdGV4dC1zbSBmb250LW1lZGl1bSI+Rm9ybWEgZGUgcGFnYW1lbnRvPC9wPgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC0zIGZsZXggZmxleC13cmFwIGdhcC0yIj4KICAgICAgICAgICAgICAgIHtbeyBpZDogdW5kZWZpbmVkLCBsYWJlbDogIlRvZG9zIiB9LCAuLi5QQVlNRU5UX01FVEhPRFNdLm1hcCgobWV0aG9kKSA9PiAoCiAgICAgICAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICAgICAgICBrZXk9e21ldGhvZC5sYWJlbH0KICAgICAgICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgICAgICAgYXJpYS1wcmVzc2VkPXtwYWdhbWVudG8gPT09IG1ldGhvZC5pZH0KICAgICAgICAgICAgICAgICAgICBkaXNhYmxlZD17IWh5ZHJhdGVkfQogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IG5hdmlnYXRlKHsgdG86ICIuIiwgc2VhcmNoOiAocHJldmlvdXMpID0+ICh7IC4uLnByZXZpb3VzLCBwYWdhbWVudG86IG1ldGhvZC5pZCB9KSB9KX0KICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9e2NuKCJtaW4taC0xMSByb3VuZGVkLWZ1bGwgYm9yZGVyIHB4LTQgcHktMS41IHRleHQtc20gZm9udC1zZW1pYm9sZCB0cmFuc2l0aW9uLWNvbG9ycyIsIHBhZ2FtZW50byA9PT0gbWV0aG9kLmlkID8gImJvcmRlci1wcmltYXJ5IGJnLXByaW1hcnkgdGV4dC1wcmltYXJ5LWZvcmVncm91bmQiIDogImJnLWNhcmQgaG92ZXI6YmctYWNjZW50Iil9CiAgICAgICAgICAgICAgICAgID4KICAgICAgICAgICAgICAgICAgICB7bWV0aG9kLmxhYmVsfQogICAgICAgICAgICAgICAgICA8L2J1dHRvbj4KICAgICAgICAgICAgICAgICkpfQogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgIHtoYXNGaWx0ZXJzICYmIDxCdXR0b24gdmFyaWFudD0iZ2hvc3QiIHNpemU9InNtIiBjbGFzc05hbWU9Im10LTMgLW1sLTIiIG9uQ2xpY2s9e2NsZWFyRmlsdGVyc30+PFggY2xhc3NOYW1lPSJzaXplLTQiIC8+IExpbXBhciBmaWx0cm9zPC9CdXR0b24+fQogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICl9CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxkaXYgYXJpYS1sYWJlbD0iQ2F0ZWdvcmlhcyIgY2xhc3NOYW1lPSJtdC01IGZsZXggZ2FwLTIgb3ZlcmZsb3cteC1hdXRvIHBiLTEiPgogICAgICAgICAge2NhdGVnb3JpZXMubWFwKChjYXRlZ29yeSkgPT4gKAogICAgICAgICAgICA8YnV0dG9uCiAgICAgICAgICAgICAga2V5PXtjYXRlZ29yeS5sYWJlbH0KICAgICAgICAgICAgICB0eXBlPSJidXR0b24iCiAgICAgICAgICAgICAgYXJpYS1wcmVzc2VkPXtjYXRlZ29yaWEgPT09IGNhdGVnb3J5LmlkfQogICAgICAgICAgICAgIGRpc2FibGVkPXshaHlkcmF0ZWR9CiAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gbmF2aWdhdGUoeyB0bzogIi4iLCBzZWFyY2g6IChwcmV2aW91cykgPT4gKHsgLi4ucHJldmlvdXMsIGNhdGVnb3JpYTogY2F0ZWdvcnkuaWQgfHwgdW5kZWZpbmVkLCBwcm9maXNzYW86IHVuZGVmaW5lZCB9KSB9KX0KICAgICAgICAgICAgICBjbGFzc05hbWU9e2NuKCJtaW4taC0xMSBzaHJpbmstMCByb3VuZGVkLWZ1bGwgYm9yZGVyIHB4LTQgdGV4dC1zbSBmb250LXNlbWlib2xkIiwgY2F0ZWdvcmlhID09PSBjYXRlZ29yeS5pZCA/ICJib3JkZXItcHJpbWFyeSBiZy1wcmltYXJ5IHRleHQtcHJpbWFyeS1mb3JlZ3JvdW5kIiA6ICJiZy1jYXJkIGhvdmVyOmJnLWFjY2VudCIpfQogICAgICAgICAgICA+e2NhdGVnb3J5LmxhYmVsfTwvYnV0dG9uPgogICAgICAgICAgKSl9CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC01IGZsZXggZmxleC1jb2wgZ2FwLTMgc206ZmxleC1yb3cgc206aXRlbXMtY2VudGVyIHNtOmp1c3RpZnktYmV0d2VlbiI+CiAgICAgICAgICA8cCByb2xlPSJzdGF0dXMiIGNsYXNzTmFtZT0idGV4dC1zbSBmb250LXNlbWlib2xkIj57bGlzdC5sZW5ndGh9IHtsaXN0Lmxlbmd0aCA9PT0gMSA/ICJwcm9maXNzaW9uYWwiIDogInByb2Zpc3Npb25haXMifTwvcD4KICAgICAgICAgIDxsYWJlbCBjbGFzc05hbWU9ImZsZXggbWluLXctMCBpdGVtcy1jZW50ZXIgZ2FwLTIgdGV4dC1zbSBmb250LXNlbWlib2xkIj4KICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJzaHJpbmstMCI+T3JkZW5hciBwb3I8L3NwYW4+CiAgICAgICAgICAgIDxzZWxlY3QgYXJpYS1sYWJlbD0iT3JkZW5hciBwcm9maXNzaW9uYWlzIiBjbGFzc05hbWU9Im1pbi1oLTEyIHctZnVsbCBtaW4tdy0wIHJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1pbnB1dCBiZy1jYXJkIHB4LTMgdGV4dC1zbSBzbTp3LWF1dG8iIHZhbHVlPXtvcmRlbX0gZGlzYWJsZWQ9eyFoeWRyYXRlZH0gb25DaGFuZ2U9eyhldmVudCkgPT4gY2hvb3NlT3JkZXIoZXZlbnQudGFyZ2V0LnZhbHVlKX0+CiAgICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0iYXRlbmRpbWVudG9zIj5NYWlzIGF0ZW5kaW1lbnRvcyByZWFsaXphZG9zPC9vcHRpb24+CiAgICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0ibm90YSI+TWVsaG9yIGF2YWxpYWRhczwvb3B0aW9uPgogICAgICAgICAgICAgIDxvcHRpb24gdmFsdWU9InBlcnRvIj5NYWlzIHBlcnRvPC9vcHRpb24+CiAgICAgICAgICAgIDwvc2VsZWN0PgogICAgICAgICAgPC9sYWJlbD4KICAgICAgICA8L2Rpdj4KICAgICAgICB7bmVhck9uICYmIHVzZXIgJiYgbWUgJiYgIW9yaWdpbiAmJiA8cCBjbGFzc05hbWU9Im10LTMgcm91bmRlZC14bCBib3JkZXIgYm9yZGVyLWRhc2hlZCBwLTMgdGV4dC1zbSI+Q29sb3F1ZSBzZXUgYmFpcnJvIGUgY2lkYWRlIGVtIDxMaW5rIHRvPSIvbWV1LXBlcmZpbCIgY2xhc3NOYW1lPSJmb250LXNlbWlib2xkIHRleHQtcHJpbWFyeSB1bmRlcmxpbmUiPk1ldSBwZXJmaWw8L0xpbms+IHBhcmEgdmVyIHByaW1laXJvIHF1ZW0gw6kgcGVydG8gZGUgdm9jw6ouPC9wPn0KICAgICAgICB7aGFzRmlsdGVycyAmJiA8QnV0dG9uIHZhcmlhbnQ9Imdob3N0IiBzaXplPSJzbSIgY2xhc3NOYW1lPSJtdC0yIC1tbC0zIiBvbkNsaWNrPXtjbGVhckZpbHRlcnN9PjxYIGNsYXNzTmFtZT0ic2l6ZS00IiAvPiBMaW1wYXIgZmlsdHJvczwvQnV0dG9uPn0KICAgICAgPC9zZWN0aW9uPgoKICAgICAge2xpc3QubGVuZ3RoID09PSAwID8gKAogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJyb3VuZGVkLTJ4bCBib3JkZXIgYm9yZGVyLWRhc2hlZCBiZy1jYXJkIHAtOCB0ZXh0LWNlbnRlciI+PHAgY2xhc3NOYW1lPSJmb250LXNlbWlib2xkIj5OZW5odW0gc2VydmnDp28gZW5jb250cmFkby48L3A+PHAgY2xhc3NOYW1lPSJtdC0yIHRleHQtc20gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5UZW50ZSBvdXRybyB0ZXJtbyBvdSByZW1vdmEgb3MgZmlsdHJvcyBwYXJhIGFtcGxpYXIgc3VhIGJ1c2NhLjwvcD57aGFzRmlsdGVycyAmJiA8QnV0dG9uIHZhcmlhbnQ9Im91dGxpbmUiIGNsYXNzTmFtZT0ibXQtNCIgb25DbGljaz17Y2xlYXJGaWx0ZXJzfT5WZXIgdG9kb3Mgb3MgcHJvZmlzc2lvbmFpczwvQnV0dG9uPn08L2Rpdj4KICAgICAgKSA6ICgKICAgICAgICA8dWwgY2xhc3NOYW1lPSJncmlkIGdhcC00IHNtOmdyaWQtY29scy0yIGxnOmdyaWQtY29scy0zIj4KICAgICAgICAgIHtsaXN0Lm1hcCgocHJvdmlkZXIpID0+IHsKICAgICAgICAgICAgY29uc3QgaWQgPSBwcm92aWRlci5pZCA/PyAiIjsKICAgICAgICAgICAgY29uc3QgbmFtZSA9IHByb3ZpZGVyLmRpc3BsYXlfbmFtZSA/PyAiUHJvZmlzc2lvbmFsIjsKICAgICAgICAgICAgY29uc3QgcHJvZmVzc2lvbnMgPSBnZXRQcm9mZXNzaW9uVGFncyhwcm92aWRlcik7CiAgICAgICAgICAgIGNvbnN0IHByb2Zlc3Npb24gPSBwcm9mZXNzaW9uc1swXSA/PyAiU2VydmnDp29zIjsKICAgICAgICAgICAgY29uc3QgcGxhY2UgPSBbcHJvdmlkZXIubmVpZ2hib3Job29kLCBwcm92aWRlci5jaXR5XS5maWx0ZXIoQm9vbGVhbikuam9pbigiLCAiKTsKICAgICAgICAgICAgY29uc3QgcmV2aWV3cyA9IHByb3ZpZGVyLnJldmlld19jb3VudCA/PyAwOwogICAgICAgICAgICBjb25zdCByYXRpbmcgPSBwcm92aWRlci5hdmdfcmF0aW5nID8/IDA7CiAgICAgICAgICAgIGNvbnN0IGhpc3RvcnkgPSBwcm9mZXNzaW9uYWxIaXN0b3J5KGlkKTsKICAgICAgICAgICAgY29uc3QgaXNOZXcgPSBpc05ld09uQ29uZmlhKHJldmlld3MpOwogICAgICAgICAgICBjb25zdCByYXRpbmdUZXh0ID0gcmF0aW5nLnRvRml4ZWQoMSkucmVwbGFjZSgiLiIsICIsIik7CiAgICAgICAgICAgIGNvbnN0IGFjY2Vzc2libGVMYWJlbCA9IGAke25hbWV9LCAke3Byb2Zlc3Npb259LCAke2lzTmV3ID8gIm5vdmEgbm8gQ29uZmlhIiA6IGBub3RhICR7cmF0aW5nVGV4dH1gfSwgJHtyZXZpZXdzfSAke3Jldmlld3MgPT09IDEgPyAiYXZhbGlhw6fDo28iIDogImF2YWxpYcOnw7VlcyJ9YDsKICAgICAgICAgICAgcmV0dXJuICgKICAgICAgICAgICAgICA8bGkga2V5PXtpZH0+CiAgICAgICAgICAgICAgICA8TGluayB0bz0iL3AvJGlkIiBwYXJhbXM9e3sgaWQgfX0gYXJpYS1sYWJlbD17YWNjZXNzaWJsZUxhYmVsfSBjbGFzc05hbWU9ImZsZXggaC1mdWxsIGZsZXgtY29sIHJvdW5kZWQtMnhsIGJvcmRlciBiZy1jYXJkIHAtNCBzaGFkb3ctc20gdHJhbnNpdGlvbiBob3ZlcjotdHJhbnNsYXRlLXktMC41IGhvdmVyOnNoYWRvdy1tZCI+CiAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMyI+CiAgICAgICAgICAgICAgICAgICAgPFBlcnNvbkF2YXRhciBuYW1lPXtuYW1lfSB1cmw9e2F2YXRhclVybHNbaWRdID8/IG51bGx9IHNpemU9ezU2fSAvPgogICAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtaW4tdy0wIj4KICAgICAgICAgICAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9ImJyZWFrLXdvcmRzIGZvbnQtZGlzcGxheSB0ZXh0LWxnIGZvbnQtZXh0cmFib2xkIGxlYWRpbmctdGlnaHQiPntuYW1lfTwvaDI+CiAgICAgICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTEgdGV4dC1zbSBsZWFkaW5nLXNudWcgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57cHJvZmVzc2lvbn17cGxhY2UgPyBgIMK3ICR7cGxhY2V9YCA6ICIifTwvcD4KICAgICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC00IGZsZXggZmxleC13cmFwIGl0ZW1zLWNlbnRlciBnYXAtMiI+CiAgICAgICAgICAgICAgICAgICAge2lzTmV3ID8gKAogICAgICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJyb3VuZGVkLWZ1bGwgYmctc2Vjb25kYXJ5IHB4LTMgcHktMSB0ZXh0LXhzIGZvbnQtc2VtaWJvbGQgdGV4dC1zZWNvbmRhcnktZm9yZWdyb3VuZCI+Tm92YSBubyBDb25maWE8L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgKSA6ICgKICAgICAgICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0icm91bmRlZC1mdWxsIGJnLXN1Y2Nlc3MgcHgtMyBweS0xIHRleHQteHMgZm9udC1zZW1pYm9sZCB0ZXh0LXN1Y2Nlc3MtZm9yZWdyb3VuZCI+e2hpc3RvcnkuY29uZmlybWVkQXBwb2ludG1lbnRzfSBhdGVuZGltZW50b3MgcmVhbGl6YWRvczwvc3Bhbj4KICAgICAgICAgICAgICAgICAgICApfQogICAgICAgICAgICAgICAgICAgIHtvcmlnaW4gJiYgcHJveGltaXR5UmFuayhwcm92aWRlciwgb3JpZ2luKSA8IDIgJiYgPHNwYW4gY2xhc3NOYW1lPSJyb3VuZGVkLWZ1bGwgYmctc2Vjb25kYXJ5IHB4LTMgcHktMSB0ZXh0LXhzIGZvbnQtc2VtaWJvbGQgdGV4dC1zZWNvbmRhcnktZm9yZWdyb3VuZCI+e3Byb3hpbWl0eVJhbmsocHJvdmlkZXIsIG9yaWdpbikgPT09IDAgPyAiTm8gc2V1IGJhaXJybyIgOiAiTmEgc3VhIGNpZGFkZSJ9PC9zcGFuPn0KICAgICAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC0zIHRleHQtc20iPgogICAgICAgICAgICAgICAgICAgIHtpc05ldyA/IDxzcGFuIGNsYXNzTmFtZT0iZm9udC1zZW1pYm9sZCI+e2hpc3RvcnkuY29uZmlybWVkQXBwb2ludG1lbnRzfSBhdGVuZGltZW50b3MgcmVhbGl6YWRvczwvc3Bhbj4gOiA8cCBjbGFzc05hbWU9ImZsZXggaXRlbXMtY2VudGVyIGdhcC0xLjUgZm9udC1zZW1pYm9sZCI+PHNwYW4+e3JhdGluZ1RleHR9PC9zcGFuPjxTdGFyIGNsYXNzTmFtZT0ic2l6ZS00IGZpbGwtaGlnaGxpZ2h0IHRleHQtaGlnaGxpZ2h0IiBhcmlhLWhpZGRlbj0idHJ1ZSIgLz48c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+wrc8L3NwYW4+PHNwYW4+e3Jldmlld3N9IHtyZXZpZXdzID09PSAxID8gImF2YWxpYcOnw6NvIiA6ICJhdmFsaWHDp8O1ZXMifTwvc3Bhbj48L3A+fQogICAgICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0zIHRleHQtc20gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj57KHByb3ZpZGVyLnBheW1lbnRfbWV0aG9kcyA/PyBbXSkubWFwKHBheW1lbnRMYWJlbCkuam9pbigiIMK3ICIpIHx8ICJQYWdhbWVudG8gbsOjbyBpbmZvcm1hZG8ifTwvcD4KICAgICAgICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPSJtdC1hdXRvIGZsZXggaXRlbXMtY2VudGVyIGdhcC0xLjUgcHQtNCB0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1wcmltYXJ5Ij5WZXIgcGVyZmlsIDxBcnJvd1JpZ2h0IGNsYXNzTmFtZT0ic2l6ZS00IiBhcmlhLWhpZGRlbj0idHJ1ZSIgLz48L3NwYW4+CiAgICAgICAgICAgICAgICAgIHtpc0RlbW9Qcm9maWxlKGlkKSAmJiA8c3BhbiBjbGFzc05hbWU9InNyLW9ubHkiPlBlcmZpbCBmaWN0w61jaW8gZGUgZGVtb25zdHJhw6fDo288L3NwYW4+fQogICAgICAgICAgICAgICAgPC9MaW5rPgogICAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgICk7CiAgICAgICAgICB9KX0KICAgICAgICA8L3VsPgogICAgICApfQogICAgPC9tYWluPgogICk7Cn0K
+import { useDemoProgress, demoProfessionalId } from "@/lib/demo-progress";
+import { demoMode } from "@/lib/demo-mode";
+import { createFileRoute, Link, useHydrated } from "@tanstack/react-router";
+import { useEffect, useRef, useState } from "react";
+import { useQuery, useSuspenseQuery } from "@tanstack/react-query";
+import { z } from "zod";
+import { ArrowRight, LocateFixed, Search, SlidersHorizontal, Star, X } from "lucide-react";
+import { profileQuery, providersQuery } from "@/lib/queries";
+import { useSessionUser } from "@/hooks/use-session";
+import { useProfileAvatarUrls } from "@/hooks/use-avatar-urls";
+import { PAYMENT_METHODS, paymentLabel } from "@/lib/payments";
+import { PersonAvatar } from "@/components/Avatar";
+import { Input } from "@/components/ui/input";
+import { isDemoProfile } from "@/lib/demo-profiles";
+import { cn } from "@/lib/utils";
+import { Button } from "@/components/ui/button";
+import { getProfessionTags, SUGGESTED_PROFESSIONS } from "@/lib/profession-tags";
+import { filterServices, proximityRank, serviceFilterOptions } from "@/lib/service-filters";
+import { isNewOnConfia, professionalHistory } from "@/lib/professional-history";
+
+const searchSchema = z.object({
+  q: z.string().optional(),
+  pagamento: z.string().optional(),
+  profissao: z.string().optional(),
+  categoria: z.string().optional(),
+  bairro: z.string().optional(),
+  cidade: z.string().optional(),
+  ordem: z.string().optional(),
+  perto: z.number().optional(),
+});
+
+export const Route = createFileRoute("/")({
+  validateSearch: searchSchema,
+  head: () => ({
+    meta: [
+      { title: "Quem o bairro indica | Confia" },
+      { name: "description", content: "Ache manicure, trancista, barbeiro e mais, perto de você, com avaliações de quem é do bairro." },
+      { property: "og:title", content: "Quem o bairro indica | Confia" },
+      { property: "og:description", content: "Profissionais da periferia avaliados por quem é do bairro." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  loader: ({ context }) => context.queryClient.ensureQueryData(providersQuery()),
+  errorComponent: () => <p className="p-8 text-center">Não foi possível carregar os serviços.</p>,
+  notFoundComponent: () => <p className="p-8 text-center">Nada aqui.</p>,
+  component: Feed,
+});
+
+const categories = [
+  { id: "", label: "Todas" },
+  { id: "manicure", label: "Manicure" },
+  { id: "tranca", label: "Trança" },
+  { id: "cabelo", label: "Cabelo" },
+];
+
+function Feed() {
+  const hydrated = useHydrated();
+  const { data } = useSuspenseQuery(providersQuery());
+  const filters = Route.useSearch();
+  const { q = "", pagamento, profissao = "", categoria = "", bairro = "", cidade = "", ordem = "atendimentos", perto } = filters;
+  const navigate = Route.useNavigate();
+  const { user, ready } = useSessionUser();
+  const { data: me } = useQuery({ ...profileQuery(user?.id ?? ""), enabled: Boolean(user) });
+  const nearOn = perto === 1 || ordem === "perto";
+  const origin = nearOn && demoMode ? { neighborhood: "Rocinha", city: "Rio de Janeiro" } : nearOn && me && (me.neighborhood?.trim() || me.city?.trim()) ? { neighborhood: me.neighborhood, city: me.city } : null;
+  const progress = useDemoProgress();
+  const catalog = data.map(provider => {
+    if (provider.id !== demoProfessionalId || !progress.rating) return provider;
+    const count = provider.review_count ?? 0;
+    return {
+      ...provider, review_count: count + 1,
+      avg_rating: ((provider.avg_rating ?? 0) * count + progress.rating) / (count + 1),
+    };
+  });
+  const list = filterServices(catalog, filters, origin);
+  if (!demoMode && !origin && ordem === "atendimentos") {
+    list.sort((a, b) => Number(isDemoProfile(a.id)) - Number(isDemoProfile(b.id)));
+  }
+  const avatarUrls = useProfileAvatarUrls(list.map((p) => p.id));
+  const professions = serviceFilterOptions([...SUGGESTED_PROFESSIONS, ...data.flatMap(getProfessionTags)]);
+  const neighborhoods = serviceFilterOptions(data.map((p) => p.neighborhood));
+  const cities = serviceFilterOptions(data.map((p) => p.city));
+  const hasFilters = Boolean(q || nearOn || pagamento || profissao || categoria || bairro || cidade || (ordem !== "atendimentos"));
+  const clearFilters = () => navigate({ to: ".", search: {}, replace: true });
+  const selectClass = "mt-1.5 min-h-12 w-full min-w-0 rounded-xl border border-input bg-card px-3 text-sm disabled:opacity-50";
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const filtersRef = useRef<HTMLDivElement>(null);
+  const activeFilters = [nearOn ? "perto" : "", pagamento, profissao, categoria, bairro, cidade, ordem !== "atendimentos" && ordem !== "perto" ? ordem : ""].filter(Boolean).length;
+
+  useEffect(() => {
+    if (!filtersOpen) return;
+    const closeOnOutside = (event: PointerEvent) => {
+      if (filtersRef.current && !filtersRef.current.contains(event.target as Node)) setFiltersOpen(false);
+    };
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setFiltersOpen(false);
+    };
+    document.addEventListener("pointerdown", closeOnOutside);
+    document.addEventListener("keydown", closeOnEscape);
+    return () => {
+      document.removeEventListener("pointerdown", closeOnOutside);
+      document.removeEventListener("keydown", closeOnEscape);
+    };
+  }, [filtersOpen]);
+
+  function chooseOrder(value: string) {
+    navigate({ to: ".", search: (previous) => ({ ...previous, ordem: value === "atendimentos" ? undefined : value, perto: nearOn ? 1 : undefined }) });
+  }
+
+  return (
+    <main className="mx-auto max-w-5xl px-4 pb-10">
+      {demoMode && <p className="mt-5 rounded-2xl bg-secondary px-4 py-3 text-sm font-semibold text-secondary-foreground">Demonstração · Perfis fictícios</p>}
+      <section className="py-7 sm:py-10">
+        <h1 className="max-w-2xl text-4xl font-extrabold leading-tight sm:text-5xl">Quem o bairro indica</h1>
+        <p className="mt-3 max-w-xl text-muted-foreground">Ache manicure, trancista, barbeiro e mais, perto de você.</p>
+        <div ref={filtersRef} className="mt-6 rounded-2xl border bg-card p-4 shadow-sm">
+          <div className="flex flex-col items-stretch gap-2 sm:flex-row sm:items-center">
+            <div className="relative min-w-0 flex-1">
+              <Search className="absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
+              <Input
+                aria-label="Buscar serviço"
+                placeholder="Nome, profissão, bairro ou cidade"
+                className={cn("h-12 rounded-full pl-11 text-xs sm:text-sm", q ? "pr-10" : "pr-4")}
+                value={q}
+                disabled={!hydrated}
+                onChange={(event) => {
+                  const value = event.target.value;
+                  navigate({ to: ".", search: (previous) => ({ ...previous, q: value || undefined }), replace: true });
+                }}
+              />
+              {q && <button type="button" aria-label="Limpar pesquisa" className="absolute right-1 top-1/2 flex size-10 -translate-y-1/2 items-center justify-center rounded-full text-muted-foreground hover:bg-accent" onClick={() => navigate({ to: ".", search: (previous) => ({ ...previous, q: undefined }), replace: true })}><X className="size-4" /></button>}
+            </div>
+            <Button
+              type="button"
+              variant="outline"
+              className="h-12 shrink-0 gap-1.5 self-end px-4 sm:self-auto"
+              aria-expanded={filtersOpen}
+              aria-label="Filtros" aria-controls="servicos-filtros"
+              disabled={!hydrated}
+              onClick={() => setFiltersOpen((open) => !open)}
+            >
+              <SlidersHorizontal className="size-4" />
+              <span className="hidden min-[360px]:inline">Filtros</span>
+              {activeFilters > 0 && <span className="flex size-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-primary-foreground">{activeFilters}</span>}
+            </Button>
+          </div>
+          {filtersOpen && (
+            <div id="servicos-filtros" className="mt-4 border-t pt-4">
+              <p className="text-sm font-semibold">Filtrar profissionais</p>
+              <div className="mt-3">
+                {!demoMode && ready && !user ? (
+                  <Link to="/entrar" search={{ voltar: "/?" + new URLSearchParams({ ...Object.fromEntries(Object.entries(filters).filter(([,v]) => v != null).map(([k,v]) => [k,String(v)])), perto: "1" }) }} className="inline-flex min-h-11 items-center gap-1.5 rounded-full border bg-card px-4 py-1.5 text-sm font-medium hover:bg-accent"><LocateFixed className="size-4" /> Perto de mim</Link>
+                ) : (
+                  <button
+                    type="button"
+                    aria-pressed={nearOn}
+                    disabled={!hydrated}
+                    onClick={() => navigate({ to: ".", search: previous => ({ ...previous, ordem: previous.ordem === "perto" ? undefined : previous.ordem, perto: nearOn ? undefined : 1 }) })}
+                    className={cn("inline-flex min-h-11 items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm font-medium transition-colors", nearOn ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:bg-accent")}
+                  >
+                    <LocateFixed className="size-4" /> Perto de mim
+                  </button>
+                )}
+                {!demoMode && ready && !user && <p className="mt-1.5 text-xs text-muted-foreground">Entre para ver primeiro quem é do seu bairro.</p>}
+              </div>
+              <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {([
+                  { key: "profissao", label: "Profissão", value: profissao, all: "Todas as profissões", options: professions },
+                  { key: "cidade", label: "Cidade", value: cidade, all: "Todas as cidades", options: cities },
+                  { key: "bairro", label: "Bairro", value: bairro, all: "Todos os bairros", options: neighborhoods },
+                ] as const).map((filter) => (
+                  <label key={filter.key} className="min-w-0 text-sm font-medium">{filter.label}
+                    <select className={selectClass} value={filter.value} disabled={!hydrated} onChange={(event) => {
+                      const value = event.target.value;
+                      navigate({ to: ".", search: (previous) => ({ ...previous, [filter.key]: value || undefined, ...(filter.key === "profissao" ? { categoria: undefined } : {}) }) });
+                    }}>
+                      <option value="">{filter.all}</option>
+                      {filter.value && !filter.options.includes(filter.value) && <option value={filter.value}>{filter.value}</option>}
+                      {filter.options.map((option) => <option key={option} value={option}>{option}</option>)}
+                    </select>
+                  </label>
+                ))}
+              </div>
+              <p className="mt-4 text-sm font-medium">Forma de pagamento</p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {[{ id: undefined, label: "Todos" }, ...PAYMENT_METHODS].map((method) => (
+                  <button
+                    key={method.label}
+                    type="button"
+                    aria-pressed={pagamento === method.id}
+                    disabled={!hydrated}
+                    onClick={() => navigate({ to: ".", search: (previous) => ({ ...previous, pagamento: pagamento === method.id ? undefined : method.id }) })}
+                    className={cn("min-h-11 rounded-full border px-4 py-1.5 text-sm font-semibold transition-colors", pagamento === method.id ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:bg-accent")}
+                  >
+                    {method.label}
+                  </button>
+                ))}
+              </div>
+              {hasFilters && <Button variant="ghost" size="sm" className="mt-3 -ml-2" onClick={clearFilters}><X className="size-4" /> Limpar filtros</Button>}
+            </div>
+          )}
+        </div>
+
+        <div aria-label="Categorias" className="mt-5 flex gap-2 overflow-x-auto pb-1">
+          {categories.map((category) => (
+            <button
+              key={category.label}
+              type="button"
+              aria-pressed={categoria === category.id}
+              disabled={!hydrated}
+              onClick={() => navigate({ to: ".", search: (previous) => ({ ...previous, categoria: category.id || undefined, profissao: undefined }) })}
+              className={cn("min-h-11 shrink-0 rounded-full border px-4 text-sm font-semibold", categoria === category.id ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:bg-accent")}
+            >{category.label}</button>
+          ))}
+        </div>
+
+        <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <p role="status" className="text-sm font-semibold">{list.length} {list.length === 1 ? "profissional" : "profissionais"}</p>
+          <label className="flex min-w-0 items-center gap-2 text-sm font-semibold">
+            <span className="shrink-0">Ordenar por</span>
+            <select aria-label="Ordenar profissionais" className="min-h-12 w-full min-w-0 rounded-xl border border-input bg-card px-3 text-sm sm:w-auto" value={ordem === "perto" ? "nota" : ordem} disabled={!hydrated} onChange={(event) => chooseOrder(event.target.value)}>
+              <option value="atendimentos">Mais atendimentos realizados</option>
+              <option value="nota">Melhor avaliadas</option>
+              <option value="avaliacoes">Mais avaliações</option>
+              <option value="nome">Nome</option>
+            </select>
+          </label>
+        </div>
+        {nearOn && demoMode && <p className="mt-3 text-sm">Local de demonstração · Rocinha, Rio de Janeiro</p>}
+        {nearOn && user && me && !origin && <p className="mt-3 rounded-xl border border-dashed p-3 text-sm">Coloque seu bairro e cidade em <Link to="/meu-perfil" className="font-semibold text-primary underline">Meu perfil</Link> para ver primeiro quem é perto de você.</p>}
+        {hasFilters && <Button variant="ghost" size="sm" className="mt-2 -ml-3" onClick={clearFilters}><X className="size-4" /> Limpar filtros</Button>}
+      </section>
+
+      {list.length === 0 ? (
+        <div className="rounded-2xl border border-dashed bg-card p-8 text-center"><p className="font-semibold">Nenhum serviço encontrado.</p><p className="mt-2 text-sm text-muted-foreground">Tente outro termo ou remova os filtros para ampliar sua busca.</p>{hasFilters && <Button variant="outline" className="mt-4" onClick={clearFilters}>Ver todos os profissionais</Button>}</div>
+      ) : (
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {list.map((provider) => {
+            const id = provider.id ?? "";
+            const name = provider.display_name ?? "Profissional";
+            const professions = getProfessionTags(provider);
+            const profession = professions[0] ?? "Serviços";
+            const place = [provider.neighborhood, provider.city].filter(Boolean).join(", ");
+            const reviews = provider.review_count ?? 0;
+            const rating = provider.avg_rating ?? 0;
+            const history = professionalHistory(id);
+            const appointments = history.confirmedAppointments + (progress.confirmed && id === demoProfessionalId ? 1 : 0);
+            const isNew = isNewOnConfia(reviews);
+            const ratingText = rating.toFixed(1).replace(".", ",");
+            const accessibleLabel = `${name}, ${profession}, ${isNew ? "nova no Confia" : `nota ${ratingText}`}, ${reviews} ${reviews === 1 ? "avaliação" : "avaliações"}`;
+            return (
+              <li key={id}>
+                <Link to="/p/$id" params={{ id }} aria-label={accessibleLabel + (isDemoProfile(id) ? ", perfil fictício" : "")} className="flex h-full flex-col rounded-2xl border bg-card p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+                  <div className="flex items-center gap-3">
+                    <PersonAvatar name={name} url={avatarUrls[id] ?? null} size={56} />
+                    <div className="min-w-0">
+                      <h2 className="break-words font-display text-lg font-extrabold leading-tight">{name}</h2>
+                      <p className="mt-1 text-sm leading-snug text-muted-foreground">{profession}{place ? ` · ${place}` : ""}</p>
+                    </div>
+                  </div>
+                  <div className="mt-4 flex flex-wrap items-center gap-2">
+                    {isNew ? (
+                      <span className="rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-secondary-foreground">Nova no Confia</span>
+                    ) : (
+                      <span className="rounded-full bg-success px-3 py-1 text-xs font-semibold text-success-foreground">{appointments} atendimentos realizados</span>
+                    )}
+                    {origin && proximityRank(provider, origin) < 2 && <span className="rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-secondary-foreground">{proximityRank(provider, origin) === 0 ? "No seu bairro" : "Na sua cidade"}</span>}
+                  </div>
+                  <div className="mt-3 text-sm">
+                    {isNew ? <span className="font-semibold">{appointments} atendimentos realizados</span> : <p className="flex items-center gap-1.5 font-semibold"><span>{ratingText}</span><Star className="size-4 fill-highlight text-highlight" aria-hidden="true" /><span aria-hidden="true">·</span><span>{reviews} {reviews === 1 ? "avaliação" : "avaliações"}</span></p>}
+                  </div>
+                  <p className="mt-3 text-sm text-muted-foreground">{(provider.payment_methods ?? []).map(paymentLabel).join(" · ") || "Pagamento não informado"}</p>
+                  <span className="mt-auto flex items-center gap-1.5 pt-4 text-sm font-semibold text-primary">Ver perfil <ArrowRight className="size-4" aria-hidden="true" /></span>
+                  {isDemoProfile(id) && <span className="mt-3 text-xs font-medium text-muted-foreground">Perfil fictício de demonstração</span>}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </main>
+  );
+}

@@ -1,1 +1,117 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlLCB1c2VOYXZpZ2F0ZSB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1yb3V0ZXIiOwppbXBvcnQgeyB1c2VTdGF0ZSB9IGZyb20gInJlYWN0IjsKaW1wb3J0IHsgdG9hc3QgfSBmcm9tICJzb25uZXIiOwppbXBvcnQgeyB6IH0gZnJvbSAiem9kIjsKaW1wb3J0IHsgc3VwYWJhc2UgfSBmcm9tICJAL2ludGVncmF0aW9ucy9zdXBhYmFzZS9jbGllbnQiOwppbXBvcnQgeyBsb3ZhYmxlIH0gZnJvbSAiQC9pbnRlZ3JhdGlvbnMvbG92YWJsZSI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwppbXBvcnQgeyBJbnB1dCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9pbnB1dCI7CmltcG9ydCB7IExhYmVsIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2xhYmVsIjsKCmV4cG9ydCBjb25zdCBSb3V0ZSA9IGNyZWF0ZUZpbGVSb3V0ZSgiL2VudHJhciIpKHsKICBoZWFkOiAoKSA9PiAoewogICAgbWV0YTogWwogICAgICB7IHRpdGxlOiAiRW50cmFyIHwgQ29uZmlhIiB9LAogICAgICB7IG5hbWU6ICJkZXNjcmlwdGlvbiIsIGNvbnRlbnQ6ICJFbnRyZSBvdSBjcmllIHN1YSBjb250YSBubyBDb25maWEuIiB9LAogICAgICB7IHByb3BlcnR5OiAib2c6dGl0bGUiLCBjb250ZW50OiAiRW50cmFyIHwgQ29uZmlhIiB9LAogICAgICB7IHByb3BlcnR5OiAib2c6ZGVzY3JpcHRpb24iLCBjb250ZW50OiAiRW50cmUgb3UgY3JpZSBzdWEgY29udGEgbm8gQ29uZmlhLiIgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOnR5cGUiLCBjb250ZW50OiAid2Vic2l0ZSIgfSwKICAgICAgeyBuYW1lOiAidHdpdHRlcjpjYXJkIiwgY29udGVudDogInN1bW1hcnkiIH0sCiAgICBdLAogIH0pLAogIGNvbXBvbmVudDogQXV0aFBhZ2UsCn0pOwoKY29uc3Qgc2NoZW1hID0gei5vYmplY3QoewogIGVtYWlsOiB6LnN0cmluZygpLnRyaW0oKS5lbWFpbCgiRS1tYWlsIGludsOhbGlkbyIpLm1heCgyNTUpLAogIHBhc3N3b3JkOiB6LnN0cmluZygpLm1pbig2LCAiQSBzZW5oYSBwcmVjaXNhIGRlIHBlbG8gbWVub3MgNiBjYXJhY3RlcmVzIikubWF4KDcyKSwKfSk7CgpmdW5jdGlvbiBBdXRoUGFnZSgpIHsKICBjb25zdCBbbW9kZSwgc2V0TW9kZV0gPSB1c2VTdGF0ZTwiaW4iIHwgInVwIiB8ICJmb3Jnb3QiPigiaW4iKTsKICBjb25zdCBbZW1haWwsIHNldEVtYWlsXSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBbcGFzc3dvcmQsIHNldFBhc3N3b3JkXSA9IHVzZVN0YXRlKCIiKTsKICBjb25zdCBbbmFtZSwgc2V0TmFtZV0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW2J1c3ksIHNldEJ1c3ldID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IG5hdmlnYXRlID0gdXNlTmF2aWdhdGUoKTsKCiAgYXN5bmMgZnVuY3Rpb24gc3VibWl0KGU6IFJlYWN0LkZvcm1FdmVudCkgewogICAgZS5wcmV2ZW50RGVmYXVsdCgpOwogICAgc2V0QnVzeSh0cnVlKTsKICAgIHRyeSB7CiAgICAgIGlmIChtb2RlID09PSAiZm9yZ290IikgewogICAgICAgIGNvbnN0IHsgZXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlLmF1dGgucmVzZXRQYXNzd29yZEZvckVtYWlsKGVtYWlsLnRyaW0oKSwgeyByZWRpcmVjdFRvOiBgJHt3aW5kb3cubG9jYXRpb24ub3JpZ2lufS9yZXNldC1wYXNzd29yZGAgfSk7CiAgICAgICAgaWYgKGVycm9yKSB0aHJvdyBlcnJvcjsKICAgICAgICB0b2FzdC5zdWNjZXNzKCJFbnZpYW1vcyB1bSBsaW5rIHBhcmEgc2V1IGUtbWFpbC4iKTsKICAgICAgICByZXR1cm47CiAgICAgIH0KICAgICAgY29uc3QgcGFyc2VkID0gc2NoZW1hLnNhZmVQYXJzZSh7IGVtYWlsLCBwYXNzd29yZCB9KTsKICAgICAgaWYgKCFwYXJzZWQuc3VjY2VzcykgeyB0b2FzdC5lcnJvcihwYXJzZWQuZXJyb3IuaXNzdWVzWzBdPy5tZXNzYWdlID8/ICJEYWRvcyBpbnbDoWxpZG9zIik7IHJldHVybjsgfQogICAgICBpZiAobW9kZSA9PT0gInVwIikgewogICAgICAgIGNvbnN0IHsgZGF0YSwgZXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlLmF1dGguc2lnblVwKHsKICAgICAgICAgIC4uLnBhcnNlZC5kYXRhLAogICAgICAgICAgb3B0aW9uczogeyBlbWFpbFJlZGlyZWN0VG86IHdpbmRvdy5sb2NhdGlvbi5vcmlnaW4sIGRhdGE6IHsgZnVsbF9uYW1lOiBuYW1lLnRyaW0oKS5zbGljZSgwLCA4MCkgfSB9LAogICAgICAgIH0pOwogICAgICAgIGlmIChlcnJvcikgdGhyb3cgZXJyb3I7CiAgICAgICAgaWYgKCFkYXRhLnNlc3Npb24pIHsgdG9hc3Quc3VjY2VzcygiQ29udGEgY3JpYWRhISBDb25maXJtZSBwZWxvIGxpbmsgZW52aWFkbyBhbyBzZXUgZS1tYWlsLiIpOyByZXR1cm47IH0KICAgICAgfSBlbHNlIHsKICAgICAgICBjb25zdCB7IGVycm9yIH0gPSBhd2FpdCBzdXBhYmFzZS5hdXRoLnNpZ25JbldpdGhQYXNzd29yZChwYXJzZWQuZGF0YSk7CiAgICAgICAgaWYgKGVycm9yKSB0aHJvdyBlcnJvcjsKICAgICAgfQogICAgICBuYXZpZ2F0ZSh7IHRvOiAiL21ldS1wZXJmaWwiIH0pOwogICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgIHRvYXN0LmVycm9yKGVyciBpbnN0YW5jZW9mIEVycm9yID8gZXJyLm1lc3NhZ2UgOiAiQWxnbyBkZXUgZXJyYWRvLiIpOwogICAgfSBmaW5hbGx5IHsKICAgICAgc2V0QnVzeShmYWxzZSk7CiAgICB9CiAgfQoKICBhc3luYyBmdW5jdGlvbiBnb29nbGUoKSB7CiAgICBjb25zdCByID0gYXdhaXQgbG92YWJsZS5hdXRoLnNpZ25JbldpdGhPQXV0aCgiZ29vZ2xlIiwgeyByZWRpcmVjdF91cmk6IHdpbmRvdy5sb2NhdGlvbi5vcmlnaW4gfSk7CiAgICBpZiAoci5lcnJvcikgeyB0b2FzdC5lcnJvcigiTsOjbyBmb2kgcG9zc8OtdmVsIGVudHJhciBjb20gR29vZ2xlLiIpOyByZXR1cm47IH0KICAgIGlmIChyLnJlZGlyZWN0ZWQpIHJldHVybjsKICAgIG5hdmlnYXRlKHsgdG86ICIvbWV1LXBlcmZpbCIgfSk7CiAgfQoKICByZXR1cm4gKAogICAgPG1haW4gY2xhc3NOYW1lPSJteC1hdXRvIG1heC13LW1kIHB4LTQgcHktMTIiPgogICAgICA8aDEgY2xhc3NOYW1lPSJ0ZXh0LTN4bCBmb250LWV4dHJhYm9sZCI+CiAgICAgICAge21vZGUgPT09ICJ1cCIgPyAiQ3JpYXIgY29udGEiIDogbW9kZSA9PT0gImZvcmdvdCIgPyAiUmVjdXBlcmFyIHNlbmhhIiA6ICJFbnRyYXIifQogICAgICA8L2gxPgogICAgICA8cCBjbGFzc05hbWU9Im10LTEgdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5PZmVyZcOnYSBzZXVzIHNlcnZpw6dvcyBvdSBhdmFsaWUgcXVlbSB0ZSBhdGVuZGV1LjwvcD4KICAgICAge21vZGUgIT09ICJmb3Jnb3QiICYmICgKICAgICAgICA8PgogICAgICAgICAgPGJ1dHRvbiB0eXBlPSJidXR0b24iIG9uQ2xpY2s9e2dvb2dsZX0gY2xhc3NOYW1lPSJtdC02IGZsZXggaC0xMSB3LWZ1bGwgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGdhcC0yLjUgcm91bmRlZC1mdWxsIGJvcmRlciBib3JkZXItWyM3NDc3NzVdIGJnLVsjRkZGRkZGXSBweC0zIHRleHQtc20gZm9udC1tZWRpdW0gdGV4dC1bIzFGMUYxRl0iPgogICAgICAgICAgICA8c3ZnIGFyaWEtaGlkZGVuPSJ0cnVlIiB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjNDI4NUY0IiBkPSJNMjMuNDkgMTIuMjdjMC0uNzktLjA3LTEuNTQtLjE5LTIuMjdIMTJ2NC41MWg2LjQ3Yy0uMjkgMS40OC0xLjE0IDIuNzMtMi40IDMuNTh2M2gzLjg2YzIuMjYtMi4wOSAzLjU2LTUuMTcgMy41Ni04LjgyeiIvPjxwYXRoIGZpbGw9IiMzNEE4NTMiIGQ9Ik0xMiAyNGMzLjI0IDAgNS45NS0xLjA4IDcuOTMtMi45MWwtMy44Ni0zYy0xLjA4LjcyLTIuNDUgMS4xNi00LjA3IDEuMTYtMy4xMyAwLTUuNzgtMi4xMS02LjczLTQuOTZIMS4yOXYzLjA5QzMuMjYgMjEuMyA3LjMxIDI0IDEyIDI0eiIvPjxwYXRoIGZpbGw9IiNGQkJDMDUiIGQ9Ik01LjI3IDE0LjI5Yy0uMjUtLjcyLS4zOC0xLjQ5LS4zOC0yLjI5cy4xNC0xLjU3LjM4LTIuMjlWNi42MkgxLjI5Qy40NyA4LjI0IDAgMTAuMDYgMCAxMnMuNDcgMy43NiAxLjI5IDUuMzhsMy45OC0zLjA5eiIvPjxwYXRoIGZpbGw9IiNFQTQzMzUiIGQ9Ik0xMiA0Ljc1YzEuNzcgMCAzLjM1LjYxIDQuNiAxLjhsMy40Mi0zLjQyQzE3Ljk1IDEuMTkgMTUuMjQgMCAxMiAwIDcuMzEgMCAzLjI2IDIuNyAxLjI5IDYuNjJsMy45OCAzLjA5Yy45NS0yLjg1IDMuNi00Ljk2IDYuNzMtNC45NnoiLz48L3N2Zz4KICAgICAgICAgICAgQ29udGludWFyIGNvbSBHb29nbGUKICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im15LTYgZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTMgdGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQiPjxzcGFuIGNsYXNzTmFtZT0iaC1weCBmbGV4LTEgYmctYm9yZGVyIiAvPm91PHNwYW4gY2xhc3NOYW1lPSJoLXB4IGZsZXgtMSBiZy1ib3JkZXIiIC8+PC9kaXY+CiAgICAgICAgPC8+CiAgICAgICl9CiAgICAgIDxmb3JtIG9uU3VibWl0PXtzdWJtaXR9IGNsYXNzTmFtZT0ic3BhY2UteS00Ij4KICAgICAgICB7bW9kZSA9PT0gInVwIiAmJiAoCiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ic3BhY2UteS0xLjUiPjxMYWJlbCBodG1sRm9yPSJuYW1lIj5Ob21lPC9MYWJlbD48SW5wdXQgaWQ9Im5hbWUiIHZhbHVlPXtuYW1lfSBtYXhMZW5ndGg9ezgwfSBvbkNoYW5nZT17KGUpID0+IHNldE5hbWUoZS50YXJnZXQudmFsdWUpfSAvPjwvZGl2PgogICAgICAgICl9CiAgICAgICAgPGRpdiBjbGFzc05hbWU9InNwYWNlLXktMS41Ij48TGFiZWwgaHRtbEZvcj0iZW1haWwiPkUtbWFpbDwvTGFiZWw+PElucHV0IGlkPSJlbWFpbCIgdHlwZT0iZW1haWwiIHZhbHVlPXtlbWFpbH0gb25DaGFuZ2U9eyhlKSA9PiBzZXRFbWFpbChlLnRhcmdldC52YWx1ZSl9IHJlcXVpcmVkIC8+PC9kaXY+CiAgICAgICAge21vZGUgIT09ICJmb3Jnb3QiICYmICgKICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTEuNSI+PExhYmVsIGh0bWxGb3I9InBhc3N3b3JkIj5TZW5oYTwvTGFiZWw+PElucHV0IGlkPSJwYXNzd29yZCIgdHlwZT0icGFzc3dvcmQiIHZhbHVlPXtwYXNzd29yZH0gb25DaGFuZ2U9eyhlKSA9PiBzZXRQYXNzd29yZChlLnRhcmdldC52YWx1ZSl9IHJlcXVpcmVkIC8+PC9kaXY+CiAgICAgICAgKX0KICAgICAgICA8QnV0dG9uIHR5cGU9InN1Ym1pdCIgc2l6ZT0ibGciIGNsYXNzTmFtZT0idy1mdWxsIHJvdW5kZWQtZnVsbCIgZGlzYWJsZWQ9e2J1c3l9PgogICAgICAgICAge21vZGUgPT09ICJ1cCIgPyAiQ3JpYXIgY29udGEiIDogbW9kZSA9PT0gImZvcmdvdCIgPyAiRW52aWFyIGxpbmsiIDogIkVudHJhciJ9CiAgICAgICAgPC9CdXR0b24+CiAgICAgIDwvZm9ybT4KICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTYgZmxleCBmbGV4LWNvbCBnYXAtMiB0ZXh0LXNtIj4KICAgICAgICB7bW9kZSA9PT0gImluIiAmJiA8YnV0dG9uIGNsYXNzTmFtZT0idGV4dC1sZWZ0IHRleHQtcHJpbWFyeSB1bmRlcmxpbmUiIG9uQ2xpY2s9eygpID0+IHNldE1vZGUoImZvcmdvdCIpfT5Fc3F1ZWNpIG1pbmhhIHNlbmhhPC9idXR0b24+fQogICAgICAgIDxidXR0b24gY2xhc3NOYW1lPSJ0ZXh0LWxlZnQgdGV4dC1wcmltYXJ5IHVuZGVybGluZSIgb25DbGljaz17KCkgPT4gc2V0TW9kZShtb2RlID09PSAidXAiID8gImluIiA6ICJ1cCIpfT4KICAgICAgICAgIHttb2RlID09PSAidXAiID8gIkrDoSB0ZW5obyBjb250YSIgOiAiTsOjbyB0ZW0gY29udGE/IENyaWFyIGFnb3JhIn0KICAgICAgICA8L2J1dHRvbj4KICAgICAgPC9kaXY+CiAgICA8L21haW4+CiAgKTsKfQo=
+import { DemoScore } from "@/components/DemoScore";
+import { demoMode } from "@/lib/demo-mode";
+import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
+import { toast } from "sonner";
+import { z } from "zod";
+import { supabase } from "@/integrations/supabase/client";
+import { lovable } from "@/integrations/lovable";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+
+export const Route = createFileRoute("/entrar")({
+  validateSearch: z.object({ voltar: z.string().optional() }),
+  head: () => ({
+    meta: [
+      { title: demoMode ? "Meu score | Confia" : "Entrar | Confia" },
+      { name: "description", content: "Entre ou crie sua conta no Confia." },
+      { property: "og:title", content: "Entrar | Confia" },
+      { property: "og:description", content: "Entre ou crie sua conta no Confia." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
+  component: AuthPage,
+});
+
+const schema = z.object({
+  email: z.string().trim().email("E-mail inválido").max(255),
+  password: z.string().min(6, "A senha precisa de pelo menos 6 caracteres").max(72),
+});
+
+function AuthPage() {
+  const [mode, setMode] = useState<"in" | "up" | "forgot">("in");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [name, setName] = useState("");
+  const [busy, setBusy] = useState(false);
+  const { voltar } = Route.useSearch();
+  const destination = voltar && /^\/(?:feed|comunidade(?:\/[a-f0-9-]+)?|p\/[a-f0-9-]+|meu-score|meu-perfil)?(?:\?[^#]*)?$/i.test(voltar) ? voltar : "/meu-perfil";
+
+  if (demoMode) return <DemoScore />;
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    setBusy(true);
+    try {
+      if (mode === "forgot") {
+        const { error } = await supabase.auth.resetPasswordForEmail(email.trim(), { redirectTo: `${window.location.origin}/reset-password` });
+        if (error) throw error;
+        toast.success("Enviamos um link para seu e-mail.");
+        return;
+      }
+      const parsed = schema.safeParse({ email, password });
+      if (!parsed.success) { toast.error(parsed.error.issues[0]?.message ?? "Dados inválidos"); return; }
+      if (mode === "up") {
+        const { data, error } = await supabase.auth.signUp({
+          ...parsed.data,
+          options: { emailRedirectTo: window.location.origin + destination, data: { full_name: name.trim().slice(0, 80) } },
+        });
+        if (error) throw error;
+        if (!data.session) { toast.success("Conta criada! Confirme pelo link enviado ao seu e-mail."); return; }
+      } else {
+        const { error } = await supabase.auth.signInWithPassword(parsed.data);
+        if (error) throw error;
+      }
+      window.location.replace(destination);
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Algo deu errado.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function google() {
+    const r = await lovable.auth.signInWithOAuth("google", { redirect_uri: window.location.origin + destination });
+    if (r.error) { toast.error("Não foi possível entrar com Google."); return; }
+    if (r.redirected) return;
+    window.location.replace(destination);
+  }
+
+  return (
+    <main className="mx-auto max-w-md px-4 py-12">
+      <h1 className="text-3xl font-extrabold">
+        {mode === "up" ? "Criar conta" : mode === "forgot" ? "Recuperar senha" : "Entrar"}
+      </h1>
+      <p className="mt-1 text-muted-foreground">Ofereça seus serviços ou avalie quem te atendeu.</p>
+      {mode !== "forgot" && (
+        <>
+          <button type="button" onClick={google} className="mt-6 flex h-11 w-full items-center justify-center gap-2.5 rounded-full border border-[#747775] bg-[#FFFFFF] px-3 text-sm font-medium text-[#1F1F1F]">
+            <svg aria-hidden="true" width="18" height="18" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+            Continuar com Google
+          </button>
+          <div className="my-6 flex items-center gap-3 text-xs text-muted-foreground"><span className="h-px flex-1 bg-border" />ou<span className="h-px flex-1 bg-border" /></div>
+        </>
+      )}
+      <form onSubmit={submit} className="space-y-4">
+        {mode === "up" && (
+          <div className="space-y-1.5"><Label htmlFor="name">Nome</Label><Input id="name" value={name} maxLength={80} onChange={(e) => setName(e.target.value)} /></div>
+        )}
+        <div className="space-y-1.5"><Label htmlFor="email">E-mail</Label><Input id="email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} required /></div>
+        {mode !== "forgot" && (
+          <div className="space-y-1.5"><Label htmlFor="password">Senha</Label><Input id="password" type="password" value={password} onChange={(e) => setPassword(e.target.value)} required /></div>
+        )}
+        <Button type="submit" size="lg" className="w-full rounded-full" disabled={busy}>
+          {mode === "up" ? "Criar conta" : mode === "forgot" ? "Enviar link" : "Entrar"}
+        </Button>
+      </form>
+      <div className="mt-6 flex flex-col gap-2 text-sm">
+        {mode === "in" && <button className="text-left text-primary underline" onClick={() => setMode("forgot")}>Esqueci minha senha</button>}
+        <button className="text-left text-primary underline" onClick={() => setMode(mode === "up" ? "in" : "up")}>
+          {mode === "up" ? "Já tenho conta" : "Não tem conta? Criar agora"}
+        </button>
+      </div>
+    </main>
+  );
+}

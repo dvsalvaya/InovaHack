@@ -1,1 +1,46 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgewogIE1BWF9BVkFUQVJfU0laRSwKICBhdmF0YXJPYmplY3RQYXRoLAogIGlzRXh0ZXJuYWxBdmF0YXJVcmwsCiAgaXNTdG9yYWdlQXZhdGFyUGF0aCwKICB2YWxpZGF0ZUF2YXRhckZpbGUsCn0gZnJvbSAiQC9saWIvYXZhdGFyIjsKCmRlc2NyaWJlKCJ2YWxpZGF0ZUF2YXRhckZpbGUiLCAoKSA9PiB7CiAgaXQoImFjZWl0YSBKUEcsIFBORyBlIFdlYlAgYXTDqSA1IE1CIiwgKCkgPT4gewogICAgZXhwZWN0KHZhbGlkYXRlQXZhdGFyRmlsZSh7IHR5cGU6ICJpbWFnZS9qcGVnIiwgc2l6ZTogMTAyNCB9KSkudG9CZSgianBnIik7CiAgICBleHBlY3QodmFsaWRhdGVBdmF0YXJGaWxlKHsgdHlwZTogImltYWdlL3BuZyIsIHNpemU6IDEwMjQgfSkpLnRvQmUoInBuZyIpOwogICAgZXhwZWN0KHZhbGlkYXRlQXZhdGFyRmlsZSh7IHR5cGU6ICJpbWFnZS93ZWJwIiwgc2l6ZTogTUFYX0FWQVRBUl9TSVpFIH0pKS50b0JlKCJ3ZWJwIik7CiAgfSk7CgogIGl0KCJyZWN1c2EgYXJxdWl2b3MgdmF6aW9zLCBncmFuZGVzIGRlbWFpcyBlIGRlIG91dHJvcyB0aXBvcyIsICgpID0+IHsKICAgIGV4cGVjdCgoKSA9PiB2YWxpZGF0ZUF2YXRhckZpbGUobnVsbCkpLnRvVGhyb3coIkVzY29saGEgdW1hIGZvdG8uIik7CiAgICBleHBlY3QoKCkgPT4gdmFsaWRhdGVBdmF0YXJGaWxlKHsgdHlwZTogImltYWdlL2dpZiIsIHNpemU6IDEwMjQgfSkpLnRvVGhyb3coIlVzZSB1bWEgZm90byBKUEcsIFBORyBvdSBXZWJQLiIpOwogICAgZXhwZWN0KCgpID0+IHZhbGlkYXRlQXZhdGFyRmlsZSh7IHR5cGU6ICJhcHBsaWNhdGlvbi9wZGYiLCBzaXplOiAxMDI0IH0pKS50b1Rocm93KCJVc2UgdW1hIGZvdG8gSlBHLCBQTkcgb3UgV2ViUC4iKTsKICAgIGV4cGVjdCgoKSA9PiB2YWxpZGF0ZUF2YXRhckZpbGUoeyB0eXBlOiAiaW1hZ2UvanBlZyIsIHNpemU6IDAgfSkpLnRvVGhyb3coIkEgZm90byBkZXZlIHRlciBhdMOpIDUgTUIgZSBuw6NvIHBvZGUgZXN0YXIgdmF6aWEuIik7CiAgICBleHBlY3QoKCkgPT4gdmFsaWRhdGVBdmF0YXJGaWxlKHsgdHlwZTogImltYWdlL2pwZWciLCBzaXplOiBNQVhfQVZBVEFSX1NJWkUgKyAxIH0pKS50b1Rocm93KCJBIGZvdG8gZGV2ZSB0ZXIgYXTDqSA1IE1CIGUgbsOjbyBwb2RlIGVzdGFyIHZhemlhLiIpOwogIH0pOwp9KTsKCmRlc2NyaWJlKCJhdmF0YXJPYmplY3RQYXRoIiwgKCkgPT4gewogIGl0KCJndWFyZGEgYSBmb3RvIG5hIHBhc3RhIGRhIHByw7NwcmlhIHBlc3NvYSIsICgpID0+IHsKICAgIGNvbnN0IHVzZXJJZCA9ICIxMTExMTExMS0xMTExLTQxMTEtODExMS0xMTExMTExMTExMTEiOwogICAgY29uc3QgcGF0aCA9IGF2YXRhck9iamVjdFBhdGgodXNlcklkLCAianBnIik7CiAgICBleHBlY3QocGF0aC5zdGFydHNXaXRoKGAke3VzZXJJZH0vYCkpLnRvQmUodHJ1ZSk7CiAgICBleHBlY3QocGF0aC5lbmRzV2l0aCgiLmpwZyIpKS50b0JlKHRydWUpOwogICAgZXhwZWN0KGF2YXRhck9iamVjdFBhdGgodXNlcklkLCAicG5nIikpLm5vdC50b0JlKHBhdGgpOwogIH0pOwp9KTsKCmRlc2NyaWJlKCJpc1N0b3JhZ2VBdmF0YXJQYXRoIiwgKCkgPT4gewogIGl0KCJkaXN0aW5ndWUgbGluayBleHRlcm5vIGRlIGNhbWluaG8gZG8gc3RvcmFnZSIsICgpID0+IHsKICAgIGV4cGVjdChpc0V4dGVybmFsQXZhdGFyVXJsKCJodHRwczovL2xoMy5nb29nbGV1c2VyY29udGVudC5jb20vYS9iIikpLnRvQmUodHJ1ZSk7CiAgICBleHBlY3QoaXNFeHRlcm5hbEF2YXRhclVybCgiMTExMTExMTEtMTExMS00MTExLTgxMTEtMTExMTExMTExMTExLzIuanBnIikpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KGlzRXh0ZXJuYWxBdmF0YXJVcmwobnVsbCkpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KGlzU3RvcmFnZUF2YXRhclBhdGgoImh0dHBzOi8vbGgzLmdvb2dsZXVzZXJjb250ZW50LmNvbS9hL2IiKSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QoaXNTdG9yYWdlQXZhdGFyUGF0aCgiMTExMTExMTEtMTExMS00MTExLTgxMTEtMTExMTExMTExMTExLzIuanBnIikpLnRvQmUodHJ1ZSk7CiAgICBleHBlY3QoaXNTdG9yYWdlQXZhdGFyUGF0aChudWxsKSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QoaXNTdG9yYWdlQXZhdGFyUGF0aCgiIikpLnRvQmUoZmFsc2UpOwogIH0pOwp9KTsK
+import { describe, expect, it } from "vitest";
+import {
+  MAX_AVATAR_SIZE,
+  avatarObjectPath,
+  isExternalAvatarUrl,
+  isStorageAvatarPath,
+  validateAvatarFile,
+} from "@/lib/avatar";
+
+describe("validateAvatarFile", () => {
+  it("aceita JPG, PNG e WebP até 5 MB", () => {
+    expect(validateAvatarFile({ type: "image/jpeg", size: 1024 })).toBe("jpg");
+    expect(validateAvatarFile({ type: "image/png", size: 1024 })).toBe("png");
+    expect(validateAvatarFile({ type: "image/webp", size: MAX_AVATAR_SIZE })).toBe("webp");
+  });
+
+  it("recusa arquivos vazios, grandes demais e de outros tipos", () => {
+    expect(() => validateAvatarFile(null)).toThrow("Escolha uma foto.");
+    expect(() => validateAvatarFile({ type: "image/gif", size: 1024 })).toThrow("Use uma foto JPG, PNG ou WebP.");
+    expect(() => validateAvatarFile({ type: "application/pdf", size: 1024 })).toThrow("Use uma foto JPG, PNG ou WebP.");
+    expect(() => validateAvatarFile({ type: "image/jpeg", size: 0 })).toThrow("A foto deve ter até 5 MB e não pode estar vazia.");
+    expect(() => validateAvatarFile({ type: "image/jpeg", size: MAX_AVATAR_SIZE + 1 })).toThrow("A foto deve ter até 5 MB e não pode estar vazia.");
+  });
+});
+
+describe("avatarObjectPath", () => {
+  it("guarda a foto na pasta da própria pessoa", () => {
+    const userId = "11111111-1111-4111-8111-111111111111";
+    const path = avatarObjectPath(userId, "jpg");
+    expect(path.startsWith(`${userId}/`)).toBe(true);
+    expect(path.endsWith(".jpg")).toBe(true);
+    expect(avatarObjectPath(userId, "png")).not.toBe(path);
+  });
+});
+
+describe("isStorageAvatarPath", () => {
+  it("distingue link externo de caminho do storage", () => {
+    expect(isExternalAvatarUrl("https://lh3.googleusercontent.com/a/b")).toBe(true);
+    expect(isExternalAvatarUrl("11111111-1111-4111-8111-111111111111/2.jpg")).toBe(false);
+    expect(isExternalAvatarUrl(null)).toBe(false);
+    expect(isStorageAvatarPath("https://lh3.googleusercontent.com/a/b")).toBe(false);
+    expect(isStorageAvatarPath("11111111-1111-4111-8111-111111111111/2.jpg")).toBe(true);
+    expect(isStorageAvatarPath(null)).toBe(false);
+    expect(isStorageAvatarPath("")).toBe(false);
+  });
+});

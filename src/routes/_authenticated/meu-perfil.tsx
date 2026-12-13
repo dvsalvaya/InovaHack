@@ -1,1 +1,198 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlLCBMaW5rIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHVzZU11dGF0aW9uLCB1c2VRdWVyeUNsaWVudCwgdXNlU3VzcGVuc2VRdWVyeSB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1xdWVyeSI7CmltcG9ydCB7IHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyB0b2FzdCB9IGZyb20gInNvbm5lciI7CmltcG9ydCB7IHogfSBmcm9tICJ6b2QiOwppbXBvcnQgeyBNYXBQaW4sIE1lc3NhZ2VDaXJjbGUsIFBlbmNpbCB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IHByb2ZpbGVRdWVyeSwgcmV2aWV3c1F1ZXJ5IH0gZnJvbSAiQC9saWIvcXVlcmllcyI7CmltcG9ydCB7IHBheW1lbnRMYWJlbCB9IGZyb20gIkAvbGliL3BheW1lbnRzIjsKaW1wb3J0IHsgU3RhcnMgfSBmcm9tICJAL2NvbXBvbmVudHMvU3RhcnMiOwppbXBvcnQgeyBBdmF0YXJFZGl0b3IgfSBmcm9tICJAL2NvbXBvbmVudHMvQXZhdGFyRWRpdG9yIjsKaW1wb3J0IHsgUHJvZmVzc2lvblRhZ3MgfSBmcm9tICJAL2NvbXBvbmVudHMvUHJvZmVzc2lvblRhZ3MiOwppbXBvcnQgeyBCYWRnZSB9IGZyb20gIkAvY29tcG9uZW50cy91aS9iYWRnZSI7CmltcG9ydCB7IFBBWU1FTlRfTUVUSE9EUyB9IGZyb20gIkAvbGliL3BheW1lbnRzIjsKaW1wb3J0IHsgc3VwYWJhc2UgfSBmcm9tICJAL2ludGVncmF0aW9ucy9zdXBhYmFzZS9jbGllbnQiOwppbXBvcnQgeyBCdXR0b24gfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYnV0dG9uIjsKaW1wb3J0IHsgSW5wdXQgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvaW5wdXQiOwppbXBvcnQgeyBMYWJlbCB9IGZyb20gIkAvY29tcG9uZW50cy91aS9sYWJlbCI7CmltcG9ydCB7IFRleHRhcmVhIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL3RleHRhcmVhIjsKaW1wb3J0IHsgU3dpdGNoIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL3N3aXRjaCI7CmltcG9ydCB7IGNuIH0gZnJvbSAiQC9saWIvdXRpbHMiOwppbXBvcnQgeyBnZXRQcm9mZXNzaW9uVGFncywgcHJvZmVzc2lvblRhZ3NTY2hlbWEgfSBmcm9tICJAL2xpYi9wcm9mZXNzaW9uLXRhZ3MiOwppbXBvcnQgeyBQcm9mZXNzaW9uVGFnRWRpdG9yIH0gZnJvbSAiQC9jb21wb25lbnRzL1Byb2Zlc3Npb25UYWdFZGl0b3IiOwoKZXhwb3J0IGNvbnN0IFJvdXRlID0gY3JlYXRlRmlsZVJvdXRlKCIvX2F1dGhlbnRpY2F0ZWQvbWV1LXBlcmZpbCIpKHsKICBoZWFkOiAoKSA9PiAoewogICAgbWV0YTogWwogICAgICB7IHRpdGxlOiAiTWV1IHBlcmZpbCB8IENvbmZpYSIgfSwKICAgICAgeyBuYW1lOiAiZGVzY3JpcHRpb24iLCBjb250ZW50OiAiRWRpdGUgc2V1IHBlcmZpbCBubyBDb25maWEuIiB9LAogICAgICB7IHByb3BlcnR5OiAib2c6dGl0bGUiLCBjb250ZW50OiAiTWV1IHBlcmZpbCB8IENvbmZpYSIgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOmRlc2NyaXB0aW9uIiwgY29udGVudDogIkVkaXRlIHNldSBwZXJmaWwgbm8gQ29uZmlhLiIgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOnR5cGUiLCBjb250ZW50OiAid2Vic2l0ZSIgfSwKICAgICAgeyBuYW1lOiAidHdpdHRlcjpjYXJkIiwgY29udGVudDogInN1bW1hcnkiIH0sCiAgICBdLAogIH0pLAogIGxvYWRlcjogKHsgY29udGV4dCB9KSA9PiBQcm9taXNlLmFsbChbY29udGV4dC5xdWVyeUNsaWVudC5lbnN1cmVRdWVyeURhdGEocHJvZmlsZVF1ZXJ5KGNvbnRleHQudXNlcklkKSksIGNvbnRleHQucXVlcnlDbGllbnQuZW5zdXJlUXVlcnlEYXRhKHJldmlld3NRdWVyeShjb250ZXh0LnVzZXJJZCkpXSksCiAgZXJyb3JDb21wb25lbnQ6ICgpID0+IDxwIGNsYXNzTmFtZT0icC04IHRleHQtY2VudGVyIj5Ow6NvIGZvaSBwb3Nzw612ZWwgY2FycmVnYXIgc2V1IHBlcmZpbC48L3A+LAogIG5vdEZvdW5kQ29tcG9uZW50OiAoKSA9PiA8cCBjbGFzc05hbWU9InAtOCB0ZXh0LWNlbnRlciI+UGVyZmlsIG7Do28gZW5jb250cmFkby48L3A+LAogIGNvbXBvbmVudDogTXlQcm9maWxlLAp9KTsKCmNvbnN0IHNjaGVtYSA9IHoub2JqZWN0KHsKICBkaXNwbGF5X25hbWU6IHouc3RyaW5nKCkudHJpbSgpLm1pbigxLCAiSW5mb3JtZSBzZXUgbm9tZSIpLm1heCg4MCksCiAgcHJvZmVzc2lvbl90YWdzOiBwcm9mZXNzaW9uVGFnc1NjaGVtYSwKICBuZWlnaGJvcmhvb2Q6IHouc3RyaW5nKCkudHJpbSgpLm1heCg4MCksCiAgY2l0eTogei5zdHJpbmcoKS50cmltKCkubWF4KDgwKSwKICBiaW86IHouc3RyaW5nKCkudHJpbSgpLm1heCgxMDAwKSwKICB3aGF0c2FwcDogei5zdHJpbmcoKS50cmltKCkubWF4KDIwKS5yZWdleCgvXltcZFxzKCkrLV0qJC8sICJXaGF0c0FwcCBpbnbDoWxpZG8iKSwKICBwYXltZW50X21ldGhvZHM6IHouYXJyYXkoei5lbnVtKFsiZGluaGVpcm8iLCAiZGViaXRvIiwgInBpeCIsICJhcmFyaWJvaWEiXSkpLAogIGlzX3Byb3ZpZGVyOiB6LmJvb2xlYW4oKSwKfSk7CgpmdW5jdGlvbiBNeVByb2ZpbGUoKSB7CiAgY29uc3QgeyB1c2VySWQgfSA9IFJvdXRlLnVzZVJvdXRlQ29udGV4dCgpOwogIGNvbnN0IHsgZGF0YTogcCB9ID0gdXNlU3VzcGVuc2VRdWVyeShwcm9maWxlUXVlcnkodXNlcklkKSk7CiAgY29uc3QgeyBkYXRhOiByZXZpZXdzIH0gPSB1c2VTdXNwZW5zZVF1ZXJ5KHJldmlld3NRdWVyeSh1c2VySWQpKTsKICBjb25zdCBxYyA9IHVzZVF1ZXJ5Q2xpZW50KCk7CiAgY29uc3QgW2VkaXRpbmcsIHNldEVkaXRpbmddID0gdXNlU3RhdGUoIXA/LmRpc3BsYXlfbmFtZSk7CiAgY29uc3QgW2Zvcm0sIHNldEZvcm1dID0gdXNlU3RhdGUoewogICAgZGlzcGxheV9uYW1lOiBwPy5kaXNwbGF5X25hbWUgPz8gIiIsCiAgICBwcm9mZXNzaW9uX3RhZ3M6IGdldFByb2Zlc3Npb25UYWdzKHApLAogICAgbmVpZ2hib3Job29kOiBwPy5uZWlnaGJvcmhvb2QgPz8gIiIsCiAgICBjaXR5OiBwPy5jaXR5ID8/ICIiLAogICAgYmlvOiBwPy5iaW8gPz8gIiIsCiAgICB3aGF0c2FwcDogcD8ud2hhdHNhcHAgPz8gIiIsCiAgICBwYXltZW50X21ldGhvZHM6IChwPy5wYXltZW50X21ldGhvZHMgPz8gW10pIGFzIHN0cmluZ1tdLAogICAgaXNfcHJvdmlkZXI6IHA/LmlzX3Byb3ZpZGVyID8/IGZhbHNlLAogIH0pOwogIGNvbnN0IHNldCA9IDxLIGV4dGVuZHMga2V5b2YgdHlwZW9mIGZvcm0+KGs6IEssIHY6ICh0eXBlb2YgZm9ybSlbS10pID0+IHNldEZvcm0oKGYpID0+ICh7IC4uLmYsIFtrXTogdiB9KSk7CgogIGNvbnN0IHNhdmUgPSB1c2VNdXRhdGlvbih7CiAgICBtdXRhdGlvbkZuOiBhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IGRhdGEgPSBzY2hlbWEucGFyc2UoZm9ybSk7CiAgICAgIGNvbnN0IHsgZXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlLmZyb20oInByb2ZpbGVzIikudXBzZXJ0KHsgaWQ6IHVzZXJJZCwgLi4uZGF0YSB9KTsKICAgICAgaWYgKGVycm9yKSB0aHJvdyBlcnJvcjsKICAgIH0sCiAgICBvblN1Y2Nlc3M6ICgpID0+IHsKICAgICAgdG9hc3Quc3VjY2VzcygiUGVyZmlsIHNhbHZvISIpOwogICAgICBzZXRFZGl0aW5nKGZhbHNlKTsKICAgICAgcWMuaW52YWxpZGF0ZVF1ZXJpZXMoeyBxdWVyeUtleTogWyJwcm9maWxlIiwgdXNlcklkXSB9KTsKICAgICAgcWMuaW52YWxpZGF0ZVF1ZXJpZXMoeyBxdWVyeUtleTogWyJwcm92aWRlcnMiXSB9KTsKICAgICAgcWMuaW52YWxpZGF0ZVF1ZXJpZXMoeyBxdWVyeUtleTogWyJjb21tdW5pdHkiXSB9KTsKICAgICAgcWMuaW52YWxpZGF0ZVF1ZXJpZXMoeyBxdWVyeUtleTogWyJzZXJ2aWNlLXBvc3RzIl0gfSk7CiAgICB9LAogICAgb25FcnJvcjogKGUpID0+IHRvYXN0LmVycm9yKGUgaW5zdGFuY2VvZiB6LlpvZEVycm9yID8gKGUuaXNzdWVzWzBdPy5tZXNzYWdlID8/ICJEYWRvcyBpbnbDoWxpZG9zIikgOiAiTsOjbyBmb2kgcG9zc8OtdmVsIHNhbHZhci4iKSwKICB9KTsKCiAgY29uc3QgZmllbGQgPSAoazogImRpc3BsYXlfbmFtZSIgfCAibmVpZ2hib3Job29kIiB8ICJjaXR5IiB8ICJ3aGF0c2FwcCIsIGxhYmVsOiBzdHJpbmcsIHBoID0gIiIpID0+ICgKICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTEuNSI+CiAgICAgIDxMYWJlbCBodG1sRm9yPXtrfT57bGFiZWx9PC9MYWJlbD4KICAgICAgPElucHV0IGlkPXtrfSBwbGFjZWhvbGRlcj17cGh9IHZhbHVlPXtmb3JtW2tdfSBtYXhMZW5ndGg9e2sgPT09ICJ3aGF0c2FwcCIgPyAyMCA6IDgwfSBvbkNoYW5nZT17KGUpID0+IHNldChrLCBlLnRhcmdldC52YWx1ZSl9IC8+CiAgICA8L2Rpdj4KICApOwoKICBpZiAoIWVkaXRpbmcpIHsKICAgIGNvbnN0IGF2ZyA9IHJldmlld3MubGVuZ3RoID8gcmV2aWV3cy5yZWR1Y2UoKHN1bSwgcikgPT4gc3VtICsgci5yYXRpbmcsIDApIC8gcmV2aWV3cy5sZW5ndGggOiAwOwogICAgY29uc3Qgd2EgPSBwPy53aGF0c2FwcD8ucmVwbGFjZSgvXEQvZywgIiIpOwogICAgY29uc3QgcGxhY2UgPSBbcD8ubmVpZ2hib3Job29kLCBwPy5jaXR5XS5maWx0ZXIoQm9vbGVhbikuam9pbigiLCAiKTsKICAgIHJldHVybiAoCiAgICAgIDxtYWluIGNsYXNzTmFtZT0ibXgtYXV0byBtYXgtdy0zeGwgcHgtNCBweS04IHBiLTE2Ij4KICAgICAgICA8c2VjdGlvbiBjbGFzc05hbWU9InJvdW5kZWQtM3hsIGJvcmRlciBiZy1jYXJkIHAtNiBzaGFkb3ctc20gc206cC04Ij4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtY29sIGdhcC01IHNtOmZsZXgtcm93IHNtOml0ZW1zLWNlbnRlciI+CiAgICAgICAgICAgIDxBdmF0YXJFZGl0b3IgdXNlcklkPXt1c2VySWR9IHByb2ZpbGU9e3B9IC8+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtaW4tdy0wIGZsZXgtMSI+CiAgICAgICAgICAgICAgPGgxIGNsYXNzTmFtZT0idGV4dC0zeGwgZm9udC1leHRyYWJvbGQiPntwPy5kaXNwbGF5X25hbWUgfHwgIlNldSBub21lIn08L2gxPgogICAgICAgICAgICAgIHtwICYmIDxQcm9mZXNzaW9uVGFncyBwcm9maWxlPXtwfSAvPn0KICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTEgZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTEgdGV4dC1zbSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPjxNYXBQaW4gY2xhc3NOYW1lPSJzaXplLTQiIC8+IHtwbGFjZSB8fCAiQmFpcnJvIG7Do28gaW5mb3JtYWRvIn08L3A+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICB7cD8uaXNfcHJvdmlkZXIgJiYgKAogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJ0ZXh0LWNlbnRlciI+CiAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9ImZvbnQtZGlzcGxheSB0ZXh0LTR4bCBmb250LWV4dHJhYm9sZCI+e2F2Zy50b0ZpeGVkKDEpfTwvcD4KICAgICAgICAgICAgICAgIDxTdGFycyB2YWx1ZT17YXZnfSAvPgogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+e3Jldmlld3MubGVuZ3RofSBhdmFsaWHDp8O1ZXM8L3A+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICl9CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIHtwPy5iaW8gJiYgPHAgY2xhc3NOYW1lPSJtdC02IGxlYWRpbmctcmVsYXhlZCI+e3AuYmlvfTwvcD59CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtNiI+CiAgICAgICAgICAgIDxoMiBjbGFzc05hbWU9Im1iLTIgdGV4dC1zbSBmb250LXNlbWlib2xkIHVwcGVyY2FzZSB0cmFja2luZy13aWRlciB0ZXh0LW11dGVkLWZvcmVncm91bmQiPkFjZWl0YTwvaDI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGZsZXgtd3JhcCBnYXAtMiI+CiAgICAgICAgICAgICAge3A/LnBheW1lbnRfbWV0aG9kcy5sZW5ndGggPyBwLnBheW1lbnRfbWV0aG9kcy5tYXAoKG0pID0+IDxCYWRnZSBrZXk9e219IGNsYXNzTmFtZT0icHgtMyBweS0xIHRleHQtc20iPntwYXltZW50TGFiZWwobSl9PC9CYWRnZT4pIDogPHNwYW4gY2xhc3NOYW1lPSJ0ZXh0LXNtIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+TsOjbyBpbmZvcm1hZG88L3NwYW4+fQogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAge3dhICYmIDxwIGNsYXNzTmFtZT0ibXQtNCBmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMiB0ZXh0LXNtIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+PE1lc3NhZ2VDaXJjbGUgY2xhc3NOYW1lPSJzaXplLTQiIC8+IFdoYXRzQXBwOiB7cD8ud2hhdHNhcHB9PC9wPn0KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC02IGZsZXggZmxleC1jb2wgZ2FwLTMgc206ZmxleC1yb3cgc206aXRlbXMtY2VudGVyIj4KICAgICAgICAgICAgPEJ1dHRvbiBzaXplPSJsZyIgY2xhc3NOYW1lPSJyb3VuZGVkLWZ1bGwiIG9uQ2xpY2s9eygpID0+IHNldEVkaXRpbmcodHJ1ZSl9PjxQZW5jaWwgLz4gRWRpdGFyIHBlcmZpbDwvQnV0dG9uPgogICAgICAgICAgICA8TGluayB0bz0iL3AvJGlkIiBwYXJhbXM9e3sgaWQ6IHVzZXJJZCB9fSBjbGFzc05hbWU9InRleHQtc20gdGV4dC1wcmltYXJ5IHVuZGVybGluZSI+VmVyIGNvbW8gb3Mgb3V0cm9zIHZlZW08L0xpbms+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIHshcD8uaXNfcHJvdmlkZXIgJiYgPHAgY2xhc3NOYW1lPSJtdC00IHJvdW5kZWQtMnhsIGJnLXNlY29uZGFyeSBwLTQgdGV4dC1zbSI+U2V1IHBlcmZpbCBuw6NvIGFwYXJlY2UgbmEgYWJhIFNlcnZpw6dvcy4gUGFyYSBhcGFyZWNlciwgZWRpdGUgbyBwZXJmaWwgZSBhdGl2ZSDigJxPZmVyZcOnbyBzZXJ2acOnb3PigJ0uPC9wPn0KICAgICAgICA8L3NlY3Rpb24+CiAgICAgICAge3A/LmlzX3Byb3ZpZGVyICYmICgKICAgICAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0ibXQtMTAiPgogICAgICAgICAgICA8aDIgY2xhc3NOYW1lPSJ0ZXh0LTJ4bCBmb250LWV4dHJhYm9sZCI+QXZhbGlhw6fDtWVzIHJlY2ViaWRhczwvaDI+CiAgICAgICAgICAgIDx1bCBjbGFzc05hbWU9Im10LTYgc3BhY2UteS0zIj4KICAgICAgICAgICAgICB7cmV2aWV3cy5sZW5ndGggPT09IDAgJiYgPGxpIGNsYXNzTmFtZT0idGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5BaW5kYSBzZW0gYXZhbGlhw6fDtWVzLjwvbGk+fQogICAgICAgICAgICAgIHtyZXZpZXdzLm1hcCgocikgPT4gKAogICAgICAgICAgICAgICAgPGxpIGtleT17ci5pZH0gY2xhc3NOYW1lPSJyb3VuZGVkLTJ4bCBib3JkZXIgYmctY2FyZCBwLTQiPgogICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIganVzdGlmeS1iZXR3ZWVuIGdhcC0yIj4KICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9ImZvbnQtc2VtaWJvbGQiPntyLmF1dGhvcj8uZGlzcGxheV9uYW1lIHx8ICJWaXppbmhhIn08L3NwYW4+CiAgICAgICAgICAgICAgICAgICAgPFN0YXJzIHZhbHVlPXtyLnJhdGluZ30gc2l6ZT17MTR9IC8+CiAgICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgICAgICB7ci5jb21tZW50ICYmIDxwIGNsYXNzTmFtZT0ibXQtMiB0ZXh0LXNtIGxlYWRpbmctcmVsYXhlZCI+e3IuY29tbWVudH08L3A+fQogICAgICAgICAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTIgdGV4dC14cyB0ZXh0LW11dGVkLWZvcmVncm91bmQiPntuZXcgRGF0ZShyLmNyZWF0ZWRfYXQpLnRvTG9jYWxlRGF0ZVN0cmluZygicHQtQlIiKX08L3A+CiAgICAgICAgICAgICAgICA8L2xpPgogICAgICAgICAgICAgICkpfQogICAgICAgICAgICA8L3VsPgogICAgICAgICAgPC9zZWN0aW9uPgogICAgICAgICl9CiAgICAgIDwvbWFpbj4KICAgICk7CiAgfQoKICByZXR1cm4gKAogICAgPG1haW4gY2xhc3NOYW1lPSJteC1hdXRvIG1heC13LTJ4bCBweC00IHB5LTggcGItMTYiPgogICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgaXRlbXMtZW5kIGp1c3RpZnktYmV0d2VlbiBnYXAtMyI+CiAgICAgICAgPGgxIGNsYXNzTmFtZT0idGV4dC0zeGwgZm9udC1leHRyYWJvbGQiPkVkaXRhciBwZXJmaWw8L2gxPgogICAgICAgIHtwPy5kaXNwbGF5X25hbWUgJiYgPEJ1dHRvbiB2YXJpYW50PSJnaG9zdCIgb25DbGljaz17KCkgPT4gc2V0RWRpdGluZyhmYWxzZSl9PkNhbmNlbGFyPC9CdXR0b24+fQogICAgICA8L2Rpdj4KICAgICAgPGZvcm0gY2xhc3NOYW1lPSJtdC02IHNwYWNlLXktNSByb3VuZGVkLTN4bCBib3JkZXIgYmctY2FyZCBwLTYiIG9uU3VibWl0PXsoZSkgPT4geyBlLnByZXZlbnREZWZhdWx0KCk7IHNhdmUubXV0YXRlKCk7IH19PgogICAgICAgIDxBdmF0YXJFZGl0b3IgdXNlcklkPXt1c2VySWR9IHByb2ZpbGU9e3B9IHNpemU9ezcyfSAvPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gZ2FwLTQgcm91bmRlZC0yeGwgYmctc2Vjb25kYXJ5IHAtNCI+CiAgICAgICAgICA8ZGl2PgogICAgICAgICAgICA8cCBjbGFzc05hbWU9ImZvbnQtc2VtaWJvbGQgdGV4dC1zZWNvbmRhcnktZm9yZWdyb3VuZCI+T2ZlcmXDp28gc2VydmnDp29zPC9wPgogICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtc20gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5TZXUgcGVyZmlsIGFwYXJlY2Ugbm8gZmVlZC48L3A+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxTd2l0Y2ggYXJpYS1sYWJlbD0iT2ZlcmXDp28gc2VydmnDp29zIiBjaGVja2VkPXtmb3JtLmlzX3Byb3ZpZGVyfSBvbkNoZWNrZWRDaGFuZ2U9eyh2KSA9PiBzZXQoImlzX3Byb3ZpZGVyIiwgdil9IC8+CiAgICAgICAgPC9kaXY+CiAgICAgICAge2ZpZWxkKCJkaXNwbGF5X25hbWUiLCAiTm9tZSIpfQogICAgICAgIDxQcm9mZXNzaW9uVGFnRWRpdG9yIHZhbHVlPXtmb3JtLnByb2Zlc3Npb25fdGFnc30gb25DaGFuZ2U9eyh0YWdzKSA9PiBzZXQoInByb2Zlc3Npb25fdGFncyIsIHRhZ3MpfSAvPgogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJncmlkIGdhcC01IHNtOmdyaWQtY29scy0yIj4KICAgICAgICAgIHtmaWVsZCgibmVpZ2hib3Job29kIiwgIkJhaXJybyAvIGNvbXVuaWRhZGUiLCAiRXguOiBSb2NpbmhhIil9CiAgICAgICAgICB7ZmllbGQoImNpdHkiLCAiQ2lkYWRlIiwgIkV4LjogUmlvIGRlIEphbmVpcm8iKX0KICAgICAgICA8L2Rpdj4KICAgICAgICB7ZmllbGQoIndoYXRzYXBwIiwgIldoYXRzQXBwIChjb20gREREKSIsICIyMTk5OTk5MDAwMCIpfQogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJzcGFjZS15LTEuNSI+CiAgICAgICAgICA8TGFiZWwgaHRtbEZvcj0iYmlvIj5Tb2JyZSB2b2PDqiBlIHNldXMgc2VydmnDp29zPC9MYWJlbD4KICAgICAgICAgIDxUZXh0YXJlYSBpZD0iYmlvIiByb3dzPXs0fSBtYXhMZW5ndGg9ezEwMDB9IHZhbHVlPXtmb3JtLmJpb30gb25DaGFuZ2U9eyhlKSA9PiBzZXQoImJpbyIsIGUudGFyZ2V0LnZhbHVlKX0gLz4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZmllbGRzZXQ+CiAgICAgICAgICA8bGVnZW5kIGNsYXNzTmFtZT0ibWItMiB0ZXh0LXNtIGZvbnQtbWVkaXVtIj5Gb3JtYXMgZGUgcGFnYW1lbnRvPC9sZWdlbmQ+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgZ2FwLTIiPgogICAgICAgICAgICB7UEFZTUVOVF9NRVRIT0RTLm1hcCgobSkgPT4gewogICAgICAgICAgICAgIGNvbnN0IG9uID0gZm9ybS5wYXltZW50X21ldGhvZHMuaW5jbHVkZXMobS5pZCk7CiAgICAgICAgICAgICAgcmV0dXJuICgKICAgICAgICAgICAgICAgIDxidXR0b24ga2V5PXttLmlkfSB0eXBlPSJidXR0b24iIGFyaWEtcHJlc3NlZD17b259CiAgICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IHNldCgicGF5bWVudF9tZXRob2RzIiwgb24gPyBmb3JtLnBheW1lbnRfbWV0aG9kcy5maWx0ZXIoKHgpID0+IHggIT09IG0uaWQpIDogWy4uLmZvcm0ucGF5bWVudF9tZXRob2RzLCBtLmlkXSl9CiAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT17Y24oInJvdW5kZWQtZnVsbCBib3JkZXIgcHgtNCBweS0yIHRleHQtc20gZm9udC1tZWRpdW0iLCBvbiA/ICJib3JkZXItcHJpbWFyeSBiZy1wcmltYXJ5IHRleHQtcHJpbWFyeS1mb3JlZ3JvdW5kIiA6ICJiZy1iYWNrZ3JvdW5kIGhvdmVyOmJnLWFjY2VudCIpfQogICAgICAgICAgICAgICAgPnttLmxhYmVsfTwvYnV0dG9uPgogICAgICAgICAgICAgICk7CiAgICAgICAgICAgIH0pfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9maWVsZHNldD4KICAgICAgICA8QnV0dG9uIHR5cGU9InN1Ym1pdCIgc2l6ZT0ibGciIGNsYXNzTmFtZT0idy1mdWxsIHJvdW5kZWQtZnVsbCIgZGlzYWJsZWQ9e3NhdmUuaXNQZW5kaW5nfT5TYWx2YXIgcGVyZmlsPC9CdXR0b24+CiAgICAgIDwvZm9ybT4KICAgIDwvbWFpbj4KICApOwp9Cg==
+import { whatsappNumber } from "@/lib/whatsapp";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { useMutation, useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
+import { useState } from "react";
+import { toast } from "sonner";
+import { z } from "zod";
+import { MapPin, MessageCircle, Pencil } from "lucide-react";
+import { profileQuery, reviewsQuery } from "@/lib/queries";
+import { paymentLabel } from "@/lib/payments";
+import { Stars } from "@/components/Stars";
+import { AvatarEditor } from "@/components/AvatarEditor";
+import { ProfessionTags } from "@/components/ProfessionTags";
+import { Badge } from "@/components/ui/badge";
+import { PAYMENT_METHODS } from "@/lib/payments";
+import { supabase } from "@/integrations/supabase/client";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import { Switch } from "@/components/ui/switch";
+import { cn } from "@/lib/utils";
+import { getProfessionTags, professionTagsSchema } from "@/lib/profession-tags";
+import { ProfessionTagEditor } from "@/components/ProfessionTagEditor";
+
+export const Route = createFileRoute("/_authenticated/meu-perfil")({
+  head: () => ({
+    meta: [
+      { title: "Meu perfil | Confia" },
+      { name: "description", content: "Edite seu perfil no Confia." },
+      { property: "og:title", content: "Meu perfil | Confia" },
+      { property: "og:description", content: "Edite seu perfil no Confia." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+    ],
+  }),
+  loader: ({ context }) => Promise.all([context.queryClient.ensureQueryData(profileQuery(context.userId)), context.queryClient.ensureQueryData(reviewsQuery(context.userId))]),
+  errorComponent: () => <p className="p-8 text-center">Não foi possível carregar seu perfil.</p>,
+  notFoundComponent: () => <p className="p-8 text-center">Perfil não encontrado.</p>,
+  component: MyProfile,
+});
+
+const schema = z.object({
+  display_name: z.string().trim().min(1, "Informe seu nome").max(80),
+  profession_tags: professionTagsSchema,
+  neighborhood: z.string().trim().max(80),
+  city: z.string().trim().max(80),
+  bio: z.string().trim().max(1000),
+  whatsapp: z.string().trim().max(20).refine(value => !value || Boolean(whatsappNumber(value)), "Informe o WhatsApp com DDD, por exemplo (21) 99999-0000."),
+  payment_methods: z.array(z.enum(["dinheiro", "debito", "pix", "arariboia"])),
+  is_provider: z.boolean(),
+});
+
+function MyProfile() {
+  const { userId } = Route.useRouteContext();
+  const { data: p } = useSuspenseQuery(profileQuery(userId));
+  const { data: reviews } = useSuspenseQuery(reviewsQuery(userId));
+  const qc = useQueryClient();
+  const [editing, setEditing] = useState(!p?.display_name);
+  const initialForm = {
+    display_name: p?.display_name ?? "",
+    profession_tags: getProfessionTags(p),
+    neighborhood: p?.neighborhood ?? "",
+    city: p?.city ?? "",
+    bio: p?.bio ?? "",
+    whatsapp: p?.whatsapp ?? "",
+    payment_methods: (p?.payment_methods ?? []) as string[],
+    is_provider: p?.is_provider ?? false,
+  };
+  const [form, setForm] = useState(initialForm);
+  const set = <K extends keyof typeof form>(k: K, v: (typeof form)[K]) => setForm((f) => ({ ...f, [k]: v }));
+
+  const save = useMutation({
+    mutationFn: async () => {
+      const data = schema.parse({ ...form, whatsapp: form.is_provider ? form.whatsapp : "" });
+      const { error } = await supabase.from("profiles").upsert({ id: userId, ...data });
+      if (error) throw error;
+    },
+    onSuccess: () => {
+      toast.success("Perfil salvo!");
+      setEditing(false);
+      qc.invalidateQueries({ queryKey: ["profile", userId] });
+      qc.invalidateQueries({ queryKey: ["providers"] });
+      qc.invalidateQueries({ queryKey: ["community"] });
+      qc.invalidateQueries({ queryKey: ["service-posts"] });
+    },
+    onError: (e) => toast.error(e instanceof z.ZodError ? (e.issues[0]?.message ?? "Dados inválidos") : "Não foi possível salvar."),
+  });
+
+  const field = (k: "display_name" | "neighborhood" | "city" | "whatsapp", label: string, ph = "") => (
+    <div className="space-y-1.5">
+      <Label htmlFor={k}>{label}</Label>
+      <Input id={k} placeholder={ph} value={form[k]} maxLength={k === "whatsapp" ? 20 : 80} onChange={(e) => set(k, e.target.value)} />
+    </div>
+  );
+
+  if (!editing) {
+    const avg = reviews.length ? reviews.reduce((sum, r) => sum + r.rating, 0) / reviews.length : 0;
+    const wa = p?.whatsapp?.replace(/\D/g, "");
+    const place = [p?.neighborhood, p?.city].filter(Boolean).join(", ");
+    return (
+      <main className="mx-auto max-w-3xl px-4 py-8 pb-16">
+        <section className="rounded-3xl border bg-card p-6 shadow-sm sm:p-8">
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
+            <AvatarEditor userId={userId} profile={p} />
+            <div className="min-w-0 flex-1">
+              <h1 className="text-3xl font-extrabold">{p?.display_name || "Seu nome"}</h1>
+              {p && <ProfessionTags profile={p} />}
+              <p className="mt-1 flex items-center gap-1 text-sm text-muted-foreground"><MapPin className="size-4" /> {place || "Bairro não informado"}</p>
+            </div>
+            {p?.is_provider && (
+              <div className="text-center">
+                <p className="font-display text-4xl font-extrabold">{avg.toFixed(1)}</p>
+                <Stars value={avg} />
+                <p className="text-xs text-muted-foreground">{reviews.length} avaliações</p>
+              </div>
+            )}
+          </div>
+          {p?.bio && <p className="mt-6 leading-relaxed">{p.bio}</p>}
+          <div className="mt-6">
+            <h2 className="mb-2 text-sm font-semibold uppercase tracking-wider text-muted-foreground">Aceita</h2>
+            <div className="flex flex-wrap gap-2">
+              {p?.payment_methods.length ? p.payment_methods.map((m) => <Badge key={m} className="px-3 py-1 text-sm">{paymentLabel(m)}</Badge>) : <span className="text-sm text-muted-foreground">Não informado</span>}
+            </div>
+          </div>
+          {wa && <p className="mt-4 flex items-center gap-2 text-sm text-muted-foreground"><MessageCircle className="size-4" /> WhatsApp: {p?.whatsapp}</p>}
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <Button size="lg" className="rounded-full" onClick={() => { setForm(initialForm); setEditing(true); }}><Pencil /> Editar perfil</Button>
+            {p?.is_provider && <Link to="/p/$id" params={{ id: userId }} className="text-sm text-primary underline">Ver como os outros veem</Link>}
+          </div>
+          {!p?.is_provider && <p className="mt-4 rounded-2xl bg-secondary p-4 text-sm">Seu perfil não aparece na aba Serviços. Para aparecer, edite o perfil e ative “Ofereço serviços”.</p>}
+        </section>
+        {p?.is_provider && (
+          <section className="mt-10">
+            <h2 className="text-2xl font-extrabold">Avaliações recebidas</h2>
+            <ul className="mt-6 space-y-3">
+              {reviews.length === 0 && <li className="text-muted-foreground">Ainda sem avaliações.</li>}
+              {reviews.map((r) => (
+                <li key={r.id} className="rounded-2xl border bg-card p-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-semibold">{r.author?.display_name || "Vizinha"}</span>
+                    <Stars value={r.rating} size={14} />
+                  </div>
+                  {r.comment && <p className="mt-2 text-sm leading-relaxed">{r.comment}</p>}
+                  <p className="mt-2 text-xs text-muted-foreground">{new Date(r.created_at).toLocaleDateString("pt-BR")}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </main>
+    );
+  }
+
+  return (
+    <main className="mx-auto max-w-2xl px-4 py-8 pb-16">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <h1 className="text-3xl font-extrabold">Editar perfil</h1>
+        {p?.display_name && <Button variant="ghost" disabled={save.isPending} onClick={() => { setForm(initialForm); setEditing(false); }}>Cancelar</Button>}
+      </div>
+      <form className="mt-6 space-y-5 rounded-3xl border bg-card p-6" onSubmit={(e) => { e.preventDefault(); save.mutate(); }}>
+        <AvatarEditor userId={userId} profile={p} size={72} />
+        <div className="flex items-center justify-between gap-4 rounded-2xl bg-secondary p-4">
+          <div>
+            <p className="font-semibold text-secondary-foreground">Ofereço serviços</p>
+            <p className="text-sm text-muted-foreground">Seu perfil aparece em Serviços. Ao desativar e salvar, o WhatsApp será removido.</p>
+          </div>
+          <Switch aria-label="Ofereço serviços" checked={form.is_provider} onCheckedChange={(v) => set("is_provider", v)} />
+        </div>
+        {field("display_name", "Nome")}
+        <ProfessionTagEditor value={form.profession_tags} onChange={(tags) => set("profession_tags", tags)} />
+        <div className="grid gap-5 sm:grid-cols-2">
+          {field("neighborhood", "Bairro / comunidade", "Ex.: Rocinha")}
+          {field("city", "Cidade", "Ex.: Rio de Janeiro")}
+        </div>
+        {form.is_provider && field("whatsapp", "WhatsApp (com DDD)", "21999990000")}
+        <div className="space-y-1.5">
+          <Label htmlFor="bio">Sobre você e seus serviços</Label>
+          <Textarea id="bio" rows={4} maxLength={1000} value={form.bio} onChange={(e) => set("bio", e.target.value)} />
+        </div>
+        <fieldset>
+          <legend className="mb-2 text-sm font-medium">Formas de pagamento</legend>
+          <div className="flex flex-wrap gap-2">
+            {PAYMENT_METHODS.map((m) => {
+              const on = form.payment_methods.includes(m.id);
+              return (
+                <button key={m.id} type="button" aria-pressed={on}
+                  onClick={() => set("payment_methods", on ? form.payment_methods.filter((x) => x !== m.id) : [...form.payment_methods, m.id])}
+                  className={cn("rounded-full border px-4 py-2 text-sm font-medium", on ? "border-primary bg-primary text-primary-foreground" : "bg-background hover:bg-accent")}
+                >{m.label}</button>
+              );
+            })}
+          </div>
+        </fieldset>
+        <Button type="submit" size="lg" className="w-full rounded-full" disabled={save.isPending}>Salvar perfil</Button>
+      </form>
+    </main>
+  );
+}

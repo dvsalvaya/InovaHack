@@ -1,1 +1,12 @@
-ZXhwb3J0IGNvbnN0IFBBWU1FTlRfTUVUSE9EUyA9IFsKICB7IGlkOiAiZGluaGVpcm8iLCBsYWJlbDogIkRpbmhlaXJvIiB9LAogIHsgaWQ6ICJkZWJpdG8iLCBsYWJlbDogIkTDqWJpdG8iIH0sCiAgeyBpZDogInBpeCIsIGxhYmVsOiAiUGl4IiB9LAogIHsgaWQ6ICJhcmFyaWJvaWEiLCBsYWJlbDogIkFyYXJpYm9pYSIgfSwKXSBhcyBjb25zdDsKCmV4cG9ydCB0eXBlIFBheW1lbnRJZCA9ICh0eXBlb2YgUEFZTUVOVF9NRVRIT0RTKVtudW1iZXJdWyJpZCJdOwoKZXhwb3J0IGZ1bmN0aW9uIHBheW1lbnRMYWJlbChpZDogc3RyaW5nKTogc3RyaW5nIHsKICByZXR1cm4gUEFZTUVOVF9NRVRIT0RTLmZpbmQoKHApID0+IHAuaWQgPT09IGlkKT8ubGFiZWwgPz8gaWQ7Cn0K
+export const PAYMENT_METHODS = [
+  { id: "dinheiro", label: "Dinheiro" },
+  { id: "debito", label: "Débito" },
+  { id: "pix", label: "Pix" },
+  { id: "arariboia", label: "Arariboia" },
+] as const;
+
+export type PaymentId = (typeof PAYMENT_METHODS)[number]["id"];
+
+export function paymentLabel(id: string): string {
+  return PAYMENT_METHODS.find((p) => p.id === id)?.label ?? id;
+}

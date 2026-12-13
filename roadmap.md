@@ -1,1 +1,9 @@
-IyBUYXJlZmFzIGF0dWFpcwotIFt4XSBBY3Jlc2NlbnRhciBidXNjYSwgZmlsdHJvcywgUGVydG8gZGUgbWltLCBtZW51IGRhIGNvbnRhIGUgZm90byBkZSBwZXJmaWwuCi0gW3hdIEFwbGljYXIgb3Mgbm92b3MgdG9rZW5zIHZpc3VhaXMgc2VtIGFsdGVyYXIgbyBjb250ZcO6ZG8gZGUgRmVlZCwgQ29tdW5pZGFkZSBlIEVkdWNhw6fDo28uCi0gW3hdIFJlZGVzZW5oYXIgU2VydmnDp29zIGNvbSBjYXRlZ29yaWFzLCBoaXN0w7NyaWNvIGRlIGRlbW9uc3RyYcOnw6NvLCByZWdyYSBOb3ZhIG5vIENvbmZpYSBlIG5hdmVnYcOnw6NvIGluZmVyaW9yIG3Ds3ZlbC4KLSBbeF0gUmVkZXNlbmhhciBvIHBlcmZpbCBww7pibGljbyBjb20gaGlzdMOzcmljbywgdHJhYmFsaG9zLCBjb250YXRvIGUgYXZhbGlhw6fDtWVzIGFjZXNzw612ZWlzLgotIFt4XSBDcmlhciBhIGNvbmZpcm1hw6fDo28gcMO6YmxpY2EgZGVtb25zdHJhdGl2YSBlbSAvY29uZmlybWFyLyR0b2tlbi4KLSBbeF0gQ3JpYXIgTWV1IHNjb3JlIGRlbW9uc3RyYXRpdm8gcGFyYSBwcm9maXNzaW9uYWwgbG9nYWRhIGUgaW5jbHVpciBubyBtZW51IGRhIGNvbnRhLgotIFt4XSBUZXN0YXIgcmVncmFzIGUgcXVhdHJvIHRlbGFzIGVtIDM5MHB4IGUgbm8gY29tcHV0YWRvci4KLSBbIF0gQXRpdmFyIGFuw7puY2lvcyByZWFpczogbyB1c3XDoXJpbyBhaW5kYSBuw6NvIHRlbSBjb250YTsgYWd1YXJkYSBlc2NvbGhhIGUgY2FkYXN0cm8gbmEgcmVkZSwgYXByb3Zhw6fDo28gZSBjw7NkaWdvcyBkZSBpbnRlZ3Jhw6fDo28uIEluY2x1aXIgb3MgY29udHJvbGVzIGRlIHByaXZhY2lkYWRlIGV4aWdpZG9zIG5hIGF0aXZhw6fDo28uCg==
+# Tarefas atuais
+- [x] Acrescentar busca, filtros, Perto de mim, menu da conta e foto de perfil.
+- [x] Aplicar os novos tokens visuais sem alterar o conteúdo de Feed, Comunidade e Educação.
+- [x] Redesenhar Serviços com categorias, histórico de demonstração, regra Nova no Confia e navegação inferior móvel.
+- [x] Redesenhar o perfil público com histórico, trabalhos, contato e avaliações acessíveis.
+- [x] Criar a confirmação pública demonstrativa em /confirmar/$token.
+- [x] Criar Meu score demonstrativo para profissional logada e incluir no menu da conta.
+- [x] Testar regras e quatro telas em 390px e no computador.
+- [ ] Ativar anúncios reais: o usuário ainda não tem conta; aguarda escolha e cadastro na rede, aprovação e códigos de integração. Incluir os controles de privacidade exigidos na ativação.

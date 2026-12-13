@@ -1,1 +1,70 @@
-aW1wb3J0IHsgTGluaywgdXNlTmF2aWdhdGUsIHVzZVJvdXRlclN0YXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHVzZVF1ZXJ5LCB1c2VRdWVyeUNsaWVudCB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1xdWVyeSI7CmltcG9ydCB7IEdhdWdlLCBMb2dPdXQsIFVzZXJSb3VuZCB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IHN1cGFiYXNlIH0gZnJvbSAiQC9pbnRlZ3JhdGlvbnMvc3VwYWJhc2UvY2xpZW50IjsKaW1wb3J0IHsgdXNlU2Vzc2lvblVzZXIgfSBmcm9tICJAL2hvb2tzL3VzZS1zZXNzaW9uIjsKaW1wb3J0IHsgcHJvZmlsZVF1ZXJ5IH0gZnJvbSAiQC9saWIvcXVlcmllcyI7CmltcG9ydCB7IHVzZU93bkF2YXRhclVybCB9IGZyb20gIkAvaG9va3MvdXNlLWF2YXRhci11cmxzIjsKaW1wb3J0IHsgUGVyc29uQXZhdGFyIH0gZnJvbSAiQC9jb21wb25lbnRzL0F2YXRhciI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwppbXBvcnQgewogIERyb3Bkb3duTWVudSwKICBEcm9wZG93bk1lbnVDb250ZW50LAogIERyb3Bkb3duTWVudUl0ZW0sCiAgRHJvcGRvd25NZW51U2VwYXJhdG9yLAogIERyb3Bkb3duTWVudVRyaWdnZXIsCn0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2Ryb3Bkb3duLW1lbnUiOwoKZXhwb3J0IGZ1bmN0aW9uIFNpdGVIZWFkZXIoKSB7CiAgY29uc3QgeyB1c2VyLCByZWFkeSB9ID0gdXNlU2Vzc2lvblVzZXIoKTsKICBjb25zdCBxYyA9IHVzZVF1ZXJ5Q2xpZW50KCk7CiAgY29uc3QgbmF2aWdhdGUgPSB1c2VOYXZpZ2F0ZSgpOwogIGNvbnN0IHBhdGhuYW1lID0gdXNlUm91dGVyU3RhdGUoeyBzZWxlY3Q6IChzdGF0ZSkgPT4gc3RhdGUubG9jYXRpb24ucGF0aG5hbWUgfSk7CiAgY29uc3QgeyBkYXRhOiBwcm9maWxlIH0gPSB1c2VRdWVyeSh7CiAgICAuLi5wcm9maWxlUXVlcnkodXNlcj8uaWQgPz8gIiIpLAogICAgZW5hYmxlZDogQm9vbGVhbih1c2VyPy5pZCksCiAgfSk7CgogIGFzeW5jIGZ1bmN0aW9uIHNpZ25PdXQoKSB7CiAgICBhd2FpdCBxYy5jYW5jZWxRdWVyaWVzKCk7CiAgICBxYy5jbGVhcigpOwogICAgYXdhaXQgc3VwYWJhc2UuYXV0aC5zaWduT3V0KCk7CiAgICBuYXZpZ2F0ZSh7IHRvOiAiLyIsIHJlcGxhY2U6IHRydWUgfSk7CiAgfQoKICBjb25zdCBuYW1lID0gcHJvZmlsZT8uZGlzcGxheV9uYW1lIHx8IHVzZXI/LmVtYWlsPy5zcGxpdCgiQCIpWzBdIHx8ICJNaW5oYSBjb250YSI7CiAgY29uc3QgYXZhdGFyVXJsID0gdXNlT3duQXZhdGFyVXJsKHByb2ZpbGU/LmF2YXRhcl91cmwpOwogIGNvbnN0IGNvbmZpcm1hdGlvbiA9IHBhdGhuYW1lLnN0YXJ0c1dpdGgoIi9jb25maXJtYXIvIik7CgogIHJldHVybiAoCiAgICA8aGVhZGVyIGNsYXNzTmFtZT0ic3RpY2t5IHRvcC0wIHotMzAgYm9yZGVyLWIgYmctYmFja2dyb3VuZC85NSBiYWNrZHJvcC1ibHVyIj4KICAgICAgPGRpdiBjbGFzc05hbWU9Im14LWF1dG8gZmxleCBtYXgtdy01eGwgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBnYXAtMyBweC00IHB5LTMiPgogICAgICAgIDxMaW5rIHRvPSIvIiBhcmlhLWxhYmVsPSJDb25maWEsIHDDoWdpbmEgaW5pY2lhbCIgY2xhc3NOYW1lPSJmb250LWRpc3BsYXkgdGV4dC0zeGwgZm9udC1leHRyYWJvbGQgdGV4dC1wcmltYXJ5Ij5jb25maWE8c3BhbiBjbGFzc05hbWU9InRleHQtaGlnaGxpZ2h0Ij4uPC9zcGFuPjwvTGluaz4KICAgICAgICB7IWNvbmZpcm1hdGlvbiAmJiA8bmF2IGFyaWEtbGFiZWw9IkNvbnRhIiBjbGFzc05hbWU9ImZsZXggc2hyaW5rLTAgaXRlbXMtY2VudGVyIGdhcC0yIj4KICAgICAgICAgIHtyZWFkeSAmJiB1c2VyID8gKAogICAgICAgICAgICA8RHJvcGRvd25NZW51PgogICAgICAgICAgICAgIDxEcm9wZG93bk1lbnVUcmlnZ2VyIGFzQ2hpbGQ+CiAgICAgICAgICAgICAgICA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgYXJpYS1sYWJlbD17YEFicmlyIG1lbnUgZGEgY29udGEgZGUgJHtuYW1lfWB9IGNsYXNzTmFtZT0icm91bmRlZC1mdWxsIHRyYW5zaXRpb24tdHJhbnNmb3JtIGhvdmVyOnNjYWxlLVsxLjA0XSBhY3RpdmU6c2NhbGUtOTUiPgogICAgICAgICAgICAgICAgICA8UGVyc29uQXZhdGFyIG5hbWU9e25hbWV9IHVybD17YXZhdGFyVXJsfSBzaXplPXs0MH0gLz4KICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICAgIDwvRHJvcGRvd25NZW51VHJpZ2dlcj4KICAgICAgICAgICAgICA8RHJvcGRvd25NZW51Q29udGVudCBhbGlnbj0iZW5kIiBzaWRlT2Zmc2V0PXs4fSBjbGFzc05hbWU9Im1pbi13LTQ0IHJvdW5kZWQtMnhsIHAtMS41Ij4KICAgICAgICAgICAgICAgIDxEcm9wZG93bk1lbnVJdGVtIGFzQ2hpbGQgY2xhc3NOYW1lPSJyb3VuZGVkLXhsIHB4LTMgcHktMi41Ij48TGluayB0bz0iL21ldS1wZXJmaWwiPjxVc2VyUm91bmQgLz4gTWV1IHBlcmZpbDwvTGluaz48L0Ryb3Bkb3duTWVudUl0ZW0+CiAgICAgICAgICAgICAgICB7cHJvZmlsZT8uaXNfcHJvdmlkZXIgJiYgPERyb3Bkb3duTWVudUl0ZW0gYXNDaGlsZCBjbGFzc05hbWU9InJvdW5kZWQteGwgcHgtMyBweS0yLjUiPjxMaW5rIHRvPSIvbWV1LXNjb3JlIj48R2F1Z2UgLz4gTWV1IHNjb3JlPC9MaW5rPjwvRHJvcGRvd25NZW51SXRlbT59CiAgICAgICAgICAgICAgICA8RHJvcGRvd25NZW51U2VwYXJhdG9yIGNsYXNzTmFtZT0ibXktMSIgLz4KICAgICAgICAgICAgICAgIDxEcm9wZG93bk1lbnVJdGVtIGNsYXNzTmFtZT0icm91bmRlZC14bCBweC0zIHB5LTIuNSIgb25TZWxlY3Q9e3NpZ25PdXR9PjxMb2dPdXQgLz4gU2FpcjwvRHJvcGRvd25NZW51SXRlbT4KICAgICAgICAgICAgICA8L0Ryb3Bkb3duTWVudUNvbnRlbnQ+CiAgICAgICAgICAgIDwvRHJvcGRvd25NZW51PgogICAgICAgICAgKSA6IHJlYWR5ID8gPEJ1dHRvbiBhc0NoaWxkIHNpemU9InNtIj48TGluayB0bz0iL2VudHJhciI+RW50cmFyPC9MaW5rPjwvQnV0dG9uPiA6IG51bGx9CiAgICAgICAgPC9uYXY+fQogICAgICA8L2Rpdj4KICAgICAgeyFjb25maXJtYXRpb24gJiYgPG5hdiBhcmlhLWxhYmVsPSJOYXZlZ2HDp8OjbyBwcmluY2lwYWwiIGNsYXNzTmFtZT0ibXgtYXV0byBoaWRkZW4gbWF4LXctNXhsIGZsZXgtd3JhcCBnYXAtMSBweC00IHBiLTMgbWQ6ZmxleCI+CiAgICAgICAgPExpbmsgdG89Ii9mZWVkIiBjbGFzc05hbWU9InJvdW5kZWQtZnVsbCBweC0zIHB5LTIgdGV4dC1zbSBmb250LXNlbWlib2xkIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCB0cmFuc2l0aW9uLWNvbG9ycyBob3ZlcjpiZy1hY2NlbnQiIGFjdGl2ZVByb3BzPXt7IGNsYXNzTmFtZTogImJnLXByaW1hcnkgdGV4dC1wcmltYXJ5LWZvcmVncm91bmQgaG92ZXI6YmctcHJpbWFyeSIgfX0+RmVlZDwvTGluaz4KICAgICAgICA8TGluayB0bz0iLyIgYWN0aXZlT3B0aW9ucz17eyBleGFjdDogdHJ1ZSB9fSBjbGFzc05hbWU9InJvdW5kZWQtZnVsbCBweC0zIHB5LTIgdGV4dC1zbSBmb250LXNlbWlib2xkIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCB0cmFuc2l0aW9uLWNvbG9ycyBob3ZlcjpiZy1hY2NlbnQiIGFjdGl2ZVByb3BzPXt7IGNsYXNzTmFtZTogImJnLXByaW1hcnkgdGV4dC1wcmltYXJ5LWZvcmVncm91bmQgaG92ZXI6YmctcHJpbWFyeSIgfX0+U2VydmnDp29zPC9MaW5rPgogICAgICAgIDxMaW5rIHRvPSIvY29tdW5pZGFkZSIgY2xhc3NOYW1lPSJyb3VuZGVkLWZ1bGwgcHgtMyBweS0yIHRleHQtc20gZm9udC1zZW1pYm9sZCB0ZXh0LW11dGVkLWZvcmVncm91bmQgdHJhbnNpdGlvbi1jb2xvcnMgaG92ZXI6YmctYWNjZW50IiBhY3RpdmVQcm9wcz17eyBjbGFzc05hbWU6ICJiZy1wcmltYXJ5IHRleHQtcHJpbWFyeS1mb3JlZ3JvdW5kIGhvdmVyOmJnLXByaW1hcnkiIH19PkNvbXVuaWRhZGU8L0xpbms+CiAgICAgICAgPExpbmsgdG89Ii9lZHVjYWNhbyIgY2xhc3NOYW1lPSJyb3VuZGVkLWZ1bGwgcHgtMyBweS0yIHRleHQtc20gZm9udC1zZW1pYm9sZCB0ZXh0LW11dGVkLWZvcmVncm91bmQgdHJhbnNpdGlvbi1jb2xvcnMgaG92ZXI6YmctYWNjZW50IiBhY3RpdmVQcm9wcz17eyBjbGFzc05hbWU6ICJiZy1wcmltYXJ5IHRleHQtcHJpbWFyeS1mb3JlZ3JvdW5kIGhvdmVyOmJnLXByaW1hcnkiIH19PkVkdWNhw6fDo288L0xpbms+CiAgICAgIDwvbmF2Pn0KICAgIDwvaGVhZGVyPgogICk7Cn0K
+import { demoMode } from "@/lib/demo-mode";
+import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { Gauge, LogOut, UserRound } from "lucide-react";
+import { supabase } from "@/integrations/supabase/client";
+import { useSessionUser } from "@/hooks/use-session";
+import { profileQuery } from "@/lib/queries";
+import { useOwnAvatarUrl } from "@/hooks/use-avatar-urls";
+import { PersonAvatar } from "@/components/Avatar";
+import { Button } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+
+export function SiteHeader() {
+  const { user, ready } = useSessionUser();
+  const qc = useQueryClient();
+  const navigate = useNavigate();
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const { data: profile } = useQuery({
+    ...profileQuery(user?.id ?? ""),
+    enabled: Boolean(user?.id),
+  });
+
+  async function signOut() {
+    await qc.cancelQueries();
+    qc.clear();
+    await supabase.auth.signOut();
+    navigate({ to: "/", replace: true });
+  }
+
+  const name = profile?.display_name || user?.email?.split("@")[0] || "Minha conta";
+  const avatarUrl = useOwnAvatarUrl(profile?.avatar_url);
+  const confirmation = pathname.startsWith("/confirmar/");
+
+  return (
+    <header className="sticky top-0 z-30 border-b bg-background/95 backdrop-blur">
+      <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
+        <Link to="/" aria-label="Confia, página inicial" className="font-display text-3xl font-extrabold text-primary">confia<span className="text-highlight">.</span></Link>
+        {!confirmation && <nav aria-label="Conta" className="flex shrink-0 items-center gap-2">
+          {ready && user ? (
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <button type="button" aria-label={`Abrir menu da conta de ${name}`} className="rounded-full transition-transform hover:scale-[1.04] active:scale-95">
+                  <PersonAvatar name={name} url={avatarUrl} size={40} />
+                </button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" sideOffset={8} className="min-w-44 rounded-2xl p-1.5">
+                <DropdownMenuItem asChild className="rounded-xl px-3 py-2.5"><Link to="/meu-perfil"><UserRound /> Meu perfil</Link></DropdownMenuItem>
+                {profile?.is_provider && <DropdownMenuItem asChild className="rounded-xl px-3 py-2.5"><Link to="/meu-score"><Gauge /> Meu score</Link></DropdownMenuItem>}
+                <DropdownMenuSeparator className="my-1" />
+                <DropdownMenuItem className="rounded-xl px-3 py-2.5" onSelect={signOut}><LogOut /> Sair</DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
+          ) : ready ? <Button asChild size="sm"><Link to="/entrar">{demoMode ? "Meu score" : "Entrar"}</Link></Button> : null}
+        </nav>}
+      </div>
+      {!confirmation && <nav aria-label="Navegação principal" className="mx-auto hidden max-w-5xl flex-wrap gap-1 px-4 pb-3 md:flex">
+        <Link to="/feed" className="rounded-full px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent" activeProps={{ className: "bg-primary text-primary-foreground hover:bg-primary" }}>Feed</Link>
+        <Link to="/" activeOptions={{ exact: true }} className="rounded-full px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent" activeProps={{ className: "bg-primary text-primary-foreground hover:bg-primary" }}>Serviços</Link>
+        <Link to="/comunidade" className="rounded-full px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent" activeProps={{ className: "bg-primary text-primary-foreground hover:bg-primary" }}>Comunidade</Link>
+        <Link to="/educacao" className="rounded-full px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent" activeProps={{ className: "bg-primary text-primary-foreground hover:bg-primary" }}>Educação</Link>
+      </nav>}
+    </header>
+  );
+}

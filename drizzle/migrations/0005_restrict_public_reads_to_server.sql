@@ -1,1 +1,7 @@
-RFJPUCBQT0xJQ1kgInRvcGljcyBwdWJsaWMgcmVhZCIgT04gcHVibGljLmNvbW11bml0eV90b3BpY3M7CkNSRUFURSBQT0xJQ1kgInRvcGljcyBvd24gcmVhZCIgT04gcHVibGljLmNvbW11bml0eV90b3BpY3MgRk9SIFNFTEVDVCBUTyBhdXRoZW50aWNhdGVkIFVTSU5HIChhdXRob3JfaWQgPSAoc2VsZWN0IGF1dGgudWlkKCkpKTsKRFJPUCBQT0xJQ1kgInJlcGxpZXMgcHVibGljIHJlYWQiIE9OIHB1YmxpYy5jb21tdW5pdHlfcmVwbGllczsKQ1JFQVRFIFBPTElDWSAicmVwbGllcyBvd24gcmVhZCIgT04gcHVibGljLmNvbW11bml0eV9yZXBsaWVzIEZPUiBTRUxFQ1QgVE8gYXV0aGVudGljYXRlZCBVU0lORyAoYXV0aG9yX2lkID0gKHNlbGVjdCBhdXRoLnVpZCgpKSk7CkRST1AgUE9MSUNZICJzZXJ2aWNlIHBob3RvcyB2aXNpdG9yIHJlYWQiIE9OIHN0b3JhZ2Uub2JqZWN0czsKRFJPUCBQT0xJQ1kgInNlcnZpY2UgcGhvdG9zIG1lbWJlciByZWFkIiBPTiBzdG9yYWdlLm9iamVjdHM7CkNSRUFURSBQT0xJQ1kgInNlcnZpY2UgcGhvdG9zIG93biByZWFkIiBPTiBzdG9yYWdlLm9iamVjdHMgRk9SIFNFTEVDVCBUTyBhdXRoZW50aWNhdGVkIFVTSU5HIChidWNrZXRfaWQgPSAnc2VydmljZS1waG90b3MnIEFORCAoc3RvcmFnZS5mb2xkZXJuYW1lKG5hbWUpKVsxXSA9IChzZWxlY3QgYXV0aC51aWQoKSk6OnRleHQpOw==
+DROP POLICY "topics public read" ON public.community_topics;
+CREATE POLICY "topics own read" ON public.community_topics FOR SELECT TO authenticated USING (author_id = (select auth.uid()));
+DROP POLICY "replies public read" ON public.community_replies;
+CREATE POLICY "replies own read" ON public.community_replies FOR SELECT TO authenticated USING (author_id = (select auth.uid()));
+DROP POLICY "service photos visitor read" ON storage.objects;
+DROP POLICY "service photos member read" ON storage.objects;
+CREATE POLICY "service photos own read" ON storage.objects FOR SELECT TO authenticated USING (bucket_id = 'service-photos' AND (storage.foldername(name))[1] = (select auth.uid())::text);

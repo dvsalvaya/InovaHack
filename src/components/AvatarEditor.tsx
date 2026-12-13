@@ -1,1 +1,102 @@
-aW1wb3J0IHsgdXNlUmVmIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyB1c2VNdXRhdGlvbiwgdXNlUXVlcnlDbGllbnQgfSBmcm9tICJAdGFuc3RhY2svcmVhY3QtcXVlcnkiOwppbXBvcnQgeyB0b2FzdCB9IGZyb20gInNvbm5lciI7CmltcG9ydCB7IENhbWVyYSB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IHN1cGFiYXNlIH0gZnJvbSAiQC9pbnRlZ3JhdGlvbnMvc3VwYWJhc2UvY2xpZW50IjsKaW1wb3J0IHsgQVZBVEFSX0JVQ0tFVCwgYXZhdGFyT2JqZWN0UGF0aCwgaXNTdG9yYWdlQXZhdGFyUGF0aCwgdmFsaWRhdGVBdmF0YXJGaWxlIH0gZnJvbSAiQC9saWIvYXZhdGFyIjsKaW1wb3J0IHsgdXNlT3duQXZhdGFyVXJsIH0gZnJvbSAiQC9ob29rcy91c2UtYXZhdGFyLXVybHMiOwppbXBvcnQgeyBQZXJzb25BdmF0YXIgfSBmcm9tICJAL2NvbXBvbmVudHMvQXZhdGFyIjsKaW1wb3J0IHsgQnV0dG9uIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL2J1dHRvbiI7Cgp0eXBlIEF2YXRhck93bmVyID0geyBpZDogc3RyaW5nOyBkaXNwbGF5X25hbWU6IHN0cmluZyB8IG51bGw7IGF2YXRhcl91cmw6IHN0cmluZyB8IG51bGwgfTsKCmV4cG9ydCBmdW5jdGlvbiBBdmF0YXJFZGl0b3IoeyB1c2VySWQsIHByb2ZpbGUsIHNpemUgPSA4OCB9OiB7IHVzZXJJZDogc3RyaW5nOyBwcm9maWxlOiBBdmF0YXJPd25lciB8IG51bGw7IHNpemU/OiBudW1iZXIgfSkgewogIGNvbnN0IGN1cnJlbnQgPSBwcm9maWxlPy5hdmF0YXJfdXJsID8/IG51bGw7CiAgY29uc3QgdXJsID0gdXNlT3duQXZhdGFyVXJsKGN1cnJlbnQpOwogIGNvbnN0IHFjID0gdXNlUXVlcnlDbGllbnQoKTsKICBjb25zdCBpbnB1dFJlZiA9IHVzZVJlZjxIVE1MSW5wdXRFbGVtZW50PihudWxsKTsKCiAgY29uc3QgcmVmcmVzaCA9IGFzeW5jICgpID0+IHsKICAgIGF3YWl0IFByb21pc2UuYWxsKFsKICAgICAgcWMuaW52YWxpZGF0ZVF1ZXJpZXMoeyBxdWVyeUtleTogWyJwcm9maWxlIiwgdXNlcklkXSB9KSwKICAgICAgcWMuaW52YWxpZGF0ZVF1ZXJpZXMoeyBxdWVyeUtleTogWyJwcm92aWRlcnMiXSB9KSwKICAgICAgcWMuaW52YWxpZGF0ZVF1ZXJpZXMoeyBxdWVyeUtleTogWyJwcm9maWxlLWF2YXRhcnMiXSB9KSwKICAgICAgcWMuaW52YWxpZGF0ZVF1ZXJpZXMoeyBxdWVyeUtleTogWyJzZXJ2aWNlLXBvc3RzIl0gfSksCiAgICBdKTsKICB9OwoKICBjb25zdCB1cGxvYWQgPSB1c2VNdXRhdGlvbih7CiAgICBtdXRhdGlvbkZuOiBhc3luYyAoZmlsZTogRmlsZSkgPT4gewogICAgICBjb25zdCBleHRlbnNpb24gPSB2YWxpZGF0ZUF2YXRhckZpbGUoZmlsZSk7CiAgICAgIHRyeSB7CiAgICAgICAgY29uc3QgYml0bWFwID0gYXdhaXQgY3JlYXRlSW1hZ2VCaXRtYXAoZmlsZSk7CiAgICAgICAgYml0bWFwLmNsb3NlKCk7CiAgICAgIH0gY2F0Y2ggeyB0aHJvdyBuZXcgRXJyb3IoIk7Do28gZm9pIHBvc3PDrXZlbCBsZXIgZXN0YSBpbWFnZW0uIEVzY29saGEgb3V0cmEgZm90byBKUEcsIFBORyBvdSBXZWJQLiIpOyB9CiAgICAgIGNvbnN0IHsgZGF0YTogc2Vzc2lvbiwgZXJyb3I6IGF1dGhFcnJvciB9ID0gYXdhaXQgc3VwYWJhc2UuYXV0aC5nZXRVc2VyKCk7CiAgICAgIGlmIChhdXRoRXJyb3IgfHwgc2Vzc2lvbi51c2VyPy5pZCAhPT0gdXNlcklkKSB0aHJvdyBuZXcgRXJyb3IoIkVudHJlIG5vdmFtZW50ZSBwYXJhIHRyb2NhciBhIGZvdG8uIik7CiAgICAgIGNvbnN0IG5leHQgPSBhdmF0YXJPYmplY3RQYXRoKHNlc3Npb24udXNlci5pZCwgZXh0ZW5zaW9uKTsKICAgICAgY29uc3QgeyBlcnJvcjogdXBsb2FkRXJyb3IgfSA9IGF3YWl0IHN1cGFiYXNlLnN0b3JhZ2UuZnJvbShBVkFUQVJfQlVDS0VUKS51cGxvYWQobmV4dCwgZmlsZSwgeyBjb250ZW50VHlwZTogZmlsZS50eXBlLCB1cHNlcnQ6IGZhbHNlIH0pOwogICAgICBpZiAodXBsb2FkRXJyb3IpIHRocm93IG5ldyBFcnJvcigiTsOjbyBmb2kgcG9zc8OtdmVsIGVudmlhciBhIGZvdG8uIENvbmZpcmEgc3VhIGNvbmV4w6NvIGUgdGVudGUgbm92YW1lbnRlLiIpOwogICAgICBjb25zdCB7IGVycm9yIH0gPSBhd2FpdCBzdXBhYmFzZS5mcm9tKCJwcm9maWxlcyIpLnVwZGF0ZSh7IGF2YXRhcl91cmw6IG5leHQgfSkuZXEoImlkIiwgc2Vzc2lvbi51c2VyLmlkKTsKICAgICAgaWYgKGVycm9yKSB7CiAgICAgICAgYXdhaXQgc3VwYWJhc2Uuc3RvcmFnZS5mcm9tKEFWQVRBUl9CVUNLRVQpLnJlbW92ZShbbmV4dF0pOwogICAgICAgIHRocm93IG5ldyBFcnJvcigiTsOjbyBmb2kgcG9zc8OtdmVsIHNhbHZhciBhIGZvdG8uIFRlbnRlIG5vdmFtZW50ZS4iKTsKICAgICAgfQogICAgICBpZiAoaXNTdG9yYWdlQXZhdGFyUGF0aChjdXJyZW50KSkgYXdhaXQgc3VwYWJhc2Uuc3RvcmFnZS5mcm9tKEFWQVRBUl9CVUNLRVQpLnJlbW92ZShbY3VycmVudF0pOwogICAgICByZXR1cm4gbmV4dDsKICAgIH0sCiAgICBvblN1Y2Nlc3M6IGFzeW5jICgpID0+IHsKICAgICAgdG9hc3Quc3VjY2VzcygiRm90byBkZSBwZXJmaWwgYXR1YWxpemFkYSEiKTsKICAgICAgYXdhaXQgcmVmcmVzaCgpOwogICAgfSwKICAgIG9uRXJyb3I6IChlcnJvcikgPT4gdG9hc3QuZXJyb3IoZXJyb3IubWVzc2FnZSksCiAgfSk7CgogIGNvbnN0IHJlbW92ZSA9IHVzZU11dGF0aW9uKHsKICAgIG11dGF0aW9uRm46IGFzeW5jICgpID0+IHsKICAgICAgY29uc3QgeyBlcnJvciB9ID0gYXdhaXQgc3VwYWJhc2UuZnJvbSgicHJvZmlsZXMiKS51cGRhdGUoeyBhdmF0YXJfdXJsOiBudWxsIH0pLmVxKCJpZCIsIHVzZXJJZCk7CiAgICAgIGlmIChlcnJvcikgdGhyb3cgbmV3IEVycm9yKCJOw6NvIGZvaSBwb3Nzw612ZWwgcmVtb3ZlciBhIGZvdG8uIik7CiAgICAgIGlmIChpc1N0b3JhZ2VBdmF0YXJQYXRoKGN1cnJlbnQpKSBhd2FpdCBzdXBhYmFzZS5zdG9yYWdlLmZyb20oQVZBVEFSX0JVQ0tFVCkucmVtb3ZlKFtjdXJyZW50XSk7CiAgICB9LAogICAgb25TdWNjZXNzOiBhc3luYyAoKSA9PiB7CiAgICAgIHRvYXN0LnN1Y2Nlc3MoIkZvdG8gcmVtb3ZpZGEuIik7CiAgICAgIGF3YWl0IHJlZnJlc2goKTsKICAgIH0sCiAgICBvbkVycm9yOiAoZXJyb3IpID0+IHRvYXN0LmVycm9yKGVycm9yLm1lc3NhZ2UpLAogIH0pOwoKICBjb25zdCBwZW5kaW5nID0gdXBsb2FkLmlzUGVuZGluZyB8fCByZW1vdmUuaXNQZW5kaW5nOwoKICByZXR1cm4gKAogICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC1jb2wgaXRlbXMtY2VudGVyIGdhcC0yIj4KICAgICAgPFBlcnNvbkF2YXRhciBuYW1lPXtwcm9maWxlPy5kaXNwbGF5X25hbWUgPz8gIiJ9IHVybD17dXJsfSBzaXplPXtzaXplfSAvPgogICAgICA8aW5wdXQKICAgICAgICByZWY9e2lucHV0UmVmfQogICAgICAgIHR5cGU9ImZpbGUiCiAgICAgICAgYXJpYS1sYWJlbD0iRXNjb2xoZXIgZm90byBkZSBwZXJmaWwiCiAgICAgICAgYWNjZXB0PSJpbWFnZS9qcGVnLGltYWdlL3BuZyxpbWFnZS93ZWJwIgogICAgICAgIGNsYXNzTmFtZT0ic3Itb25seSIKICAgICAgICBkaXNhYmxlZD17cGVuZGluZ30KICAgICAgICBvbkNoYW5nZT17KGUpID0+IHsKICAgICAgICAgIGNvbnN0IHNlbGVjdGVkID0gZS50YXJnZXQuZmlsZXM/LlswXSA/PyBudWxsOwogICAgICAgICAgaWYgKGlucHV0UmVmLmN1cnJlbnQpIGlucHV0UmVmLmN1cnJlbnQudmFsdWUgPSAiIjsKICAgICAgICAgIGlmICghc2VsZWN0ZWQpIHJldHVybjsKICAgICAgICAgIHRyeSB7IHZhbGlkYXRlQXZhdGFyRmlsZShzZWxlY3RlZCk7IH0KICAgICAgICAgIGNhdGNoIChlcnJvcikgeyB0b2FzdC5lcnJvcihlcnJvciBpbnN0YW5jZW9mIEVycm9yID8gZXJyb3IubWVzc2FnZSA6ICJGb3RvIGludsOhbGlkYS4iKTsgcmV0dXJuOyB9CiAgICAgICAgICB1cGxvYWQubXV0YXRlKHNlbGVjdGVkKTsKICAgICAgICB9fQogICAgICAvPgogICAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBmbGV4LXdyYXAgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIGdhcC0yIj4KICAgICAgICA8QnV0dG9uIHR5cGU9ImJ1dHRvbiIgdmFyaWFudD0ib3V0bGluZSIgc2l6ZT0ic20iIGNsYXNzTmFtZT0icm91bmRlZC1mdWxsIiBkaXNhYmxlZD17cGVuZGluZ30gb25DbGljaz17KCkgPT4gaW5wdXRSZWYuY3VycmVudD8uY2xpY2soKX0+CiAgICAgICAgICA8Q2FtZXJhIGNsYXNzTmFtZT0ic2l6ZS00IiAvPiB7dXBsb2FkLmlzUGVuZGluZyA/ICJFbnZpYW5kb+KApiIgOiAiVHJvY2FyIGZvdG8ifQogICAgICAgIDwvQnV0dG9uPgogICAgICAgIHtjdXJyZW50ICYmICgKICAgICAgICAgIDxCdXR0b24gdHlwZT0iYnV0dG9uIiB2YXJpYW50PSJnaG9zdCIgc2l6ZT0ic20iIGNsYXNzTmFtZT0icm91bmRlZC1mdWxsIiBkaXNhYmxlZD17cGVuZGluZ30gb25DbGljaz17KCkgPT4gcmVtb3ZlLm11dGF0ZSgpfT4KICAgICAgICAgICAgUmVtb3ZlciBmb3RvCiAgICAgICAgICA8L0J1dHRvbj4KICAgICAgICApfQogICAgICA8L2Rpdj4KICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LXhzIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+SlBHLCBQTkcgb3UgV2ViUCDCtyBhdMOpIDUgTUI8L3A+CiAgICA8L2Rpdj4KICApOwp9Cg==
+import { useRef } from "react";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { toast } from "sonner";
+import { Camera } from "lucide-react";
+import { supabase } from "@/integrations/supabase/client";
+import { AVATAR_BUCKET, avatarObjectPath, isStorageAvatarPath, validateAvatarFile } from "@/lib/avatar";
+import { useOwnAvatarUrl } from "@/hooks/use-avatar-urls";
+import { PersonAvatar } from "@/components/Avatar";
+import { Button } from "@/components/ui/button";
+
+type AvatarOwner = { id: string; display_name: string | null; avatar_url: string | null };
+
+export function AvatarEditor({ userId, profile, size = 88 }: { userId: string; profile: AvatarOwner | null; size?: number }) {
+  const current = profile?.avatar_url ?? null;
+  const url = useOwnAvatarUrl(current);
+  const qc = useQueryClient();
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  const refresh = async () => {
+    await Promise.all([
+      qc.invalidateQueries({ queryKey: ["profile", userId] }),
+      qc.invalidateQueries({ queryKey: ["providers"] }),
+      qc.invalidateQueries({ queryKey: ["profile-avatars"] }),
+      qc.invalidateQueries({ queryKey: ["service-posts"] }),
+    ]);
+  };
+
+  const upload = useMutation({
+    mutationFn: async (file: File) => {
+      const extension = validateAvatarFile(file);
+      try {
+        const bitmap = await createImageBitmap(file);
+        bitmap.close();
+      } catch { throw new Error("Não foi possível ler esta imagem. Escolha outra foto JPG, PNG ou WebP."); }
+      const { data: session, error: authError } = await supabase.auth.getUser();
+      if (authError || session.user?.id !== userId) throw new Error("Entre novamente para trocar a foto.");
+      const next = avatarObjectPath(session.user.id, extension);
+      const { error: uploadError } = await supabase.storage.from(AVATAR_BUCKET).upload(next, file, { contentType: file.type, upsert: false });
+      if (uploadError) throw new Error("Não foi possível enviar a foto. Confira sua conexão e tente novamente.");
+      const { error } = await supabase.from("profiles").update({ avatar_url: next }).eq("id", session.user.id);
+      if (error) {
+        await supabase.storage.from(AVATAR_BUCKET).remove([next]);
+        throw new Error("Não foi possível salvar a foto. Tente novamente.");
+      }
+      if (isStorageAvatarPath(current)) await supabase.storage.from(AVATAR_BUCKET).remove([current]);
+      return next;
+    },
+    onSuccess: async () => {
+      toast.success("Foto de perfil atualizada!");
+      await refresh();
+    },
+    onError: (error) => toast.error(error.message),
+  });
+
+  const remove = useMutation({
+    mutationFn: async () => {
+      const { error } = await supabase.from("profiles").update({ avatar_url: null }).eq("id", userId);
+      if (error) throw new Error("Não foi possível remover a foto.");
+      if (isStorageAvatarPath(current)) await supabase.storage.from(AVATAR_BUCKET).remove([current]);
+    },
+    onSuccess: async () => {
+      toast.success("Foto removida.");
+      await refresh();
+    },
+    onError: (error) => toast.error(error.message),
+  });
+
+  const pending = upload.isPending || remove.isPending;
+
+  return (
+    <div className="flex flex-col items-center gap-2">
+      <PersonAvatar name={profile?.display_name ?? ""} url={url} size={size} />
+      <input
+        ref={inputRef}
+        type="file"
+        aria-label="Escolher foto de perfil"
+        accept="image/jpeg,image/png,image/webp"
+        className="sr-only"
+        disabled={pending}
+        onChange={(e) => {
+          const selected = e.target.files?.[0] ?? null;
+          if (inputRef.current) inputRef.current.value = "";
+          if (!selected) return;
+          try { validateAvatarFile(selected); }
+          catch (error) { toast.error(error instanceof Error ? error.message : "Foto inválida."); return; }
+          upload.mutate(selected);
+        }}
+      />
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <Button type="button" variant="outline" size="sm" className="rounded-full" disabled={pending} onClick={() => inputRef.current?.click()}>
+          <Camera className="size-4" /> {upload.isPending ? "Enviando…" : "Trocar foto"}
+        </Button>
+        {current && (
+          <Button type="button" variant="ghost" size="sm" className="rounded-full" disabled={pending} onClick={() => remove.mutate()}>
+            Remover foto
+          </Button>
+        )}
+      </div>
+      <p className="text-xs text-muted-foreground">JPG, PNG ou WebP · até 5 MB</p>
+    </div>
+  );
+}

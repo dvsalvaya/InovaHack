@@ -1,1 +1,20 @@
-aW1wb3J0IG5haWxzIGZyb20gIkAvYXNzZXRzL2RlbW8tbmFpbHMuYXNzZXQuanNvbiI7CmltcG9ydCBicmFpZHMgZnJvbSAiQC9hc3NldHMvZGVtby1icmFpZHMuYXNzZXQuanNvbiI7CmltcG9ydCBjdXJscyBmcm9tICJAL2Fzc2V0cy9kZW1vLWN1cmxzLmFzc2V0Lmpzb24iOwppbXBvcnQgYmFyYmVyIGZyb20gIkAvYXNzZXRzL2RlbW8tYmFyYmVyLmFzc2V0Lmpzb24iOwppbXBvcnQgbWFrZXVwIGZyb20gIkAvYXNzZXRzL2RlbW8tbWFrZXVwLmFzc2V0Lmpzb24iOwoKZXhwb3J0IHR5cGUgUG9ydGZvbGlvUGhvdG8gPSB7IHVybDogc3RyaW5nOyBhbHQ6IHN0cmluZyB9OwoKY29uc3QgUEhPVE9TOiBSZWNvcmQ8c3RyaW5nLCBQb3J0Zm9saW9QaG90bz4gPSB7CiAgIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMSI6IHsgdXJsOiBuYWlscy51cmwsIGFsdDogIlVuaGFzIGRlY29yYWRhcyBlbSB2aW5obyBlIG51ZGUsIGZvdG8gaWx1c3RyYXRpdmEgZ2VyYWRhIHBvciBJQSIgfSwKICAiMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAyIjogeyB1cmw6IGJyYWlkcy51cmwsIGFsdDogIkJveCBicmFpZHMgY29tIGRldGFsaGVzIGRvdXJhZG9zLCBmb3RvIGlsdXN0cmF0aXZhIGdlcmFkYSBwb3IgSUEiIH0sCiAgIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwNyI6IHsgdXJsOiBjdXJscy51cmwsIGFsdDogIkNhYmVsbyBjYWNoZWFkbyBmaW5hbGl6YWRvLCBmb3RvIGlsdXN0cmF0aXZhIGdlcmFkYSBwb3IgSUEiIH0sCiAgIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwOCI6IHsgdXJsOiBiYXJiZXIudXJsLCBhbHQ6ICJDb3J0ZSBkZWdyYWTDqiBjb20gZGVzZW5obyBuYSBuYXZhbGhhLCBmb3RvIGlsdXN0cmF0aXZhIGdlcmFkYSBwb3IgSUEiIH0sCiAgIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwOSI6IHsgdXJsOiBtYWtldXAudXJsLCBhbHQ6ICJNYXF1aWFnZW0gZGUgZmVzdGEsIGZvdG8gaWx1c3RyYXRpdmEgZ2VyYWRhIHBvciBJQSIgfSwKfTsKCmV4cG9ydCBmdW5jdGlvbiBkZW1vUG9ydGZvbGlvKGlkOiBzdHJpbmcpOiBQb3J0Zm9saW9QaG90b1tdIHsKICBjb25zdCBwaG90byA9IFBIT1RPU1tpZF07CiAgcmV0dXJuIHBob3RvID8gW3Bob3RvXSA6IFtdOwp9Cg==
+import nails from "@/assets/demo-nails.asset.json";
+import braids from "@/assets/demo-braids.asset.json";
+import curls from "@/assets/demo-curls.asset.json";
+import barber from "@/assets/demo-barber.asset.json";
+import makeup from "@/assets/demo-makeup.asset.json";
+
+export type PortfolioPhoto = { url: string; alt: string };
+
+const PHOTOS: Record<string, PortfolioPhoto> = {
+  "00000000-0000-0000-0000-000000000001": { url: nails.url, alt: "Unhas decoradas em vinho e nude, foto ilustrativa gerada por IA" },
+  "00000000-0000-0000-0000-000000000002": { url: braids.url, alt: "Box braids com detalhes dourados, foto ilustrativa gerada por IA" },
+  "00000000-0000-0000-0000-000000000007": { url: curls.url, alt: "Cabelo cacheado finalizado, foto ilustrativa gerada por IA" },
+  "00000000-0000-0000-0000-000000000008": { url: barber.url, alt: "Corte degradê com desenho na navalha, foto ilustrativa gerada por IA" },
+  "00000000-0000-0000-0000-000000000009": { url: makeup.url, alt: "Maquiagem de festa, foto ilustrativa gerada por IA" },
+};
+
+export function demoPortfolio(id: string): PortfolioPhoto[] {
+  const photo = PHOTOS[id];
+  return photo ? [photo] : [];
+}

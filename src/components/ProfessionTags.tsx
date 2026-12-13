@@ -1,1 +1,8 @@
-aW1wb3J0IHsgQmFkZ2UgfSBmcm9tICJAL2NvbXBvbmVudHMvdWkvYmFkZ2UiOwppbXBvcnQgeyBnZXRQcm9mZXNzaW9uVGFncyB9IGZyb20gIkAvbGliL3Byb2Zlc3Npb24tdGFncyI7CgpleHBvcnQgZnVuY3Rpb24gUHJvZmVzc2lvblRhZ3MoeyBwcm9maWxlIH06IHsgcHJvZmlsZTogeyBwcm9mZXNzaW9uX3RhZ3M/OiBzdHJpbmdbXSB8IG51bGw7IHByb2Zlc3Npb24/OiBzdHJpbmcgfCBudWxsIH0gfCBudWxsIHwgdW5kZWZpbmVkIH0pIHsKICBjb25zdCB0YWdzID0gZ2V0UHJvZmVzc2lvblRhZ3MocHJvZmlsZSk7CiAgaWYgKCF0YWdzLmxlbmd0aCkgcmV0dXJuIG51bGw7CiAgcmV0dXJuIDxkaXYgYXJpYS1sYWJlbD0iUHJvZmlzc8O1ZXMiIGNsYXNzTmFtZT0ibXQtMiBmbGV4IG1pbi13LTAgZmxleC13cmFwIGdhcC0xLjUiPnt0YWdzLm1hcCgodGFnKSA9PiA8QmFkZ2Uga2V5PXt0YWcudG9Mb2NhbGVMb3dlckNhc2UoInB0LUJSIil9IHZhcmlhbnQ9InNlY29uZGFyeSIgY2xhc3NOYW1lPSJtYXgtdy1mdWxsIHdoaXRlc3BhY2Utbm9ybWFsIGJyZWFrLXdvcmRzIj57dGFnfTwvQmFkZ2U+KX08L2Rpdj47Cn0=
+import { Badge } from "@/components/ui/badge";
+import { getProfessionTags } from "@/lib/profession-tags";
+
+export function ProfessionTags({ profile }: { profile: { profession_tags?: string[] | null; profession?: string | null } | null | undefined }) {
+  const tags = getProfessionTags(profile);
+  if (!tags.length) return null;
+  return <div aria-label="Profissões" className="mt-2 flex min-w-0 flex-wrap gap-1.5">{tags.map((tag) => <Badge key={tag.toLocaleLowerCase("pt-BR")} variant="secondary" className="max-w-full whitespace-normal break-words">{tag}</Badge>)}</div>;
+}

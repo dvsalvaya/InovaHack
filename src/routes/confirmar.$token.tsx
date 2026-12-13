@@ -1,1 +1,105 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHVzZVN0YXRlIH0gZnJvbSAicmVhY3QiOwppbXBvcnQgeyBDaGVjaywgQ2lyY2xlQWxlcnQgfSBmcm9tICJsdWNpZGUtcmVhY3QiOwppbXBvcnQgeyB0b2FzdCB9IGZyb20gInNvbm5lciI7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gIkAvY29tcG9uZW50cy91aS9idXR0b24iOwppbXBvcnQgeyBTdGFycyB9IGZyb20gIkAvY29tcG9uZW50cy9TdGFycyI7CmltcG9ydCB7IFRleHRhcmVhIH0gZnJvbSAiQC9jb21wb25lbnRzL3VpL3RleHRhcmVhIjsKCmV4cG9ydCBjb25zdCBSb3V0ZSA9IGNyZWF0ZUZpbGVSb3V0ZSgiL2NvbmZpcm1hci8kdG9rZW4iKSh7CiAgaGVhZDogKCkgPT4gKHsKICAgIG1ldGE6IFsKICAgICAgeyB0aXRsZTogIkNvbmZpcm1lIHNldSBhdGVuZGltZW50byB8IENvbmZpYSIgfSwKICAgICAgeyBuYW1lOiAiZGVzY3JpcHRpb24iLCBjb250ZW50OiAiQ29uZmlybWUgdW0gYXRlbmRpbWVudG8gZSBhanVkZSBhIGNvbnN0cnVpciB1bSBoaXN0w7NyaWNvIGRlIGNvbmZpYW7Dp2Egbm8gQ29uZmlhLiIgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOnRpdGxlIiwgY29udGVudDogIkNvbmZpcm1lIHNldSBhdGVuZGltZW50byB8IENvbmZpYSIgfSwKICAgICAgeyBwcm9wZXJ0eTogIm9nOmRlc2NyaXB0aW9uIiwgY29udGVudDogIlN1YSBjb25maXJtYcOnw6NvIGFqdWRhIGEgcHJvZmlzc2lvbmFsIGEgY29uc3RydWlyIHNldSBoaXN0w7NyaWNvIG5vIENvbmZpYS4iIH0sCiAgICAgIHsgcHJvcGVydHk6ICJvZzp0eXBlIiwgY29udGVudDogIndlYnNpdGUiIH0sCiAgICAgIHsgbmFtZTogInR3aXR0ZXI6Y2FyZCIsIGNvbnRlbnQ6ICJzdW1tYXJ5IiB9LAogICAgICB7IG5hbWU6ICJyb2JvdHMiLCBjb250ZW50OiAibm9pbmRleCIgfSwKICAgIF0sCiAgfSksCiAgY29tcG9uZW50OiBDb25maXJtQXBwb2ludG1lbnQsCn0pOwoKY29uc3QgYXBwb2ludG1lbnQgPSB7CiAgcHJvZmVzc2lvbmFsOiAiSsOpc3NpY2EgTmFpbHMiLAogIHNlcnZpY2U6ICJBbG9uZ2FtZW50byBkZSB1bmhhcyIsCiAgdmFsdWU6ICJSJCA4MCwwMCDCtyBQaXgiLAogIGRhdGU6ICIxMi8xMi8yMDI2IiwKfTsKCmZ1bmN0aW9uIENvbmZpcm1BcHBvaW50bWVudCgpIHsKICBjb25zdCBbc3RhdHVzLCBzZXRTdGF0dXNdID0gdXNlU3RhdGU8InBlbmRpbmciIHwgImNvbmZpcm1lZCIgfCAiZGVjbGluZWQiIHwgInJldmlld2VkIj4oInBlbmRpbmciKTsKICBjb25zdCBbcmF0aW5nLCBzZXRSYXRpbmddID0gdXNlU3RhdGUoMCk7CiAgY29uc3QgW2NvbW1lbnQsIHNldENvbW1lbnRdID0gdXNlU3RhdGUoIiIpOwoKICBmdW5jdGlvbiBzdWJtaXRSZXZpZXcoKSB7CiAgICBpZiAoIXJhdGluZykgcmV0dXJuOwogICAgc2V0U3RhdHVzKCJyZXZpZXdlZCIpOwogICAgdG9hc3Quc3VjY2VzcygiQXZhbGlhw6fDo28gZGUgZGVtb25zdHJhw6fDo28gcmVnaXN0cmFkYSBuZXN0YSB0ZWxhLiIpOwogIH0KCiAgcmV0dXJuICgKICAgIDxtYWluIGNsYXNzTmFtZT0ibXgtYXV0byBtYXgtdy14bCBweC00IHB5LTggc206cHktMTIiPgogICAgICA8cCBjbGFzc05hbWU9Im1iLTQgcm91bmRlZC0yeGwgYmctc2Vjb25kYXJ5IHAtMyB0ZXh0LXNtIGZvbnQtbWVkaXVtIHRleHQtc2Vjb25kYXJ5LWZvcmVncm91bmQiPkRlbW9uc3RyYcOnw6NvOiBlc3RlIGxpbmsgbsOjbyByZWdpc3RyYSB1bSBhdGVuZGltZW50byByZWFsLjwvcD4KICAgICAgPGgxIGNsYXNzTmFtZT0idGV4dC0zeGwgZm9udC1leHRyYWJvbGQgbGVhZGluZy10aWdodCBzbTp0ZXh0LTR4bCI+Q29uZmlybWUgc2V1IGF0ZW5kaW1lbnRvPC9oMT4KICAgICAgPHAgY2xhc3NOYW1lPSJtdC0zIGxlYWRpbmctcmVsYXhlZCB0ZXh0LW11dGVkLWZvcmVncm91bmQiPjxzdHJvbmcgY2xhc3NOYW1lPSJ0ZXh0LWZvcmVncm91bmQiPnthcHBvaW50bWVudC5wcm9mZXNzaW9uYWx9PC9zdHJvbmc+IGRpeiBxdWUgYXRlbmRldSB2b2PDqi4gRm9pIGlzc28gbWVzbW8/PC9wPgoKICAgICAgPHNlY3Rpb24gYXJpYS1sYWJlbD0iRGFkb3MgZG8gYXRlbmRpbWVudG8iIGNsYXNzTmFtZT0ibXQtNiByb3VuZGVkLTJ4bCBib3JkZXIgYmctY2FyZCBwLTQgc2hhZG93LXNtIj4KICAgICAgICA8ZGwgY2xhc3NOYW1lPSJkaXZpZGUteSBkaXZpZGUtYm9yZGVyIj4KICAgICAgICAgIHsoWwogICAgICAgICAgICBbIlByb2Zpc3Npb25hbCIsIGFwcG9pbnRtZW50LnByb2Zlc3Npb25hbF0sCiAgICAgICAgICAgIFsiU2VydmnDp28iLCBhcHBvaW50bWVudC5zZXJ2aWNlXSwKICAgICAgICAgICAgWyJWYWxvciIsIGFwcG9pbnRtZW50LnZhbHVlXSwKICAgICAgICAgICAgWyJEYXRhIiwgYXBwb2ludG1lbnQuZGF0ZV0sCiAgICAgICAgICBdIGFzIGNvbnN0KS5tYXAoKFtsYWJlbCwgdmFsdWVdKSA9PiAoCiAgICAgICAgICAgIDxkaXYga2V5PXtsYWJlbH0gY2xhc3NOYW1lPSJmbGV4IGl0ZW1zLXN0YXJ0IGp1c3RpZnktYmV0d2VlbiBnYXAtNCBweS0zIHRleHQtc20gZmlyc3Q6cHQtMSBsYXN0OnBiLTEiPgogICAgICAgICAgICAgIDxkdCBjbGFzc05hbWU9InNocmluay0wIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+e2xhYmVsfTwvZHQ+CiAgICAgICAgICAgICAgPGRkIGNsYXNzTmFtZT0idGV4dC1yaWdodCBmb250LXNlbWlib2xkIj57dmFsdWV9PC9kZD4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICApKX0KICAgICAgICA8L2RsPgogICAgICA8L3NlY3Rpb24+CgogICAgICB7c3RhdHVzID09PSAicGVuZGluZyIgJiYgKAogICAgICAgIDxkaXYgY2xhc3NOYW1lPSJtdC01IHNwYWNlLXktMyI+CiAgICAgICAgICA8QnV0dG9uIGNsYXNzTmFtZT0ibWluLWgtMTQgdy1mdWxsIHRleHQtYmFzZSIgb25DbGljaz17KCkgPT4gc2V0U3RhdHVzKCJjb25maXJtZWQiKX0+Q29uZmlybW8gcXVlIGZ1aSBhdGVuZGlkYTwvQnV0dG9uPgogICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJvdXRsaW5lIiBjbGFzc05hbWU9InctZnVsbCIgb25DbGljaz17KCkgPT4gc2V0U3RhdHVzKCJkZWNsaW5lZCIpfT5Ow6NvIGZvaSBhc3NpbTwvQnV0dG9uPgogICAgICAgIDwvZGl2PgogICAgICApfQoKICAgICAgeyhzdGF0dXMgPT09ICJjb25maXJtZWQiIHx8IHN0YXR1cyA9PT0gInJldmlld2VkIikgJiYgKAogICAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0ibXQtNiByb3VuZGVkLTJ4bCBib3JkZXIgYmctY2FyZCBwLTUgdGV4dC1jZW50ZXIiIGFyaWEtbGl2ZT0icG9saXRlIj4KICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT0ibXgtYXV0byBmbGV4IHNpemUtMTIgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtZnVsbCBiZy1zdWNjZXNzIHRleHQtc3VjY2Vzcy1mb3JlZ3JvdW5kIj48Q2hlY2sgY2xhc3NOYW1lPSJzaXplLTYiIC8+PC9zcGFuPgogICAgICAgICAgPGgyIGNsYXNzTmFtZT0ibXQtMyB0ZXh0LTJ4bCBmb250LWV4dHJhYm9sZCI+QXRlbmRpbWVudG8gY29uZmlybWFkbzwvaDI+CiAgICAgICAgICA8cCBjbGFzc05hbWU9Im10LTIgdGV4dC1zbSB0ZXh0LW11dGVkLWZvcmVncm91bmQiPk9icmlnYWRhIHBvciBmb3J0YWxlY2VyIG8gaGlzdMOzcmljbyBkZWxhIG5vIENvbmZpYS48L3A+CiAgICAgICAgICB7c3RhdHVzID09PSAiY29uZmlybWVkIiA/ICgKICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im10LTYgYm9yZGVyLXQgcHQtNSB0ZXh0LWxlZnQiPgogICAgICAgICAgICAgIDxoMyBjbGFzc05hbWU9ImZvbnQtZGlzcGxheSB0ZXh0LXhsIGZvbnQtZXh0cmFib2xkIj5Db21vIGZvaSBvIGF0ZW5kaW1lbnRvPzwvaDM+CiAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJtdC0xIHRleHQtc20gdGV4dC1tdXRlZC1mb3JlZ3JvdW5kIj5Fc2NvbGhhIHVtYSBub3RhIGRlIDEgYSA1LiBPIGNvbWVudMOhcmlvIMOpIG9wY2lvbmFsLjwvcD4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ibXQtNCI+PFN0YXJzIHZhbHVlPXtyYXRpbmd9IHNpemU9ezMwfSBvbkNoYW5nZT17c2V0UmF0aW5nfSAvPjwvZGl2PgogICAgICAgICAgICAgIDxUZXh0YXJlYSBhcmlhLWxhYmVsPSJDb21lbnTDoXJpbyBvcGNpb25hbCIgY2xhc3NOYW1lPSJtdC00IGJnLWNhcmQiIHBsYWNlaG9sZGVyPSJDb250ZSBjb21vIGZvaSwgc2UgcXVpc2VyIiBtYXhMZW5ndGg9ezEwMDB9IHZhbHVlPXtjb21tZW50fSBvbkNoYW5nZT17KGV2ZW50KSA9PiBzZXRDb21tZW50KGV2ZW50LnRhcmdldC52YWx1ZSl9IC8+CiAgICAgICAgICAgICAgPEJ1dHRvbiBjbGFzc05hbWU9Im10LTQgdy1mdWxsIiBkaXNhYmxlZD17IXJhdGluZ30gb25DbGljaz17c3VibWl0UmV2aWV3fT5FbnZpYXIgYXZhbGlhw6fDo288L0J1dHRvbj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICApIDogPHAgY2xhc3NOYW1lPSJtdC01IHJvdW5kZWQteGwgYmctc3VjY2VzcyBwLTMgdGV4dC1zbSBmb250LXNlbWlib2xkIHRleHQtc3VjY2Vzcy1mb3JlZ3JvdW5kIj5TdWEgYXZhbGlhw6fDo28gZGUgZGVtb25zdHJhw6fDo28gZm9pIGNvbmNsdcOtZGEuPC9wPn0KICAgICAgICA8L3NlY3Rpb24+CiAgICAgICl9CgogICAgICB7c3RhdHVzID09PSAiZGVjbGluZWQiICYmICgKICAgICAgICA8c2VjdGlvbiBjbGFzc05hbWU9Im10LTYgcm91bmRlZC0yeGwgYm9yZGVyIGJnLWNhcmQgcC01IiBhcmlhLWxpdmU9InBvbGl0ZSI+CiAgICAgICAgICA8Q2lyY2xlQWxlcnQgY2xhc3NOYW1lPSJzaXplLTcgdGV4dC1wcmltYXJ5IiAvPgogICAgICAgICAgPGgyIGNsYXNzTmFtZT0ibXQtMyB0ZXh0LXhsIGZvbnQtZXh0cmFib2xkIj5SZXNwb3N0YSByZWdpc3RyYWRhIG5lc3RhIGRlbW9uc3RyYcOnw6NvPC9oMj4KICAgICAgICAgIDxwIGNsYXNzTmFtZT0ibXQtMiB0ZXh0LXNtIGxlYWRpbmctcmVsYXhlZCB0ZXh0LW11dGVkLWZvcmVncm91bmQiPk51bSBhdGVuZGltZW50byByZWFsLCBlc3NhIGluZm9ybWHDp8OjbyBzZXJpYSB1c2FkYSBwYXJhIHJldmlzYXIgbyByZWdpc3Ryby4gTmVuaHVtIGRhZG8gZm9pIHNhbHZvIGFxdWkuPC9wPgogICAgICAgICAgPEJ1dHRvbiB2YXJpYW50PSJvdXRsaW5lIiBjbGFzc05hbWU9Im10LTQgdy1mdWxsIiBvbkNsaWNrPXsoKSA9PiBzZXRTdGF0dXMoInBlbmRpbmciKX0+Vm9sdGFyPC9CdXR0b24+CiAgICAgICAgPC9zZWN0aW9uPgogICAgICApfQoKICAgICAgPHAgY2xhc3NOYW1lPSJtdC02IHRleHQteHMgbGVhZGluZy1yZWxheGVkIHRleHQtbXV0ZWQtZm9yZWdyb3VuZCI+U3VhIGNvbmZpcm1hw6fDo28gY3JpYSBvIGhpc3TDs3JpY28gZGVsYSBubyBDb25maWEuIE8gbGluayB2YWxlIHVtYSB2ZXogZSBleHBpcmEgZW0gNyBkaWFzLiBTZXUgdGVsZWZvbmUgbsOjbyBhcGFyZWNlIG5vIHBlcmZpbC48L3A+CiAgICA8L21haW4+CiAgKTsKfQo=
+import { useDemoProgress } from "@/lib/demo-progress";
+import { demoMode } from "@/lib/demo-mode";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { useState } from "react";
+import { Check, CircleAlert } from "lucide-react";
+import { toast } from "sonner";
+import { Button } from "@/components/ui/button";
+import { Stars } from "@/components/Stars";
+import { Textarea } from "@/components/ui/textarea";
+
+export const Route = createFileRoute("/confirmar/$token")({
+  head: () => ({
+    meta: [
+      { title: "Confirme seu atendimento | Confia" },
+      { name: "description", content: "Confirme um atendimento e ajude a construir um histórico de confiança no Confia." },
+      { property: "og:title", content: "Confirme seu atendimento | Confia" },
+      { property: "og:description", content: "Sua confirmação ajuda a profissional a construir seu histórico no Confia." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
+      { name: "robots", content: "noindex" },
+    ],
+  }),
+  component: ConfirmAppointment,
+});
+
+const appointment = {
+  professional: "Jéssica Nails",
+  service: "Alongamento de unhas",
+  value: "R$ 80,00 · Pix",
+  date: "12/12/2026",
+};
+
+function ConfirmAppointment() {
+  const progress = useDemoProgress();
+  const [declined, setDeclined] = useState(false);
+  const status = progress.rating ? "reviewed" : progress.confirmed ? "confirmed" : declined ? "declined" : "pending";
+  const [rating, setRating] = useState(0);
+  const [comment, setComment] = useState("");
+
+  function submitReview() {
+    if (!rating) return;
+    progress.review(rating);
+    toast.success("Avaliação de demonstração registrada nesta tela.");
+  }
+
+  return (
+    <main className="mx-auto max-w-xl px-4 py-8 sm:py-12">
+      <p className="mb-4 rounded-2xl bg-secondary p-3 text-sm font-medium text-secondary-foreground">Demonstração: este link não registra um atendimento real.</p>
+      <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl">Confirme seu atendimento</h1>
+      <p className="mt-3 leading-relaxed text-muted-foreground"><strong className="text-foreground">{appointment.professional}</strong> diz que atendeu você. Foi isso mesmo?</p>
+
+      <section aria-label="Dados do atendimento" className="mt-6 rounded-2xl border bg-card p-4 shadow-sm">
+        <dl className="divide-y divide-border">
+          {([
+            ["Profissional", appointment.professional],
+            ["Serviço", appointment.service],
+            ["Valor", appointment.value],
+            ["Data", appointment.date],
+          ] as const).map(([label, value]) => (
+            <div key={label} className="flex items-start justify-between gap-4 py-3 text-sm first:pt-1 last:pb-1">
+              <dt className="shrink-0 text-muted-foreground">{label}</dt>
+              <dd className="text-right font-semibold">{value}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      {status === "pending" && (
+        <div className="mt-5 space-y-3">
+          <Button className="min-h-14 w-full text-base" onClick={() => progress.confirm()}>Confirmo que fui atendida</Button>
+          <Button variant="outline" className="w-full" onClick={() => setDeclined(true)}>Não foi assim</Button>
+        </div>
+      )}
+
+      {(status === "confirmed" || status === "reviewed") && (
+        <section className="mt-6 rounded-2xl border bg-card p-5 text-center" aria-live="polite">
+          <span className="mx-auto flex size-12 items-center justify-center rounded-full bg-success text-success-foreground"><Check className="size-6" /></span>
+          <h2 className="mt-3 text-2xl font-extrabold">Atendimento confirmado</h2>
+          <p className="mt-2 text-sm text-muted-foreground">O score de demonstração passou de 62 para 65 pontos.</p>
+          {status === "confirmed" ? (
+            <div className="mt-6 border-t pt-5 text-left">
+              <h3 className="font-display text-xl font-extrabold">Como foi o atendimento?</h3>
+              <p className="mt-1 text-sm text-muted-foreground">Escolha uma nota de 1 a 5. O comentário é opcional.</p>
+              <div className="mt-4"><Stars value={rating} size={30} onChange={setRating} /></div>
+              <Textarea aria-label="Comentário opcional" className="mt-4 bg-card" placeholder="Conte como foi, se quiser" maxLength={1000} value={comment} onChange={(event) => setComment(event.target.value)} />
+              <Button className="mt-4 w-full" disabled={!rating} onClick={submitReview}>Enviar avaliação</Button>
+            </div>
+          ) : <p className="mt-5 rounded-xl bg-success p-3 text-sm font-semibold text-success-foreground">Sua avaliação de demonstração foi concluída.</p>}
+        </section>
+      )}
+
+      {status === "declined" && (
+        <section className="mt-6 rounded-2xl border bg-card p-5" aria-live="polite">
+          <CircleAlert className="size-7 text-primary" />
+          <h2 className="mt-3 text-xl font-extrabold">Resposta registrada nesta demonstração</h2>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">Num atendimento real, essa informação seria usada para revisar o registro. Nenhum dado foi salvo aqui.</p>
+          <Button variant="outline" className="mt-4 w-full" onClick={() => setDeclined(false)}>Voltar</Button>
+        </section>
+      )}
+
+      <Button asChild variant="outline" className="mt-6 w-full"><Link to={demoMode ? "/entrar" : "/meu-score"}>Ver meu score</Link></Button>
+      <p className="mt-4 text-xs text-muted-foreground">Simulação nesta aba. A nota atualiza a demonstração e o comentário não é armazenado.</p>
+    </main>
+  );
+}

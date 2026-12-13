@@ -1,1 +1,36 @@
-aW1wb3J0IHsgaXNEZW1vUHJvZmlsZSB9IGZyb20gIkAvbGliL2RlbW8tcHJvZmlsZXMiOwoKZXhwb3J0IHR5cGUgUHJvZmVzc2lvbmFsSGlzdG9yeSA9IHsKICBjb25maXJtZWRBcHBvaW50bWVudHM6IG51bWJlcjsKICBkaWZmZXJlbnRDbGllbnRzOiBudW1iZXI7CiAgYWN0aXZlU2luY2U6IHN0cmluZyB8IG51bGw7CiAgc3RhcnRpbmdQcmljZTogbnVtYmVyIHwgbnVsbDsKfTsKCmNvbnN0IEVNUFRZX0hJU1RPUlk6IFByb2Zlc3Npb25hbEhpc3RvcnkgPSB7CiAgY29uZmlybWVkQXBwb2ludG1lbnRzOiAwLAogIGRpZmZlcmVudENsaWVudHM6IDAsCiAgYWN0aXZlU2luY2U6IG51bGwsCiAgc3RhcnRpbmdQcmljZTogbnVsbCwKfTsKCi8vIFVJIGZpeHR1cmVzIG9ubHkuIFJlYWwgcHJvZmlsZXMgaGF2ZSBubyBjb25maXJtZWQtYXBwb2ludG1lbnQgYmFja2VuZCB5ZXQuCmNvbnN0IERFTU9fSElTVE9SWTogUmVjb3JkPHN0cmluZywgUHJvZmVzc2lvbmFsSGlzdG9yeT4gPSB7CiAgIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMSI6IHsgY29uZmlybWVkQXBwb2ludG1lbnRzOiA0MiwgZGlmZmVyZW50Q2xpZW50czogMzEsIGFjdGl2ZVNpbmNlOiAibWFyLzI1Iiwgc3RhcnRpbmdQcmljZTogNjAgfSwKICAiMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAyIjogeyBjb25maXJtZWRBcHBvaW50bWVudHM6IDU2LCBkaWZmZXJlbnRDbGllbnRzOiA0MCwgYWN0aXZlU2luY2U6ICJmZXYvMjUiLCBzdGFydGluZ1ByaWNlOiA4MCB9LAogICIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDMiOiB7IGNvbmZpcm1lZEFwcG9pbnRtZW50czogMTgsIGRpZmZlcmVudENsaWVudHM6IDEyLCBhY3RpdmVTaW5jZTogImFici8yNSIsIHN0YXJ0aW5nUHJpY2U6IDM1IH0sCiAgIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwNCI6IHsgY29uZmlybWVkQXBwb2ludG1lbnRzOiA3MywgZGlmZmVyZW50Q2xpZW50czogNTEsIGFjdGl2ZVNpbmNlOiAiamFuLzI1Iiwgc3RhcnRpbmdQcmljZTogNTAgfSwKICAiMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDA3IjogeyBjb25maXJtZWRBcHBvaW50bWVudHM6IDI3LCBkaWZmZXJlbnRDbGllbnRzOiAxOSwgYWN0aXZlU2luY2U6ICJtYXIvMjUiLCBzdGFydGluZ1ByaWNlOiA3MCB9LAogICIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDgiOiB7IGNvbmZpcm1lZEFwcG9pbnRtZW50czogMzQsIGRpZmZlcmVudENsaWVudHM6IDI2LCBhY3RpdmVTaW5jZTogIm1hci8yNSIsIHN0YXJ0aW5nUHJpY2U6IDQwIH0sCiAgIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwOSI6IHsgY29uZmlybWVkQXBwb2ludG1lbnRzOiAxMiwgZGlmZmVyZW50Q2xpZW50czogOSwgYWN0aXZlU2luY2U6ICJhYnIvMjUiLCBzdGFydGluZ1ByaWNlOiA5MCB9LAogICIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMTAiOiB7IGNvbmZpcm1lZEFwcG9pbnRtZW50czogOCwgZGlmZmVyZW50Q2xpZW50czogNiwgYWN0aXZlU2luY2U6ICJtYWkvMjUiLCBzdGFydGluZ1ByaWNlOiAxMDAgfSwKfTsKCmV4cG9ydCBmdW5jdGlvbiBpc05ld09uQ29uZmlhKHJldmlld0NvdW50OiBudW1iZXIpIHsKICByZXR1cm4gcmV2aWV3Q291bnQgPCAzOwp9CgpleHBvcnQgZnVuY3Rpb24gcHJvZmVzc2lvbmFsSGlzdG9yeShpZDogc3RyaW5nIHwgbnVsbCB8IHVuZGVmaW5lZCk6IFByb2Zlc3Npb25hbEhpc3RvcnkgewogIGlmICghaWQgfHwgIWlzRGVtb1Byb2ZpbGUoaWQpKSByZXR1cm4gRU1QVFlfSElTVE9SWTsKICByZXR1cm4gREVNT19ISVNUT1JZW2lkXSA/PyBFTVBUWV9ISVNUT1JZOwp9Cg==
+import { isDemoProfile } from "@/lib/demo-profiles";
+
+export type ProfessionalHistory = {
+  confirmedAppointments: number;
+  differentClients: number;
+  activeSince: string | null;
+  startingPrice: number | null;
+};
+
+const EMPTY_HISTORY: ProfessionalHistory = {
+  confirmedAppointments: 0,
+  differentClients: 0,
+  activeSince: null,
+  startingPrice: null,
+};
+
+// UI fixtures only. Real profiles have no confirmed-appointment backend yet.
+const DEMO_HISTORY: Record<string, ProfessionalHistory> = {
+  "00000000-0000-0000-0000-000000000001": { confirmedAppointments: 42, differentClients: 31, activeSince: "mar/25", startingPrice: 60 },
+  "00000000-0000-0000-0000-000000000002": { confirmedAppointments: 56, differentClients: 40, activeSince: "fev/25", startingPrice: 80 },
+  "00000000-0000-0000-0000-000000000003": { confirmedAppointments: 18, differentClients: 12, activeSince: "abr/25", startingPrice: 35 },
+  "00000000-0000-0000-0000-000000000004": { confirmedAppointments: 73, differentClients: 51, activeSince: "jan/25", startingPrice: 50 },
+  "00000000-0000-0000-0000-000000000007": { confirmedAppointments: 27, differentClients: 19, activeSince: "mar/25", startingPrice: 70 },
+  "00000000-0000-0000-0000-000000000008": { confirmedAppointments: 34, differentClients: 26, activeSince: "mar/25", startingPrice: 40 },
+  "00000000-0000-0000-0000-000000000009": { confirmedAppointments: 12, differentClients: 9, activeSince: "abr/25", startingPrice: 90 },
+  "00000000-0000-0000-0000-000000000010": { confirmedAppointments: 8, differentClients: 6, activeSince: "mai/25", startingPrice: 100 },
+};
+
+export function isNewOnConfia(reviewCount: number) {
+  return reviewCount < 3;
+}
+
+export function professionalHistory(id: string | null | undefined): ProfessionalHistory {
+  if (!id || !isDemoProfile(id)) return EMPTY_HISTORY;
+  return DEMO_HISTORY[id] ?? EMPTY_HISTORY;
+}

@@ -1,1 +1,24 @@
-aW1wb3J0IHsgU3RhciB9IGZyb20gImx1Y2lkZS1yZWFjdCI7CmltcG9ydCB7IGNuIH0gZnJvbSAiQC9saWIvdXRpbHMiOwoKZXhwb3J0IGZ1bmN0aW9uIFN0YXJzKHsgdmFsdWUsIHNpemUgPSAxNiwgb25DaGFuZ2UgfTogeyB2YWx1ZTogbnVtYmVyOyBzaXplPzogbnVtYmVyOyBvbkNoYW5nZT86ICh2OiBudW1iZXIpID0+IHZvaWQgfSkgewogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0iZmxleCBpdGVtcy1jZW50ZXIgZ2FwLTAuNSIgcm9sZT17b25DaGFuZ2UgPyAiZ3JvdXAiIDogImltZyJ9IGFyaWEtbGFiZWw9e29uQ2hhbmdlID8gIkVzY29saGEgdW1hIG5vdGEgZGUgMSBhIDUiIDogYCR7TWF0aC5yb3VuZCh2YWx1ZSl9IGRlIDVgfT4KICAgICAge1sxLCAyLCAzLCA0LCA1XS5tYXAoKG4pID0+IHsKICAgICAgICBjb25zdCBpY29uID0gKAogICAgICAgICAgPFN0YXIKICAgICAgICAgICAgc3R5bGU9e3sgd2lkdGg6IHNpemUsIGhlaWdodDogc2l6ZSB9fQogICAgICAgICAgICBjbGFzc05hbWU9e2NuKG4gPD0gTWF0aC5yb3VuZCh2YWx1ZSkgPyAiZmlsbC1oaWdobGlnaHQgdGV4dC1oaWdobGlnaHQiIDogInRleHQtYm9yZGVyIil9CiAgICAgICAgICAvPgogICAgICAgICk7CiAgICAgICAgcmV0dXJuIG9uQ2hhbmdlID8gKAogICAgICAgICAgPGJ1dHRvbiBrZXk9e259IHR5cGU9ImJ1dHRvbiIgYXJpYS1sYWJlbD17YCR7bn0gZXN0cmVsYSR7biA+IDEgPyAicyIgOiAiIn1gfSBvbkNsaWNrPXsoKSA9PiBvbkNoYW5nZShuKX0gY2xhc3NOYW1lPSJwLTEiPgogICAgICAgICAgICB7aWNvbn0KICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICkgOiAoCiAgICAgICAgICA8c3BhbiBrZXk9e259PntpY29ufTwvc3Bhbj4KICAgICAgICApOwogICAgICB9KX0KICAgIDwvZGl2PgogICk7Cn0K
+import { Star } from "lucide-react";
+import { cn } from "@/lib/utils";
+
+export function Stars({ value, size = 16, onChange }: { value: number; size?: number; onChange?: (v: number) => void }) {
+  return (
+    <div className="flex items-center gap-0.5" role={onChange ? "group" : "img"} aria-label={onChange ? "Escolha uma nota de 1 a 5" : `${Math.round(value)} de 5`}>
+      {[1, 2, 3, 4, 5].map((n) => {
+        const icon = (
+          <Star
+            style={{ width: size, height: size }}
+            className={cn(n <= Math.round(value) ? "fill-highlight text-highlight" : "text-border")}
+          />
+        );
+        return onChange ? (
+          <button key={n} type="button" aria-label={`${n} estrela${n > 1 ? "s" : ""}`} onClick={() => onChange(n)} className="p-1">
+            {icon}
+          </button>
+        ) : (
+          <span key={n}>{icon}</span>
+        );
+      })}
+    </div>
+  );
+}

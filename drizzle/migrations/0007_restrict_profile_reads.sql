@@ -1,1 +1,7 @@
-RFJPUCBQT0xJQ1kgSUYgRVhJU1RTICJwcm9maWxlcyBwdWJsaWMgcmVhZCIgT04gcHVibGljLnByb2ZpbGVzOwpDUkVBVEUgUE9MSUNZICJwcm9maWxlcyBsaXN0ZWQgcmVhZCIgT04gcHVibGljLnByb2ZpbGVzIEZPUiBTRUxFQ1QgVE8gYW5vbiwgYXV0aGVudGljYXRlZApVU0lORyAoCiAgaXNfcHJvdmlkZXIKICBPUiBpZCA9IChTRUxFQ1QgYXV0aC51aWQoKSkKICBPUiBFWElTVFMgKFNFTEVDVCAxIEZST00gcHVibGljLnJldmlld3MgciBXSEVSRSByLmF1dGhvcl9pZCA9IHByb2ZpbGVzLmlkKQopOw==
+DROP POLICY IF EXISTS "profiles public read" ON public.profiles;
+CREATE POLICY "profiles listed read" ON public.profiles FOR SELECT TO anon, authenticated
+USING (
+  is_provider
+  OR id = (SELECT auth.uid())
+  OR EXISTS (SELECT 1 FROM public.reviews r WHERE r.author_id = profiles.id)
+);

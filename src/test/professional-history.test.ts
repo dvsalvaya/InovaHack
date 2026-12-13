@@ -1,1 +1,21 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyBpc05ld09uQ29uZmlhLCBwcm9mZXNzaW9uYWxIaXN0b3J5IH0gZnJvbSAiQC9saWIvcHJvZmVzc2lvbmFsLWhpc3RvcnkiOwoKY29uc3QgSkVTU0lDQSA9ICIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDEiOwpjb25zdCBSRUFMID0gIjJiNjFmMTk4LWQxMGYtNDhlNS05ZTQ1LTY4N2NjMTJkMDIyMSI7CgpkZXNjcmliZSgiaGlzdMOzcmljbyBkZSBkZW1vbnN0cmHDp8OjbyIsICgpID0+IHsKICBpdCgibW9zdHJhIE5vdmEgbm8gQ29uZmlhIHNvbWVudGUgcXVhbmRvIGjDoSBtZW5vcyBkZSAzIGF2YWxpYcOnw7VlcyIsICgpID0+IHsKICAgIGV4cGVjdChpc05ld09uQ29uZmlhKDEpKS50b0JlKHRydWUpOwogICAgZXhwZWN0KGlzTmV3T25Db25maWEoMikpLnRvQmUodHJ1ZSk7CiAgICBleHBlY3QoaXNOZXdPbkNvbmZpYSgzKSkudG9CZShmYWxzZSk7CiAgICBleHBlY3QoaXNOZXdPbkNvbmZpYSgxMikpLnRvQmUoZmFsc2UpOwogIH0pOwoKICBpdCgidXNhIG9zIDQyIGF0ZW5kaW1lbnRvcyBmaWN0w61jaW9zIGRlIErDqXNzaWNhIGUgbsOjbyBpbnZlbnRhIGhpc3TDs3JpY28gcmVhbCIsICgpID0+IHsKICAgIGV4cGVjdChwcm9mZXNzaW9uYWxIaXN0b3J5KEpFU1NJQ0EpLmNvbmZpcm1lZEFwcG9pbnRtZW50cykudG9CZSg0Mik7CiAgICBleHBlY3QocHJvZmVzc2lvbmFsSGlzdG9yeShKRVNTSUNBKS5kaWZmZXJlbnRDbGllbnRzKS50b0JlKDMxKTsKICAgIGV4cGVjdChwcm9mZXNzaW9uYWxIaXN0b3J5KFJFQUwpLmNvbmZpcm1lZEFwcG9pbnRtZW50cykudG9CZSgwKTsKICAgIGV4cGVjdChwcm9mZXNzaW9uYWxIaXN0b3J5KFJFQUwpLmFjdGl2ZVNpbmNlKS50b0JlTnVsbCgpOwogIH0pOwp9KTsK
+import { describe, expect, it } from "vitest";
+import { isNewOnConfia, professionalHistory } from "@/lib/professional-history";
+
+const JESSICA = "00000000-0000-0000-0000-000000000001";
+const REAL = "2b61f198-d10f-48e5-9e45-687cc12d0221";
+
+describe("histórico de demonstração", () => {
+  it("mostra Nova no Confia somente quando há menos de 3 avaliações", () => {
+    expect(isNewOnConfia(1)).toBe(true);
+    expect(isNewOnConfia(2)).toBe(true);
+    expect(isNewOnConfia(3)).toBe(false);
+    expect(isNewOnConfia(12)).toBe(false);
+  });
+
+  it("usa os 42 atendimentos fictícios de Jéssica e não inventa histórico real", () => {
+    expect(professionalHistory(JESSICA).confirmedAppointments).toBe(42);
+    expect(professionalHistory(JESSICA).differentClients).toBe(31);
+    expect(professionalHistory(REAL).confirmedAppointments).toBe(0);
+    expect(professionalHistory(REAL).activeSince).toBeNull();
+  });
+});

@@ -1,1 +1,24 @@
-Y3JlYXRlIHBvbGljeSAiYXZhdGFycyBvd24gaW5zZXJ0IiBvbiBzdG9yYWdlLm9iamVjdHMgZm9yIGluc2VydCB0byBhdXRoZW50aWNhdGVkIHdpdGggY2hlY2sgKAogIGJ1Y2tldF9pZCA9ICdhdmF0YXJzJwogIGFuZCAoc3RvcmFnZS5mb2xkZXJuYW1lKG5hbWUpKVsxXSA9IChzZWxlY3QgYXV0aC51aWQoKSk6OnRleHQKKTsKCmNyZWF0ZSBwb2xpY3kgImF2YXRhcnMgb3duIHVwZGF0ZSIgb24gc3RvcmFnZS5vYmplY3RzIGZvciB1cGRhdGUgdG8gYXV0aGVudGljYXRlZAogIHVzaW5nICgKICAgIGJ1Y2tldF9pZCA9ICdhdmF0YXJzJwogICAgYW5kIChzdG9yYWdlLmZvbGRlcm5hbWUobmFtZSkpWzFdID0gKHNlbGVjdCBhdXRoLnVpZCgpKTo6dGV4dAogICkKICB3aXRoIGNoZWNrICgKICAgIGJ1Y2tldF9pZCA9ICdhdmF0YXJzJwogICAgYW5kIChzdG9yYWdlLmZvbGRlcm5hbWUobmFtZSkpWzFdID0gKHNlbGVjdCBhdXRoLnVpZCgpKTo6dGV4dAogICk7CgpjcmVhdGUgcG9saWN5ICJhdmF0YXJzIG93biBkZWxldGUiIG9uIHN0b3JhZ2Uub2JqZWN0cyBmb3IgZGVsZXRlIHRvIGF1dGhlbnRpY2F0ZWQgdXNpbmcgKAogIGJ1Y2tldF9pZCA9ICdhdmF0YXJzJwogIGFuZCAoc3RvcmFnZS5mb2xkZXJuYW1lKG5hbWUpKVsxXSA9IChzZWxlY3QgYXV0aC51aWQoKSk6OnRleHQKKTsKCmNyZWF0ZSBwb2xpY3kgImF2YXRhcnMgb3duIHJlYWQiIG9uIHN0b3JhZ2Uub2JqZWN0cyBmb3Igc2VsZWN0IHRvIGF1dGhlbnRpY2F0ZWQgdXNpbmcgKAogIGJ1Y2tldF9pZCA9ICdhdmF0YXJzJwogIGFuZCAoc3RvcmFnZS5mb2xkZXJuYW1lKG5hbWUpKVsxXSA9IChzZWxlY3QgYXV0aC51aWQoKSk6OnRleHQKKTs=
+create policy "avatars own insert" on storage.objects for insert to authenticated with check (
+  bucket_id = 'avatars'
+  and (storage.foldername(name))[1] = (select auth.uid())::text
+);
+
+create policy "avatars own update" on storage.objects for update to authenticated
+  using (
+    bucket_id = 'avatars'
+    and (storage.foldername(name))[1] = (select auth.uid())::text
+  )
+  with check (
+    bucket_id = 'avatars'
+    and (storage.foldername(name))[1] = (select auth.uid())::text
+  );
+
+create policy "avatars own delete" on storage.objects for delete to authenticated using (
+  bucket_id = 'avatars'
+  and (storage.foldername(name))[1] = (select auth.uid())::text
+);
+
+create policy "avatars own read" on storage.objects for select to authenticated using (
+  bucket_id = 'avatars'
+  and (storage.foldername(name))[1] = (select auth.uid())::text
+);

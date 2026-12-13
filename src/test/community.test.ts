@@ -1,1 +1,24 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyByZXBseVNjaGVtYSwgdG9waWNTY2hlbWEgfSBmcm9tICJAL2xpYi9jb21tdW5pdHkiOwoKZGVzY3JpYmUoIkNvbnZlcnNhcyBkYSBjb211bmlkYWRlIiwgKCkgPT4gewogIGNvbnN0IHZhbGlkID0geyB0aXRsZTogIkNvbW8gY29icmFyIG1ldSBzZXJ2acOnbz8iLCBhcmVhOiAiTWFuaWN1cmUiLCBib2R5OiAiUXVlcm8gYXByZW5kZXIgYSBjYWxjdWxhciBvIHZhbG9yIGRvIG1ldSB0cmFiYWxoby4iIH07CiAgaXQoInBlcm1pdGUgcGVkaXIgYWp1ZGEgaW5mb3JtYW5kbyB0w610dWxvLCDDoXJlYSBlIGNvbnRleHRvIiwgKCkgPT4gewogICAgZXhwZWN0KHRvcGljU2NoZW1hLnBhcnNlKHZhbGlkKSkudG9FcXVhbCh2YWxpZCk7CiAgICBleHBlY3QodG9waWNTY2hlbWEuc2FmZVBhcnNlKHsgLi4udmFsaWQsIHRpdGxlOiAiIiB9KS5zdWNjZXNzKS50b0JlKGZhbHNlKTsKICAgIGV4cGVjdCh0b3BpY1NjaGVtYS5zYWZlUGFyc2UoeyAuLi52YWxpZCwgYXJlYTogIiAiIH0pLnN1Y2Nlc3MpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KHRvcGljU2NoZW1hLnNhZmVQYXJzZSh7IC4uLnZhbGlkLCBib2R5OiAiICIgfSkuc3VjY2VzcykudG9CZShmYWxzZSk7CiAgfSk7CiAgaXQoImxpbWl0YSBvIHRhbWFuaG8gZGEgY29udmVyc2EiLCAoKSA9PiB7CiAgICBleHBlY3QodG9waWNTY2hlbWEuc2FmZVBhcnNlKHsgLi4udmFsaWQsIHRpdGxlOiAiYSIucmVwZWF0KDEyMSkgfSkuc3VjY2VzcykudG9CZShmYWxzZSk7CiAgICBleHBlY3QodG9waWNTY2hlbWEuc2FmZVBhcnNlKHsgLi4udmFsaWQsIGFyZWE6ICJhIi5yZXBlYXQoNjEpIH0pLnN1Y2Nlc3MpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KHRvcGljU2NoZW1hLnNhZmVQYXJzZSh7IC4uLnZhbGlkLCBib2R5OiAiYSIucmVwZWF0KDMwMDEpIH0pLnN1Y2Nlc3MpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KHRvcGljU2NoZW1hLnNhZmVQYXJzZSh7IC4uLnZhbGlkLCBib2R5OiAiYSIucmVwZWF0KDMwMDApIH0pLnN1Y2Nlc3MpLnRvQmUodHJ1ZSk7CiAgfSk7CiAgaXQoInBlcm1pdGUgY29tcGFydGlsaGFyIHJlc3Bvc3RhcywgbWFzIG7Do28gbWVuc2FnZW5zIHZhemlhcyIsICgpID0+IHsKICAgIGV4cGVjdChyZXBseVNjaGVtYS5wYXJzZSgiICBTb21lIG8gbWF0ZXJpYWwgZSBzZXUgdGVtcG8uICAiKSkudG9CZSgiU29tZSBvIG1hdGVyaWFsIGUgc2V1IHRlbXBvLiIpOwogICAgZXhwZWN0KHJlcGx5U2NoZW1hLnNhZmVQYXJzZSgiICIpLnN1Y2Nlc3MpLnRvQmUoZmFsc2UpOwogICAgZXhwZWN0KHJlcGx5U2NoZW1hLnNhZmVQYXJzZSgiYSIucmVwZWF0KDMwMDApKS5zdWNjZXNzKS50b0JlKHRydWUpOwogICAgZXhwZWN0KHJlcGx5U2NoZW1hLnNhZmVQYXJzZSgiYSIucmVwZWF0KDMwMDEpKS5zdWNjZXNzKS50b0JlKGZhbHNlKTsKICB9KTsKfSk7Cg==
+import { describe, expect, it } from "vitest";
+import { replySchema, topicSchema } from "@/lib/community";
+
+describe("Conversas da comunidade", () => {
+  const valid = { title: "Como cobrar meu serviço?", area: "Manicure", body: "Quero aprender a calcular o valor do meu trabalho." };
+  it("permite pedir ajuda informando título, área e contexto", () => {
+    expect(topicSchema.parse(valid)).toEqual(valid);
+    expect(topicSchema.safeParse({ ...valid, title: "" }).success).toBe(false);
+    expect(topicSchema.safeParse({ ...valid, area: " " }).success).toBe(false);
+    expect(topicSchema.safeParse({ ...valid, body: " " }).success).toBe(false);
+  });
+  it("limita o tamanho da conversa", () => {
+    expect(topicSchema.safeParse({ ...valid, title: "a".repeat(121) }).success).toBe(false);
+    expect(topicSchema.safeParse({ ...valid, area: "a".repeat(61) }).success).toBe(false);
+    expect(topicSchema.safeParse({ ...valid, body: "a".repeat(3001) }).success).toBe(false);
+    expect(topicSchema.safeParse({ ...valid, body: "a".repeat(3000) }).success).toBe(true);
+  });
+  it("permite compartilhar respostas, mas não mensagens vazias", () => {
+    expect(replySchema.parse("  Some o material e seu tempo.  ")).toBe("Some o material e seu tempo.");
+    expect(replySchema.safeParse(" ").success).toBe(false);
+    expect(replySchema.safeParse("a".repeat(3000)).success).toBe(true);
+    expect(replySchema.safeParse("a".repeat(3001)).success).toBe(false);
+  });
+});

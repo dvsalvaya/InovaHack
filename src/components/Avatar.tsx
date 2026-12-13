@@ -1,1 +1,9 @@
-ZXhwb3J0IGZ1bmN0aW9uIFBlcnNvbkF2YXRhcih7IG5hbWUsIHVybCwgc2l6ZSA9IDU2IH06IHsgbmFtZTogc3RyaW5nOyB1cmw/OiBzdHJpbmcgfCBudWxsOyBzaXplPzogbnVtYmVyIH0pIHsKICBjb25zdCBpbml0aWFscyA9IG5hbWUuc3BsaXQoIiAiKS5maWx0ZXIoQm9vbGVhbikuc2xpY2UoMCwgMikubWFwKCh3KSA9PiB3WzBdPy50b1VwcGVyQ2FzZSgpID8/ICIiKS5qb2luKCIiKSB8fCAiPyI7CiAgaWYgKHVybCkgcmV0dXJuIDxpbWcgc3JjPXt1cmx9IGFsdD17bmFtZX0gd2lkdGg9e3NpemV9IGhlaWdodD17c2l6ZX0gY2xhc3NOYW1lPSJzaHJpbmstMCByb3VuZGVkLWZ1bGwgb2JqZWN0LWNvdmVyIiBzdHlsZT17eyB3aWR0aDogc2l6ZSwgaGVpZ2h0OiBzaXplIH19IC8+OwogIHJldHVybiAoCiAgICA8ZGl2IGFyaWEtaGlkZGVuPSJ0cnVlIiBjbGFzc05hbWU9ImZsZXggc2hyaW5rLTAgaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyIHJvdW5kZWQtZnVsbCBiZy1zZWNvbmRhcnkgZm9udC1kaXNwbGF5IGZvbnQtYm9sZCB0ZXh0LXNlY29uZGFyeS1mb3JlZ3JvdW5kIiBzdHlsZT17eyB3aWR0aDogc2l6ZSwgaGVpZ2h0OiBzaXplLCBmb250U2l6ZTogc2l6ZSAvIDIuNiB9fT4KICAgICAge2luaXRpYWxzfQogICAgPC9kaXY+CiAgKTsKfQo=
+export function PersonAvatar({ name, url, size = 56 }: { name: string; url?: string | null; size?: number }) {
+  const initials = name.split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase() ?? "").join("") || "?";
+  if (url) return <img src={url} alt={name} width={size} height={size} className="shrink-0 rounded-full object-cover" style={{ width: size, height: size }} />;
+  return (
+    <div aria-hidden="true" className="flex shrink-0 items-center justify-center rounded-full bg-secondary font-display font-bold text-secondary-foreground" style={{ width: size, height: size, fontSize: size / 2.6 }}>
+      {initials}
+    </div>
+  );
+}

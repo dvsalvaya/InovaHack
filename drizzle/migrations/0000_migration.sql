@@ -1,1 +1,74 @@
-Y3JlYXRlIHRhYmxlIHB1YmxpYy5wcm9maWxlcyAoCiAgaWQgdXVpZCBwcmltYXJ5IGtleSBkZWZhdWx0IGdlbl9yYW5kb21fdXVpZCgpLAogIGRpc3BsYXlfbmFtZSB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycgY2hlY2sgKGNoYXJfbGVuZ3RoKGRpc3BsYXlfbmFtZSkgPD0gODApLAogIGF2YXRhcl91cmwgdGV4dCwKICBwcm9mZXNzaW9uIHRleHQgY2hlY2sgKGNoYXJfbGVuZ3RoKHByb2Zlc3Npb24pIDw9IDgwKSwKICBuZWlnaGJvcmhvb2QgdGV4dCBjaGVjayAoY2hhcl9sZW5ndGgobmVpZ2hib3Job29kKSA8PSA4MCksCiAgY2l0eSB0ZXh0IGNoZWNrIChjaGFyX2xlbmd0aChjaXR5KSA8PSA4MCksCiAgYmlvIHRleHQgY2hlY2sgKGNoYXJfbGVuZ3RoKGJpbykgPD0gMTAwMCksCiAgd2hhdHNhcHAgdGV4dCBjaGVjayAoY2hhcl9sZW5ndGgod2hhdHNhcHApIDw9IDIwKSwKICBwYXltZW50X21ldGhvZHMgdGV4dFtdIG5vdCBudWxsIGRlZmF1bHQgJ3t9JyBjaGVjayAocGF5bWVudF9tZXRob2RzIDxAIGFycmF5WydkaW5oZWlybycsJ2RlYml0bycsJ3BpeCcsJ2FyYXJpYm9pYSddOjp0ZXh0W10pLAogIGlzX3Byb3ZpZGVyIGJvb2xlYW4gbm90IG51bGwgZGVmYXVsdCBmYWxzZSwKICBjcmVhdGVkX2F0IHRpbWVzdGFtcHR6IG5vdCBudWxsIGRlZmF1bHQgbm93KCkKKTsKYWx0ZXIgdGFibGUgcHVibGljLnByb2ZpbGVzIGVuYWJsZSByb3cgbGV2ZWwgc2VjdXJpdHk7CmdyYW50IHNlbGVjdCBvbiBwdWJsaWMucHJvZmlsZXMgdG8gYW5vbiwgYXV0aGVudGljYXRlZDsKZ3JhbnQgaW5zZXJ0LCB1cGRhdGUgb24gcHVibGljLnByb2ZpbGVzIHRvIGF1dGhlbnRpY2F0ZWQ7CmNyZWF0ZSBwb2xpY3kgInByb2ZpbGVzIHB1YmxpYyByZWFkIiBvbiBwdWJsaWMucHJvZmlsZXMgZm9yIHNlbGVjdCB0byBhbm9uLCBhdXRoZW50aWNhdGVkIHVzaW5nICh0cnVlKTsKY3JlYXRlIHBvbGljeSAicHJvZmlsZXMgb3duIGluc2VydCIgb24gcHVibGljLnByb2ZpbGVzIGZvciBpbnNlcnQgdG8gYXV0aGVudGljYXRlZCB3aXRoIGNoZWNrIChpZCA9IChzZWxlY3QgYXV0aC51aWQoKSkpOwpjcmVhdGUgcG9saWN5ICJwcm9maWxlcyBvd24gdXBkYXRlIiBvbiBwdWJsaWMucHJvZmlsZXMgZm9yIHVwZGF0ZSB0byBhdXRoZW50aWNhdGVkIHVzaW5nIChpZCA9IChzZWxlY3QgYXV0aC51aWQoKSkpIHdpdGggY2hlY2sgKGlkID0gKHNlbGVjdCBhdXRoLnVpZCgpKSk7CgpjcmVhdGUgdGFibGUgcHVibGljLnJldmlld3MgKAogIGlkIHV1aWQgcHJpbWFyeSBrZXkgZGVmYXVsdCBnZW5fcmFuZG9tX3V1aWQoKSwKICBwcm92aWRlcl9pZCB1dWlkIG5vdCBudWxsIHJlZmVyZW5jZXMgcHVibGljLnByb2ZpbGVzKGlkKSBvbiBkZWxldGUgY2FzY2FkZSwKICBhdXRob3JfaWQgdXVpZCBub3QgbnVsbCByZWZlcmVuY2VzIHB1YmxpYy5wcm9maWxlcyhpZCkgb24gZGVsZXRlIGNhc2NhZGUsCiAgcmF0aW5nIGludCBub3QgbnVsbCBjaGVjayAocmF0aW5nIGJldHdlZW4gMSBhbmQgNSksCiAgY29tbWVudCB0ZXh0IG5vdCBudWxsIGRlZmF1bHQgJycgY2hlY2sgKGNoYXJfbGVuZ3RoKGNvbW1lbnQpIDw9IDEwMDApLAogIGNyZWF0ZWRfYXQgdGltZXN0YW1wdHogbm90IG51bGwgZGVmYXVsdCBub3coKSwKICB1bmlxdWUgKHByb3ZpZGVyX2lkLCBhdXRob3JfaWQpLAogIGNoZWNrIChwcm92aWRlcl9pZCA8PiBhdXRob3JfaWQpCik7CmNyZWF0ZSBpbmRleCByZXZpZXdzX3Byb3ZpZGVyX2NyZWF0ZWQgb24gcHVibGljLnJldmlld3MgKHByb3ZpZGVyX2lkLCBjcmVhdGVkX2F0IGRlc2MpOwpjcmVhdGUgaW5kZXggcmV2aWV3c19hdXRob3Igb24gcHVibGljLnJldmlld3MgKGF1dGhvcl9pZCk7CmFsdGVyIHRhYmxlIHB1YmxpYy5yZXZpZXdzIGVuYWJsZSByb3cgbGV2ZWwgc2VjdXJpdHk7CmdyYW50IHNlbGVjdCBvbiBwdWJsaWMucmV2aWV3cyB0byBhbm9uLCBhdXRoZW50aWNhdGVkOwpncmFudCBpbnNlcnQsIHVwZGF0ZSwgZGVsZXRlIG9uIHB1YmxpYy5yZXZpZXdzIHRvIGF1dGhlbnRpY2F0ZWQ7CmNyZWF0ZSBwb2xpY3kgInJldmlld3MgcHVibGljIHJlYWQiIG9uIHB1YmxpYy5yZXZpZXdzIGZvciBzZWxlY3QgdG8gYW5vbiwgYXV0aGVudGljYXRlZCB1c2luZyAodHJ1ZSk7CmNyZWF0ZSBwb2xpY3kgInJldmlld3Mgb3duIGluc2VydCIgb24gcHVibGljLnJldmlld3MgZm9yIGluc2VydCB0byBhdXRoZW50aWNhdGVkIHdpdGggY2hlY2sgKGF1dGhvcl9pZCA9IChzZWxlY3QgYXV0aC51aWQoKSkpOwpjcmVhdGUgcG9saWN5ICJyZXZpZXdzIG93biB1cGRhdGUiIG9uIHB1YmxpYy5yZXZpZXdzIGZvciB1cGRhdGUgdG8gYXV0aGVudGljYXRlZCB1c2luZyAoYXV0aG9yX2lkID0gKHNlbGVjdCBhdXRoLnVpZCgpKSkgd2l0aCBjaGVjayAoYXV0aG9yX2lkID0gKHNlbGVjdCBhdXRoLnVpZCgpKSk7CmNyZWF0ZSBwb2xpY3kgInJldmlld3Mgb3duIGRlbGV0ZSIgb24gcHVibGljLnJldmlld3MgZm9yIGRlbGV0ZSB0byBhdXRoZW50aWNhdGVkIHVzaW5nIChhdXRob3JfaWQgPSAoc2VsZWN0IGF1dGgudWlkKCkpKTsKCmNyZWF0ZSB2aWV3IHB1YmxpYy5wcm92aWRlcl9jYXJkcyB3aXRoIChzZWN1cml0eV9pbnZva2VyID0gdHJ1ZSkgYXMKc2VsZWN0IHAuaWQsIHAuZGlzcGxheV9uYW1lLCBwLmF2YXRhcl91cmwsIHAucHJvZmVzc2lvbiwgcC5uZWlnaGJvcmhvb2QsIHAuY2l0eSwgcC5iaW8sIHAucGF5bWVudF9tZXRob2RzLCBwLmNyZWF0ZWRfYXQsCiAgY29hbGVzY2Uocm91bmQoYXZnKHIucmF0aW5nKTo6bnVtZXJpYywgMSksIDApOjpmbG9hdCBhcyBhdmdfcmF0aW5nLCBjb3VudChyLmlkKTo6aW50IGFzIHJldmlld19jb3VudApmcm9tIHB1YmxpYy5wcm9maWxlcyBwIGxlZnQgam9pbiBwdWJsaWMucmV2aWV3cyByIG9uIHIucHJvdmlkZXJfaWQgPSBwLmlkCndoZXJlIHAuaXNfcHJvdmlkZXIgZ3JvdXAgYnkgcC5pZDsKZ3JhbnQgc2VsZWN0IG9uIHB1YmxpYy5wcm92aWRlcl9jYXJkcyB0byBhbm9uLCBhdXRoZW50aWNhdGVkOwoKY3JlYXRlIGZ1bmN0aW9uIHB1YmxpYy5oYW5kbGVfbmV3X3VzZXIoKSByZXR1cm5zIHRyaWdnZXIgbGFuZ3VhZ2UgcGxwZ3NxbCBzZWN1cml0eSBkZWZpbmVyIHNldCBzZWFyY2hfcGF0aCA9IHB1YmxpYyBhcyAkJApiZWdpbgogIGluc2VydCBpbnRvIHB1YmxpYy5wcm9maWxlcyAoaWQsIGRpc3BsYXlfbmFtZSwgYXZhdGFyX3VybCkKICB2YWx1ZXMgKG5ldy5pZCwgbGVmdChjb2FsZXNjZShuZXcucmF3X3VzZXJfbWV0YV9kYXRhLT4+J2Z1bGxfbmFtZScsIG5ldy5yYXdfdXNlcl9tZXRhX2RhdGEtPj4nbmFtZScsIHNwbGl0X3BhcnQobmV3LmVtYWlsLCdAJywxKSwgJycpLCA4MCksIG5ldy5yYXdfdXNlcl9tZXRhX2RhdGEtPj4nYXZhdGFyX3VybCcpOwogIHJldHVybiBuZXc7CmVuZCAkJDsKcmV2b2tlIGV4ZWN1dGUgb24gZnVuY3Rpb24gcHVibGljLmhhbmRsZV9uZXdfdXNlcigpIGZyb20gcHVibGljLCBhbm9uLCBhdXRoZW50aWNhdGVkOwpjcmVhdGUgdHJpZ2dlciBvbl9hdXRoX3VzZXJfY3JlYXRlZCBhZnRlciBpbnNlcnQgb24gYXV0aC51c2VycyBmb3IgZWFjaCByb3cgZXhlY3V0ZSBmdW5jdGlvbiBwdWJsaWMuaGFuZGxlX25ld191c2VyKCk7CgpjcmVhdGUgZnVuY3Rpb24gcHVibGljLmhhbmRsZV9kZWxldGVkX3VzZXIoKSByZXR1cm5zIHRyaWdnZXIgbGFuZ3VhZ2UgcGxwZ3NxbCBzZWN1cml0eSBkZWZpbmVyIHNldCBzZWFyY2hfcGF0aCA9IHB1YmxpYyBhcyAkJApiZWdpbiBkZWxldGUgZnJvbSBwdWJsaWMucHJvZmlsZXMgd2hlcmUgaWQgPSBvbGQuaWQ7IHJldHVybiBvbGQ7IGVuZCAkJDsKcmV2b2tlIGV4ZWN1dGUgb24gZnVuY3Rpb24gcHVibGljLmhhbmRsZV9kZWxldGVkX3VzZXIoKSBmcm9tIHB1YmxpYywgYW5vbiwgYXV0aGVudGljYXRlZDsKY3JlYXRlIHRyaWdnZXIgb25fYXV0aF91c2VyX2RlbGV0ZWQgYWZ0ZXIgZGVsZXRlIG9uIGF1dGgudXNlcnMgZm9yIGVhY2ggcm93IGV4ZWN1dGUgZnVuY3Rpb24gcHVibGljLmhhbmRsZV9kZWxldGVkX3VzZXIoKTsKCmluc2VydCBpbnRvIHB1YmxpYy5wcm9maWxlcyAoaWQsIGRpc3BsYXlfbmFtZSwgcHJvZmVzc2lvbiwgbmVpZ2hib3Job29kLCBjaXR5LCBiaW8sIHdoYXRzYXBwLCBwYXltZW50X21ldGhvZHMsIGlzX3Byb3ZpZGVyKSB2YWx1ZXMKKCcwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDEnLCdKw6lzc2ljYSBOYWlscycsJ01hbmljdXJlIGUgbmFpbCBkZXNpZ25lcicsJ1JvY2luaGEnLCdSaW8gZGUgSmFuZWlybycsJ1VuaGFzIGVtIGdlbCwgZmlicmEgZSBlc21hbHRhw6fDo28uIEF0ZW5kbyBlbSBjYXNhIG91IHZvdSBhdMOpIHZvY8OqLicsJzIxOTk5OTkwMDAxJywne3BpeCxkaW5oZWlyb30nLHRydWUpLAooJzAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMicsJ1RyYW7Dp2FzIGRhIERhbmRhcmEnLCdUcmFuY2lzdGEnLCdDb21wbGV4byBkbyBBbGVtw6NvJywnUmlvIGRlIEphbmVpcm8nLCdCb3ggYnJhaWRzLCBuYWfDtCBlIHR3aXN0LiAxMCBhbm9zIGRlIGV4cGVyacOqbmNpYS4nLCcyMTk5OTk5MDAwMicsJ3twaXgsZGluaGVpcm8sZGViaXRvfScsdHJ1ZSksCignMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAzJywnQmlhIFNvYnJhbmNlbGhhcycsJ0Rlc2lnbmVyIGRlIHNvYnJhbmNlbGhhJywnTW9ycm8gZG8gRXN0YWRvJywnTml0ZXLDs2knLCdEZXNpZ24gY29tIGhlbm5hIGUgYnJvdyBsYW1pbmF0aW9uLicsJzIxOTk5OTkwMDAzJywne2FyYXJpYm9pYSxwaXh9Jyx0cnVlKSwKKCcwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDQnLCdTYWzDo28gZGEgVGlhIE5laWRlJywnQ2FiZWxlaXJlaXJhJywnTWFyw6knLCdSaW8gZGUgSmFuZWlybycsJ0NvcnRlLCBlc2NvdmEsIHByb2dyZXNzaXZhIGUgY29sb3Jhw6fDo28uJywnMjE5OTk5OTAwMDQnLCd7ZGluaGVpcm8sZGViaXRvLHBpeH0nLHRydWUpLAooJzAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwNScsJ0NhcmxhIE1vcmFkb3JhJywnJywnUm9jaW5oYScsJ1JpbyBkZSBKYW5laXJvJywnJyxudWxsLCd7fScsZmFsc2UpLAooJzAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwNicsJ0Zlcm5hbmRhIE1vcmFkb3JhJywnJywnTWFyw6knLCdSaW8gZGUgSmFuZWlybycsJycsbnVsbCwne30nLGZhbHNlKTsKaW5zZXJ0IGludG8gcHVibGljLnJldmlld3MgKHByb3ZpZGVyX2lkLCBhdXRob3JfaWQsIHJhdGluZywgY29tbWVudCkgdmFsdWVzCignMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAxJywnMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDA1Jyw1LCdVbmhhIHBlcmZlaXRhLCBkdXJvdSAzIHNlbWFuYXMhIFN1cGVyIHBvbnR1YWwuJyksCignMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAxJywnMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDA2Jyw0LCdNdWl0byBjYXByaWNob3NhLCByZWNvbWVuZG8uJyksCignMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAyJywnMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDA2Jyw1LCdUcmFuw6dhIGxpbmRhIGUgbsOjbyBtYWNodWNvdS4nKSwKKCcwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDMnLCcwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDUnLDUsJ01lbGhvciBzb2JyYW5jZWxoYSBkbyBiYWlycm8uJyksCignMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDA0JywnMDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDA1Jyw0LCdBdGVuZGltZW50byDDs3RpbW8sIHByZcOnbyBqdXN0by4nKTs=
+create table public.profiles (
+  id uuid primary key default gen_random_uuid(),
+  display_name text not null default '' check (char_length(display_name) <= 80),
+  avatar_url text,
+  profession text check (char_length(profession) <= 80),
+  neighborhood text check (char_length(neighborhood) <= 80),
+  city text check (char_length(city) <= 80),
+  bio text check (char_length(bio) <= 1000),
+  whatsapp text check (char_length(whatsapp) <= 20),
+  payment_methods text[] not null default '{}' check (payment_methods <@ array['dinheiro','debito','pix','arariboia']::text[]),
+  is_provider boolean not null default false,
+  created_at timestamptz not null default now()
+);
+alter table public.profiles enable row level security;
+grant select on public.profiles to anon, authenticated;
+grant insert, update on public.profiles to authenticated;
+create policy "profiles public read" on public.profiles for select to anon, authenticated using (true);
+create policy "profiles own insert" on public.profiles for insert to authenticated with check (id = (select auth.uid()));
+create policy "profiles own update" on public.profiles for update to authenticated using (id = (select auth.uid())) with check (id = (select auth.uid()));
+
+create table public.reviews (
+  id uuid primary key default gen_random_uuid(),
+  provider_id uuid not null references public.profiles(id) on delete cascade,
+  author_id uuid not null references public.profiles(id) on delete cascade,
+  rating int not null check (rating between 1 and 5),
+  comment text not null default '' check (char_length(comment) <= 1000),
+  created_at timestamptz not null default now(),
+  unique (provider_id, author_id),
+  check (provider_id <> author_id)
+);
+create index reviews_provider_created on public.reviews (provider_id, created_at desc);
+create index reviews_author on public.reviews (author_id);
+alter table public.reviews enable row level security;
+grant select on public.reviews to anon, authenticated;
+grant insert, update, delete on public.reviews to authenticated;
+create policy "reviews public read" on public.reviews for select to anon, authenticated using (true);
+create policy "reviews own insert" on public.reviews for insert to authenticated with check (author_id = (select auth.uid()));
+create policy "reviews own update" on public.reviews for update to authenticated using (author_id = (select auth.uid())) with check (author_id = (select auth.uid()));
+create policy "reviews own delete" on public.reviews for delete to authenticated using (author_id = (select auth.uid()));
+
+create view public.provider_cards with (security_invoker = true) as
+select p.id, p.display_name, p.avatar_url, p.profession, p.neighborhood, p.city, p.bio, p.payment_methods, p.created_at,
+  coalesce(round(avg(r.rating)::numeric, 1), 0)::float as avg_rating, count(r.id)::int as review_count
+from public.profiles p left join public.reviews r on r.provider_id = p.id
+where p.is_provider group by p.id;
+grant select on public.provider_cards to anon, authenticated;
+
+create function public.handle_new_user() returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  insert into public.profiles (id, display_name, avatar_url)
+  values (new.id, left(coalesce(new.raw_user_meta_data->>'full_name', new.raw_user_meta_data->>'name', split_part(new.email,'@',1), ''), 80), new.raw_user_meta_data->>'avatar_url');
+  return new;
+end $$;
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
+create trigger on_auth_user_created after insert on auth.users for each row execute function public.handle_new_user();
+
+create function public.handle_deleted_user() returns trigger language plpgsql security definer set search_path = public as $$
+begin delete from public.profiles where id = old.id; return old; end $$;
+revoke execute on function public.handle_deleted_user() from public, anon, authenticated;
+create trigger on_auth_user_deleted after delete on auth.users for each row execute function public.handle_deleted_user();
+
+insert into public.profiles (id, display_name, profession, neighborhood, city, bio, whatsapp, payment_methods, is_provider) values
+('00000000-0000-0000-0000-000000000001','Jéssica Nails','Manicure e nail designer','Rocinha','Rio de Janeiro','Unhas em gel, fibra e esmaltação. Atendo em casa ou vou até você.','21999990001','{pix,dinheiro}',true),
+('00000000-0000-0000-0000-000000000002','Tranças da Dandara','Trancista','Complexo do Alemão','Rio de Janeiro','Box braids, nagô e twist. 10 anos de experiência.','21999990002','{pix,dinheiro,debito}',true),
+('00000000-0000-0000-0000-000000000003','Bia Sobrancelhas','Designer de sobrancelha','Morro do Estado','Niterói','Design com henna e brow lamination.','21999990003','{arariboia,pix}',true),
+('00000000-0000-0000-0000-000000000004','Salão da Tia Neide','Cabeleireira','Maré','Rio de Janeiro','Corte, escova, progressiva e coloração.','21999990004','{dinheiro,debito,pix}',true),
+('00000000-0000-0000-0000-000000000005','Carla Moradora','','Rocinha','Rio de Janeiro','',null,'{}',false),
+('00000000-0000-0000-0000-000000000006','Fernanda Moradora','','Maré','Rio de Janeiro','',null,'{}',false);
+insert into public.reviews (provider_id, author_id, rating, comment) values
+('00000000-0000-0000-0000-000000000001','00000000-0000-0000-0000-000000000005',5,'Unha perfeita, durou 3 semanas! Super pontual.'),
+('00000000-0000-0000-0000-000000000001','00000000-0000-0000-0000-000000000006',4,'Muito caprichosa, recomendo.'),
+('00000000-0000-0000-0000-000000000002','00000000-0000-0000-0000-000000000006',5,'Trança linda e não machucou.'),
+('00000000-0000-0000-0000-000000000003','00000000-0000-0000-0000-000000000005',5,'Melhor sobrancelha do bairro.'),
+('00000000-0000-0000-0000-000000000004','00000000-0000-0000-0000-000000000005',4,'Atendimento ótimo, preço justo.');

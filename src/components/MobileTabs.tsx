@@ -1,1 +1,33 @@
-aW1wb3J0IHsgTGluaywgdXNlUm91dGVyU3RhdGUgfSBmcm9tICJAdGFuc3RhY2svcmVhY3Qtcm91dGVyIjsKaW1wb3J0IHsgQm9va09wZW4sIEltYWdlcywgTWVzc2FnZXNTcXVhcmUsIFNlYXJjaCB9IGZyb20gImx1Y2lkZS1yZWFjdCI7Cgpjb25zdCB0YWJzID0gWwogIHsgdG86ICIvZmVlZCIsIGxhYmVsOiAiRmVlZCIsIGljb246IEltYWdlcyB9LAogIHsgdG86ICIvIiwgbGFiZWw6ICJTZXJ2acOnb3MiLCBpY29uOiBTZWFyY2gsIGV4YWN0OiB0cnVlIH0sCiAgeyB0bzogIi9jb211bmlkYWRlIiwgbGFiZWw6ICJDb211bmlkYWRlIiwgaWNvbjogTWVzc2FnZXNTcXVhcmUgfSwKICB7IHRvOiAiL2VkdWNhY2FvIiwgbGFiZWw6ICJFZHVjYcOnw6NvIiwgaWNvbjogQm9va09wZW4gfSwKXSBhcyBjb25zdDsKCmV4cG9ydCBmdW5jdGlvbiBNb2JpbGVUYWJzKCkgewogIGNvbnN0IHBhdGhuYW1lID0gdXNlUm91dGVyU3RhdGUoeyBzZWxlY3Q6IChzdGF0ZSkgPT4gc3RhdGUubG9jYXRpb24ucGF0aG5hbWUgfSk7CiAgaWYgKHBhdGhuYW1lLnN0YXJ0c1dpdGgoIi9jb25maXJtYXIvIikpIHJldHVybiBudWxsOwoKICByZXR1cm4gKAogICAgPG5hdiBhcmlhLWxhYmVsPSJOYXZlZ2HDp8OjbyBwcmluY2lwYWwiIGNsYXNzTmFtZT0iZml4ZWQgaW5zZXQteC0wIGJvdHRvbS0wIHotNDAgYm9yZGVyLXQgYmctY2FyZCBwYi1bZW52KHNhZmUtYXJlYS1pbnNldC1ib3R0b20pXSBtZDpoaWRkZW4iPgogICAgICA8ZGl2IGNsYXNzTmFtZT0iZ3JpZCBncmlkLWNvbHMtNCI+CiAgICAgICAge3RhYnMubWFwKCh7IHRvLCBsYWJlbCwgaWNvbjogSWNvbiwgLi4ub3B0aW9ucyB9KSA9PiAoCiAgICAgICAgICA8TGluawogICAgICAgICAgICBrZXk9e3RvfQogICAgICAgICAgICB0bz17dG99CiAgICAgICAgICAgIGFjdGl2ZU9wdGlvbnM9e3sgZXhhY3Q6ICJleGFjdCIgaW4gb3B0aW9ucyA/IG9wdGlvbnMuZXhhY3QgOiBmYWxzZSB9fQogICAgICAgICAgICBjbGFzc05hbWU9ImZsZXggbWluLWgtMTYgbWluLXctMCBmbGV4LWNvbCBpdGVtcy1jZW50ZXIganVzdGlmeS1jZW50ZXIgZ2FwLTEgYm9yZGVyLWItWzNweF0gYm9yZGVyLXRyYW5zcGFyZW50IHB4LTEgdGV4dC1bMTFweF0gZm9udC1zZW1pYm9sZCB0ZXh0LW11dGVkLWZvcmVncm91bmQiCiAgICAgICAgICAgIGFjdGl2ZVByb3BzPXt7IGNsYXNzTmFtZTogImJvcmRlci1wcmltYXJ5IHRleHQtcHJpbWFyeSIgfX0KICAgICAgICAgID4KICAgICAgICAgICAgPEljb24gY2xhc3NOYW1lPSJzaXplLTUiIGFyaWEtaGlkZGVuPSJ0cnVlIiAvPgogICAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9Im1heC13LWZ1bGwgdHJ1bmNhdGUiPntsYWJlbH08L3NwYW4+CiAgICAgICAgICA8L0xpbms+CiAgICAgICAgKSl9CiAgICAgIDwvZGl2PgogICAgPC9uYXY+CiAgKTsKfQo=
+import { Link, useRouterState } from "@tanstack/react-router";
+import { BookOpen, Images, MessagesSquare, Search } from "lucide-react";
+
+const tabs = [
+  { to: "/feed", label: "Feed", icon: Images },
+  { to: "/", label: "Serviços", icon: Search, exact: true },
+  { to: "/comunidade", label: "Comunidade", icon: MessagesSquare },
+  { to: "/educacao", label: "Educação", icon: BookOpen },
+] as const;
+
+export function MobileTabs() {
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  if (pathname.startsWith("/confirmar/")) return null;
+
+  return (
+    <nav aria-label="Navegação principal" className="fixed inset-x-0 bottom-0 z-40 border-t bg-card pb-[env(safe-area-inset-bottom)] md:hidden">
+      <div className="grid grid-cols-4">
+        {tabs.map(({ to, label, icon: Icon, ...options }) => (
+          <Link
+            key={to}
+            to={to}
+            activeOptions={{ exact: "exact" in options ? options.exact : false }}
+            className="flex min-h-16 min-w-0 flex-col items-center justify-center gap-1 border-b-[3px] border-transparent px-1 text-[11px] font-semibold text-muted-foreground"
+            activeProps={{ className: "border-primary text-primary" }}
+          >
+            <Icon className="size-5" aria-hidden="true" />
+            <span className="max-w-full truncate">{label}</span>
+          </Link>
+        ))}
+      </div>
+    </nav>
+  );
+}

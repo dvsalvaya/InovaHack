@@ -1,1 +1,18 @@
-aW1wb3J0IHsgeiB9IGZyb20gInpvZCI7CgpleHBvcnQgY29uc3QgTUFYX1BIT1RPX1NJWkUgPSA1ICogMTAyNCAqIDEwMjQ7CmV4cG9ydCBjb25zdCBwaG90b0V4dGVuc2lvbnMgPSB7ICJpbWFnZS9qcGVnIjogImpwZyIsICJpbWFnZS9wbmciOiAicG5nIiwgImltYWdlL3dlYnAiOiAid2VicCIgfTsKZXhwb3J0IGNvbnN0IHBvc3RDYXB0aW9uU2NoZW1hID0gei5zdHJpbmcoKS50cmltKCkubWF4KDEwMDAsICJBIGxlZ2VuZGEgcG9kZSB0ZXIgYXTDqSAxLjAwMCBjYXJhY3RlcmVzLiIpOwoKZXhwb3J0IGZ1bmN0aW9uIHZhbGlkYXRlU2VydmljZVBob3RvKGZpbGU6IHsgdHlwZTogc3RyaW5nOyBzaXplOiBudW1iZXIgfSB8IG51bGwpIHsKICBpZiAoIWZpbGUpIHRocm93IG5ldyBFcnJvcigiRXNjb2xoYSB1bWEgZm90byBkbyBzZXJ2acOnbyByZWFsaXphZG8uIik7CiAgaWYgKCEoZmlsZS50eXBlID09PSAiaW1hZ2UvanBlZyIgfHwgZmlsZS50eXBlID09PSAiaW1hZ2UvcG5nIiB8fCBmaWxlLnR5cGUgPT09ICJpbWFnZS93ZWJwIikpIHsKICAgIHRocm93IG5ldyBFcnJvcigiVXNlIHVtYSBmb3RvIEpQRywgUE5HIG91IFdlYlAuIik7CiAgfQogIGlmIChmaWxlLnNpemUgPT09IDAgfHwgZmlsZS5zaXplID4gTUFYX1BIT1RPX1NJWkUpIHRocm93IG5ldyBFcnJvcigiQSBmb3RvIGRldmUgdGVyIGF0w6kgNSBNQiBlIG7Do28gcG9kZSBlc3RhciB2YXppYS4iKTsKICByZXR1cm4gcGhvdG9FeHRlbnNpb25zW2ZpbGUudHlwZV07Cn0KCmV4cG9ydCBmdW5jdGlvbiBjYW5QdWJsaXNoU2VydmljZVBvc3QodXNlcklkOiBzdHJpbmcgfCB1bmRlZmluZWQsIHByb2ZpbGU6IHsgaWQ6IHN0cmluZzsgaXNfcHJvdmlkZXI6IGJvb2xlYW4gfSB8IG51bGwpIHsKICByZXR1cm4gQm9vbGVhbih1c2VySWQgJiYgcHJvZmlsZT8uaWQgPT09IHVzZXJJZCAmJiBwcm9maWxlLmlzX3Byb3ZpZGVyKTsKfQ==
+import { z } from "zod";
+
+export const MAX_PHOTO_SIZE = 5 * 1024 * 1024;
+export const photoExtensions = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" };
+export const postCaptionSchema = z.string().trim().max(1000, "A legenda pode ter até 1.000 caracteres.");
+
+export function validateServicePhoto(file: { type: string; size: number } | null) {
+  if (!file) throw new Error("Escolha uma foto do serviço realizado.");
+  if (!(file.type === "image/jpeg" || file.type === "image/png" || file.type === "image/webp")) {
+    throw new Error("Use uma foto JPG, PNG ou WebP.");
+  }
+  if (file.size === 0 || file.size > MAX_PHOTO_SIZE) throw new Error("A foto deve ter até 5 MB e não pode estar vazia.");
+  return photoExtensions[file.type];
+}
+
+export function canPublishServicePost(userId: string | undefined, profile: { id: string; is_provider: boolean } | null) {
+  return Boolean(userId && profile?.id === userId && profile.is_provider);
+}

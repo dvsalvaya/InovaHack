@@ -1,1 +1,36 @@
-Ly8gQ2xpZW50LXNhZmUgaGVscGVycyBmb3IgcHJvZmlsZSBwaG90b3MuIFBob3RvcyBsaXZlIGluIGEgcHJpdmF0ZSBTdG9yYWdlIGJ1Y2tldCwKLy8gc28gYSBzdG9yZWQgdmFsdWUgaXMgZWl0aGVyIGFuIGV4dGVybmFsIGxpbmsgKEdvb2dsZSBzaWduLWluKSBvciBhbiBvYmplY3QgcGF0aAovLyB0aGF0IG11c3QgYmUgdHVybmVkIGludG8gYSBzaG9ydC1saXZlZCBzaWduZWQgVVJMIGJlZm9yZSBpdCBjYW4gYmUgc2hvd24uCmV4cG9ydCBjb25zdCBBVkFUQVJfQlVDS0VUID0gImF2YXRhcnMiOwpleHBvcnQgY29uc3QgTUFYX0FWQVRBUl9TSVpFID0gNSAqIDEwMjQgKiAxMDI0OwpleHBvcnQgY29uc3QgQVZBVEFSX1NJR05fU0VDT05EUyA9IDM2MDA7Cgpjb25zdCBBVkFUQVJfRVhURU5TSU9OUzogUmVjb3JkPHN0cmluZywgc3RyaW5nPiA9IHsKICAiaW1hZ2UvanBlZyI6ICJqcGciLAogICJpbWFnZS9wbmciOiAicG5nIiwKICAiaW1hZ2Uvd2VicCI6ICJ3ZWJwIiwKfTsKCmV4cG9ydCBmdW5jdGlvbiB2YWxpZGF0ZUF2YXRhckZpbGUoZmlsZTogeyB0eXBlOiBzdHJpbmc7IHNpemU6IG51bWJlciB9IHwgbnVsbCkgewogIGlmICghZmlsZSkgdGhyb3cgbmV3IEVycm9yKCJFc2NvbGhhIHVtYSBmb3RvLiIpOwogIGNvbnN0IGV4dGVuc2lvbiA9IEFWQVRBUl9FWFRFTlNJT05TW2ZpbGUudHlwZV07CiAgaWYgKCFleHRlbnNpb24pIHRocm93IG5ldyBFcnJvcigiVXNlIHVtYSBmb3RvIEpQRywgUE5HIG91IFdlYlAuIik7CiAgaWYgKGZpbGUuc2l6ZSA9PT0gMCB8fCBmaWxlLnNpemUgPiBNQVhfQVZBVEFSX1NJWkUpIHsKICAgIHRocm93IG5ldyBFcnJvcigiQSBmb3RvIGRldmUgdGVyIGF0w6kgNSBNQiBlIG7Do28gcG9kZSBlc3RhciB2YXppYS4iKTsKICB9CiAgcmV0dXJuIGV4dGVuc2lvbjsKfQoKZXhwb3J0IGZ1bmN0aW9uIGF2YXRhck9iamVjdFBhdGgodXNlcklkOiBzdHJpbmcsIGV4dGVuc2lvbjogc3RyaW5nKSB7CiAgcmV0dXJuIGAke3VzZXJJZH0vJHtjcnlwdG8ucmFuZG9tVVVJRCgpfS4ke2V4dGVuc2lvbn1gOwp9Cgpjb25zdCBFWFRFUk5BTF9VUkwgPSAvXmh0dHBzPzpcL1wvL2k7CgpleHBvcnQgZnVuY3Rpb24gaXNFeHRlcm5hbEF2YXRhclVybCh2YWx1ZTogc3RyaW5nIHwgbnVsbCB8IHVuZGVmaW5lZCk6IHZhbHVlIGlzIHN0cmluZyB7CiAgcmV0dXJuIHR5cGVvZiB2YWx1ZSA9PT0gInN0cmluZyIgJiYgRVhURVJOQUxfVVJMLnRlc3QodmFsdWUpOwp9CgpleHBvcnQgZnVuY3Rpb24gaXNTdG9yYWdlQXZhdGFyUGF0aCh2YWx1ZTogc3RyaW5nIHwgbnVsbCB8IHVuZGVmaW5lZCk6IHZhbHVlIGlzIHN0cmluZyB7CiAgcmV0dXJuIHR5cGVvZiB2YWx1ZSA9PT0gInN0cmluZyIgJiYgIUVYVEVSTkFMX1VSTC50ZXN0KHZhbHVlKSAmJiB2YWx1ZS5pbmNsdWRlcygiLyIpOwp9Cg==
+// Client-safe helpers for profile photos. Photos live in a private Storage bucket,
+// so a stored value is either an external link (Google sign-in) or an object path
+// that must be turned into a short-lived signed URL before it can be shown.
+export const AVATAR_BUCKET = "avatars";
+export const MAX_AVATAR_SIZE = 5 * 1024 * 1024;
+export const AVATAR_SIGN_SECONDS = 3600;
+
+const AVATAR_EXTENSIONS: Record<string, string> = {
+  "image/jpeg": "jpg",
+  "image/png": "png",
+  "image/webp": "webp",
+};
+
+export function validateAvatarFile(file: { type: string; size: number } | null) {
+  if (!file) throw new Error("Escolha uma foto.");
+  const extension = AVATAR_EXTENSIONS[file.type];
+  if (!extension) throw new Error("Use uma foto JPG, PNG ou WebP.");
+  if (file.size === 0 || file.size > MAX_AVATAR_SIZE) {
+    throw new Error("A foto deve ter até 5 MB e não pode estar vazia.");
+  }
+  return extension;
+}
+
+export function avatarObjectPath(userId: string, extension: string) {
+  return `${userId}/${crypto.randomUUID()}.${extension}`;
+}
+
+const EXTERNAL_URL = /^https?:\/\//i;
+
+export function isExternalAvatarUrl(value: string | null | undefined): value is string {
+  return typeof value === "string" && EXTERNAL_URL.test(value);
+}
+
+export function isStorageAvatarPath(value: string | null | undefined): value is string {
+  return typeof value === "string" && !EXTERNAL_URL.test(value) && value.includes("/");
+}

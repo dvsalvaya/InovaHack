@@ -1,1 +1,31 @@
-aW1wb3J0IHsgaW5maW5pdGVRdWVyeU9wdGlvbnMsIHF1ZXJ5T3B0aW9ucyB9IGZyb20gIkB0YW5zdGFjay9yZWFjdC1xdWVyeSI7CmltcG9ydCB7IG5vdEZvdW5kIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHogfSBmcm9tICJ6b2QiOwppbXBvcnQgeyBnZXRDb21tdW5pdHlUb3BpYywgbGlzdENvbW11bml0eVJlcGxpZXMsIGxpc3RDb21tdW5pdHlUb3BpY3MgfSBmcm9tICJAL2xpYi9wdWJsaWMtcmVhZHMuZnVuY3Rpb25zIjsKCmV4cG9ydCBjb25zdCB0b3BpY1NjaGVtYSA9IHoub2JqZWN0KHsKICB0aXRsZTogei5zdHJpbmcoKS50cmltKCkubWluKDUsICJPIHTDrXR1bG8gcHJlY2lzYSBkZSBwZWxvIG1lbm9zIDUgY2FyYWN0ZXJlcy4iKS5tYXgoMTIwLCAiVXNlIGF0w6kgMTIwIGNhcmFjdGVyZXMgbm8gdMOtdHVsby4iKSwKICBhcmVhOiB6LnN0cmluZygpLnRyaW0oKS5taW4oMiwgIkluZm9ybWUgc3VhIMOhcmVhIGRlIGF0dWHDp8Ojby4iKS5tYXgoNjAsICJVc2UgYXTDqSA2MCBjYXJhY3RlcmVzIG5hIMOhcmVhLiIpLAogIGJvZHk6IHouc3RyaW5nKCkudHJpbSgpLm1pbigxMCwgIkNvbnRlIHN1YSBkw7p2aWRhIGVtIHBlbG8gbWVub3MgMTAgY2FyYWN0ZXJlcy4iKS5tYXgoMzAwMCwgIlVzZSBhdMOpIDMuMDAwIGNhcmFjdGVyZXMgbmEgbWVuc2FnZW0uIiksCn0pOwpleHBvcnQgY29uc3QgcmVwbHlTY2hlbWEgPSB6LnN0cmluZygpLnRyaW0oKS5taW4oMiwgIkVzY3JldmEgdW1hIHJlc3Bvc3RhIGNvbSBwZWxvIG1lbm9zIDIgY2FyYWN0ZXJlcy4iKS5tYXgoMzAwMCwgIlVzZSBhdMOpIDMuMDAwIGNhcmFjdGVyZXMgbmEgcmVzcG9zdGEuIik7CmV4cG9ydCBjb25zdCBjb21tdW5pdHlUb3BpY3NRdWVyeSA9ICgpID0+IGluZmluaXRlUXVlcnlPcHRpb25zKHsKICBxdWVyeUtleTogWyJjb21tdW5pdHkiLCAidG9waWNzIl0sIGluaXRpYWxQYWdlUGFyYW06IDAsCiAgcXVlcnlGbjogKHsgcGFnZVBhcmFtIH0pID0+IGxpc3RDb21tdW5pdHlUb3BpY3MoeyBkYXRhOiB7IG9mZnNldDogcGFnZVBhcmFtIH0gfSksCiAgZ2V0TmV4dFBhZ2VQYXJhbTogKHBhZ2UpID0+IHBhZ2UubmV4dCwKfSk7CmV4cG9ydCBjb25zdCBjb21tdW5pdHlUb3BpY1F1ZXJ5ID0gKGlkOiBzdHJpbmcpID0+IHF1ZXJ5T3B0aW9ucyh7CiAgcXVlcnlLZXk6IFsiY29tbXVuaXR5IiwgInRvcGljIiwgaWRdLAogIHF1ZXJ5Rm46IGFzeW5jICgpID0+IHsKICAgIGNvbnN0IGRhdGEgPSBhd2FpdCBnZXRDb21tdW5pdHlUb3BpYyh7IGRhdGE6IHsgaWQgfSB9KTsKICAgIGlmICghZGF0YSkgdGhyb3cgbm90Rm91bmQoKTsKICAgIHJldHVybiBkYXRhOwogIH0sCn0pOwpleHBvcnQgY29uc3QgY29tbXVuaXR5UmVwbGllc1F1ZXJ5ID0gKGlkOiBzdHJpbmcpID0+IGluZmluaXRlUXVlcnlPcHRpb25zKHsKICBxdWVyeUtleTogWyJjb21tdW5pdHkiLCAicmVwbGllcyIsIGlkXSwgaW5pdGlhbFBhZ2VQYXJhbTogMCwKICBxdWVyeUZuOiAoeyBwYWdlUGFyYW0gfSkgPT4gbGlzdENvbW11bml0eVJlcGxpZXMoeyBkYXRhOiB7IGlkLCBvZmZzZXQ6IHBhZ2VQYXJhbSB9IH0pLAogIGdldE5leHRQYWdlUGFyYW06IChwYWdlKSA9PiBwYWdlLm5leHQsCn0pOwo=
+import { demoMode } from "@/lib/demo-mode";
+import { demoTopic, demoReply } from "./demo-data";
+import { infiniteQueryOptions, queryOptions } from "@tanstack/react-query";
+import { notFound } from "@tanstack/react-router";
+import { z } from "zod";
+import { getCommunityTopic, listCommunityReplies, listCommunityTopics } from "@/lib/public-reads.functions";
+
+export const topicSchema = z.object({
+  title: z.string().trim().min(5, "O título precisa de pelo menos 5 caracteres.").max(120, "Use até 120 caracteres no título."),
+  area: z.string().trim().min(2, "Informe sua área de atuação.").max(60, "Use até 60 caracteres na área."),
+  body: z.string().trim().min(10, "Conte sua dúvida em pelo menos 10 caracteres.").max(3000, "Use até 3.000 caracteres na mensagem."),
+});
+export const replySchema = z.string().trim().min(2, "Escreva uma resposta com pelo menos 2 caracteres.").max(3000, "Use até 3.000 caracteres na resposta.");
+export const communityTopicsQuery = () => infiniteQueryOptions({
+  queryKey: ["community", "topics"], initialPageParam: 0,
+  queryFn: ({ pageParam }) => demoMode ? Promise.resolve({ rows: [demoTopic], next: undefined }) : listCommunityTopics({ data: { offset: pageParam } }),
+  getNextPageParam: (page) => page.next,
+});
+export const communityTopicQuery = (id: string) => queryOptions({
+  queryKey: ["community", "topic", id],
+  queryFn: async () => {
+    const data = demoMode ? (id === demoTopic.id ? demoTopic : null) : await getCommunityTopic({ data: { id } });
+    if (!data) throw notFound();
+    return data;
+  },
+});
+export const communityRepliesQuery = (id: string) => infiniteQueryOptions({
+  queryKey: ["community", "replies", id], initialPageParam: 0,
+  queryFn: ({ pageParam }) => demoMode ? Promise.resolve({ rows: [demoReply], next: undefined }) : listCommunityReplies({ data: { id, offset: pageParam } }),
+  getNextPageParam: (page) => page.next,
+});

@@ -1,1 +1,7 @@
-aW1wb3J0IHsgZXhwZWN0LCBpdCB9IGZyb20gInZpdGVzdCI7CmltcG9ydCB7IGlzRGVtb1Byb2ZpbGUgfSBmcm9tICJAL2xpYi9kZW1vLXByb2ZpbGVzIjsKaXQoImlkZW50aWZpY2Egc29tZW50ZSBvcyBwZXJmaXMgZmljdMOtY2lvcyBvcmlnaW5haXMiLCAoKSA9PiB7CiAgZXhwZWN0KGlzRGVtb1Byb2ZpbGUoIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMSIpKS50b0JlKHRydWUpOwogIGV4cGVjdChpc0RlbW9Qcm9maWxlKCIyYjYxZjE5OC1kMTBmLTQ4ZTUtOWU0NS02ODdjYzEyZDAyMjEiKSkudG9CZShmYWxzZSk7CiAgZXhwZWN0KGlzRGVtb1Byb2ZpbGUobnVsbCkpLnRvQmUoZmFsc2UpOwp9KTsK
+import { expect, it } from "vitest";
+import { isDemoProfile } from "@/lib/demo-profiles";
+it("identifica somente os perfis fictícios originais", () => {
+  expect(isDemoProfile("00000000-0000-0000-0000-000000000001")).toBe(true);
+  expect(isDemoProfile("2b61f198-d10f-48e5-9e45-687cc12d0221")).toBe(false);
+  expect(isDemoProfile(null)).toBe(false);
+});

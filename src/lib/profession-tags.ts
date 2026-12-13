@@ -1,1 +1,20 @@
-aW1wb3J0IHsgeiB9IGZyb20gInpvZCI7CgpleHBvcnQgY29uc3QgU1VHR0VTVEVEX1BST0ZFU1NJT05TID0gWyJUcmFuY2lzdGEiLCAiTWFuaWN1cmUiLCAiQ2FiZWxlaXJlaXJhIl07CmV4cG9ydCBjb25zdCBwcm9mZXNzaW9uVGFnU2NoZW1hID0gei5zdHJpbmcoKS50cmltKCkubWluKDEsICJJbmZvcm1lIHVtYSBwcm9maXNzw6NvLiIpLm1heCg4MCwgIlVzZSBhdMOpIDgwIGNhcmFjdGVyZXMgcG9yIHRhZy4iKTsKCmV4cG9ydCBmdW5jdGlvbiB1bmlxdWVQcm9mZXNzaW9uVGFncyh0YWdzOiBzdHJpbmdbXSkgewogIGNvbnN0IHNlZW4gPSBuZXcgU2V0PHN0cmluZz4oKTsKICByZXR1cm4gdGFncy5tYXAoKHRhZykgPT4gdGFnLnRyaW0oKSkuZmlsdGVyKCh0YWcpID0+IHsKICAgIGNvbnN0IGtleSA9IHRhZy50b0xvY2FsZUxvd2VyQ2FzZSgicHQtQlIiKTsKICAgIGlmICgha2V5IHx8IHNlZW4uaGFzKGtleSkpIHJldHVybiBmYWxzZTsKICAgIHNlZW4uYWRkKGtleSk7CiAgICByZXR1cm4gdHJ1ZTsKICB9KTsKfQoKZXhwb3J0IGNvbnN0IHByb2Zlc3Npb25UYWdzU2NoZW1hID0gei5hcnJheShwcm9mZXNzaW9uVGFnU2NoZW1hKS50cmFuc2Zvcm0odW5pcXVlUHJvZmVzc2lvblRhZ3MpOwoKZXhwb3J0IGZ1bmN0aW9uIGdldFByb2Zlc3Npb25UYWdzKHByb2ZpbGU6IHsgcHJvZmVzc2lvbl90YWdzPzogc3RyaW5nW10gfCBudWxsOyBwcm9mZXNzaW9uPzogc3RyaW5nIHwgbnVsbCB9IHwgbnVsbCB8IHVuZGVmaW5lZCkgewogIHJldHVybiB1bmlxdWVQcm9mZXNzaW9uVGFncyhwcm9maWxlPy5wcm9mZXNzaW9uX3RhZ3MgPz8gKHByb2ZpbGU/LnByb2Zlc3Npb24/LnRyaW0oKSA/IFtwcm9maWxlLnByb2Zlc3Npb25dIDogW10pKTsKfQ==
+import { z } from "zod";
+
+export const SUGGESTED_PROFESSIONS = ["Trancista", "Manicure", "Cabeleireira"];
+export const professionTagSchema = z.string().trim().min(1, "Informe uma profissão.").max(80, "Use até 80 caracteres por tag.");
+
+export function uniqueProfessionTags(tags: string[]) {
+  const seen = new Set<string>();
+  return tags.map((tag) => tag.trim()).filter((tag) => {
+    const key = tag.toLocaleLowerCase("pt-BR");
+    if (!key || seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+export const professionTagsSchema = z.array(professionTagSchema).transform(uniqueProfessionTags);
+
+export function getProfessionTags(profile: { profession_tags?: string[] | null; profession?: string | null } | null | undefined) {
+  return uniqueProfessionTags(profile?.profession_tags ?? (profile?.profession?.trim() ? [profile.profession] : []));
+}
