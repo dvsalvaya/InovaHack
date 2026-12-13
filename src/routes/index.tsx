@@ -1,7 +1,10 @@
+import { DemoBanner } from "@/components/DemoBanner";
+import { adAfter } from "@/lib/ad-placement";
 import { useDemoProgress, demoProfessionalId } from "@/lib/demo-progress";
 import { demoMode } from "@/lib/demo-mode";
 import { createFileRoute, Link, useHydrated } from "@tanstack/react-router";
-import { useEffect, useRef, useState } from "react";
+import { SponsorSpot } from "@/components/SponsorSpot";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { useQuery, useSuspenseQuery } from "@tanstack/react-query";
 import { z } from "zod";
 import { demoPortfolio } from "@/lib/demo-portfolio";
@@ -252,7 +255,7 @@ function Feed() {
         <div className="rounded-2xl border border-dashed bg-card p-8 text-center"><p className="font-semibold">{favoritesOnly && !saved.length ? "Você ainda não salvou nenhum perfil." : "Nenhum serviço encontrado."}</p><p className="mt-2 text-sm text-muted-foreground">{favoritesOnly && !saved.length ? "Toque no coração de um perfil para encontrá-lo aqui." : "Tente outro termo ou remova os filtros para ampliar sua busca."}</p>{hasFilters && <Button variant="outline" className="mt-4" onClick={clearFilters}>Ver todos os profissionais</Button>}</div>
       ) : (
         <ul className="provider-grid">
-          {list.map((provider) => {
+          {list.map((provider, index) => {
             const id = provider.id ?? "";
             const name = provider.display_name ?? "Profissional";
             const professions = getProfessionTags(provider);
@@ -265,14 +268,16 @@ function Feed() {
             const isNew = isNewOnConfia(reviews);
             const ratingText = rating.toFixed(1).replace(".", ",");
             const accessibleLabel = `${name}, ${profession}, ${isNew ? "nova no Confia" : `nota ${ratingText}`}, ${reviews} ${reviews === 1 ? "avaliação" : "avaliações"}`;
+            const ad = adAfter("services", index + 1);
             const photo = demoPortfolio(id)[0];
             const nearby = origin ? proximityRank(provider, origin) : 2;
             return (
-              <li key={id} className="provider-card">
+              <Fragment key={id}>
+              <li className="provider-card">
                 <Link to="/p/$id" params={{ id }} aria-label={accessibleLabel + (isDemoProfile(id) ? ", perfil fictício" : "")}>
                   <div className="work-cover">
                     {photo ? <img src={photo.url} loading="lazy" alt={photo.alt} /> :
-                      <PersonAvatar name={name} url={avatarUrls[id] ?? null} size={92} />}
+                      isDemoProfile(id) ? <DemoBanner id={id} /> : <PersonAvatar name={name} url={avatarUrls[id] ?? null} size={92} />}
                     {isDemoProfile(id) && <span className="fiction">Perfil fictício</span>}
                   </div>
                   <div className="provider-body">
@@ -294,6 +299,8 @@ function Feed() {
                   <Heart size={20} fill={saved.includes(id) ? "currentColor" : "none"} />
                 </button>
               </li>
+              {ad && <li><SponsorSpot compact placement={ad} /></li>}
+              </Fragment>
             );
           })}
         </ul>

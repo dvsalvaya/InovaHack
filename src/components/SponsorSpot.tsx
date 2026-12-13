@@ -1,33 +1,101 @@
-import { Store } from "lucide-react";
+import { adAfter, type Placement } from "@/lib/ad-placement";
+import { ArrowUpRight, ChartNoAxesCombined, Landmark, Network, Sun } from "lucide-react";
 
-const messages = {
-  services: { title: "Sua marca também faz parte do bairro", description: "Um espaço para negócios locais chegarem a quem procura serviços por aqui." },
-  feed: { title: "Quem faz acontecer merece bons parceiros", description: "Um espaço para lojas de materiais e marcas que apoiam o trabalho dos profissionais." },
-  community: { title: "Apoie quem compartilha conhecimento", description: "Um espaço para parceiros que querem fortalecer os profissionais do bairro." },
-  education: { title: "Invista em quem está crescendo", description: "Um espaço para marcas que apoiam o desenvolvimento dos pequenos negócios." },
+const ads = {
+  services: {
+    brand: "Petrobras",
+    title: "Projetos que movimentam comunidades",
+    description: "Conheça as iniciativas da Petrobras em cultura, educação e meio ambiente.",
+    action: "Visitar a Petrobras",
+    url: "https://petrobras.com.br/",
+    Icon: Sun,
+    theme: "bg-[#005842] text-[#ffdf60]",
+  },
+  feed: {
+    brand: "Black Money Inc.",
+    title: "Amplie sua rede de negócios",
+    description:
+      "Explore iniciativas de formação e conexão entre profissionais e empreendedores negros.",
+    action: "Conhecer a Black Money Inc.",
+    url: "https://www.bminc.com.br/",
+    Icon: Network,
+    theme: "bg-[#271b22] text-[#ffbf77]",
+  },
+  community: {
+    brand: "GOV.BR",
+    title: "Precisa de um serviço público?",
+    description:
+      "Encontre serviços e orientações para quem trabalha por conta própria no portal do governo federal.",
+    action: "Acessar o GOV.BR",
+    url: "https://www.gov.br/pt-br",
+    Icon: Landmark,
+    theme: "bg-[#123c84] text-[#ffe267]",
+  },
+  education: {
+    brand: "Sebrae",
+    title: "Planeje as finanças do seu negócio",
+    description:
+      "Conheça a Planejadora Financeira Empresarial do Sebrae e organize as contas da sua empresa.",
+    action: "Abrir a Planejadora",
+    url: "https://planejadora.sebrae.com.br/",
+    Icon: ChartNoAxesCombined,
+    theme: "bg-[#003b92] text-[#88ecff]",
+  },
 };
 
-export function SponsorSpot({ placement }: { placement: keyof typeof messages }) {
-  const message = messages[placement];
-  if (placement === "education") {
-    return (
-      <aside aria-label="Espaço publicitário de demonstração" className="my-4 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-xl border border-dashed px-4 py-3 text-sm text-muted-foreground">
-        <span className="text-xs font-semibold text-primary">Publicidade · Demonstração</span>
-        <span>{message.title}</span>
-      </aside>
-    );
-  }
+export function SponsorSpot({
+  placement,
+  compact = false,
+}: {
+  placement: keyof typeof ads;
+  compact?: boolean;
+}) {
+  const ad = ads[placement];
+
   return (
-    <article aria-label="Espaço publicitário de demonstração" className="h-full rounded-2xl border bg-card p-5 shadow-sm sm:p-7">
-      <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
-        <span className="rounded-full bg-secondary px-3 py-1 font-semibold text-primary">Publicidade</span>
-        <span>Demonstração</span>
+    <aside
+      aria-label={"Publicidade de demonstração · " + ad.brand}
+      className={
+        "flex flex-col overflow-hidden rounded-2xl border bg-card shadow-sm " +
+        (compact ? "h-full" : "sm:flex-row")
+      }
+    >
+      <div
+        className={
+          "relative isolate flex items-center gap-3 overflow-hidden px-5 py-4 " +
+          ad.theme +
+          (compact
+            ? " sm:min-h-32"
+            : " sm:w-44 sm:shrink-0 sm:flex-col sm:justify-center sm:text-center")
+        }
+      >
+        <span
+          aria-hidden="true"
+          className="absolute -right-16 -top-16 -z-10 size-44 rounded-full border-[24px] border-current opacity-10"
+        />
+        <ad.Icon aria-hidden="true" className="size-8 shrink-0 sm:size-10" strokeWidth={1.6} />
+        <span className="text-xl font-extrabold leading-tight text-white">{ad.brand}</span>
       </div>
-      <div className="mt-3 grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3">
-        <div className="rounded-xl bg-secondary p-2.5 text-primary"><Store aria-hidden="true" className="size-5" /></div>
-        <div className="min-w-0"><h3 className="text-lg font-bold">{message.title}</h3><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{message.description}</p></div>
+      <div className="flex flex-1 flex-col items-start p-5">
+        <p className="text-xs font-semibold text-muted-foreground">Publicidade · Demonstração</p>
+        <h3 className="mt-2 text-xl font-bold leading-tight">{ad.title}</h3>
+        <p className="mb-3 mt-2 text-sm leading-relaxed text-muted-foreground">{ad.description}</p>
+        <a
+          href={ad.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-auto inline-flex min-h-11 items-center gap-2 rounded-xl bg-secondary px-3 py-2 text-sm font-bold text-secondary-foreground hover:underline focus-visible:ring-2 focus-visible:ring-primary"
+        >
+          {ad.action}
+          <ArrowUpRight aria-hidden="true" className="size-4 shrink-0" />
+          <span className="sr-only"> (abre em nova aba)</span>
+        </a>
       </div>
-      <p className="mt-4 border-t pt-3 text-xs text-muted-foreground">Prévia · Rede de anúncios não ativada</p>
-    </article>
+    </aside>
   );
+}
+
+export function PostAd({ placement, count }: { placement: Placement; count: number }) {
+  const ad = adAfter(placement, count);
+  return ad ? <SponsorSpot placement={ad} /> : null;
 }

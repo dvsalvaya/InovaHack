@@ -11,7 +11,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { PersonAvatar } from "@/components/Avatar";
 import { ServicePostComposer } from "@/components/ServicePostComposer";
 import { DemoWorks } from "@/components/DemoWorks";
-import { SponsorSpot } from "@/components/SponsorSpot";
+import { PostAd } from "@/components/SponsorSpot";
 import { Button } from "@/components/ui/button";
 import { AlertDialog, AlertDialogTrigger, AlertDialogContent, AlertDialogHeader, AlertDialogTitle, AlertDialogDescription, AlertDialogFooter, AlertDialogCancel, AlertDialogAction } from "@/components/ui/alert-dialog";
 
@@ -49,7 +49,7 @@ function WorkFeed() {
           ) : <p role="status" className="rounded-2xl border p-5">Carregando…</p>}
         </aside>}
         <section aria-label="Trabalhos publicados" className="min-w-0 space-y-5 lg:col-start-1 lg:row-start-1">
-          {posts.length === 0 ? <DemoWorks withAdvertisement /> : posts.map((post, index) => (
+          {posts.map((post, index) => (
             <Fragment key={post.id}><article className="overflow-hidden rounded-2xl border bg-card shadow-sm">
               <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 p-4">
                 <div className="flex min-w-0 items-center gap-3 rounded-lg">
@@ -64,9 +64,9 @@ function WorkFeed() {
                 <div className="flex items-center gap-1 text-xs text-muted-foreground"><MapPin aria-hidden="true" className="size-3.5 shrink-0" /><span>{[post.author?.neighborhood, post.author?.city].filter(Boolean).join(", ") || "Localidade não informada"}</span></div>
                 {post.author?.is_provider && <Link to="/p/$id" params={{ id: post.author_id }} className="inline-block text-sm font-semibold text-primary underline underline-offset-4">Ver perfil e avaliações</Link>}
               </div>
-            </article>{index === 0 && <SponsorSpot placement="feed" />}</Fragment>
+            </article>{<PostAd placement="feed" count={index + 1} />}</Fragment>
           ))}
-          {posts.length > 0 && <DemoWorks />}
+          <DemoWorks offset={posts.length} />
           {isFetchNextPageError && <p role="alert" className="text-sm text-destructive">Não foi possível carregar mais trabalhos. Tente novamente.</p>}
           {hasNextPage && <Button variant="secondary" className="w-full rounded-full" onClick={() => fetchNextPage()} disabled={isFetchingNextPage}>{isFetchingNextPage ? "Carregando…" : "Ver mais trabalhos"}</Button>}
         </section>

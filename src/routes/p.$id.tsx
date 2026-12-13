@@ -1,3 +1,4 @@
+import { DemoBanner } from "@/components/DemoBanner";
 import { useFavorites } from "@/hooks/use-favorites";
 import { Heart, ArrowLeft } from "lucide-react";
 import { whatsappNumber } from "@/lib/whatsapp";
@@ -108,6 +109,7 @@ function ProfilePage() {
         {demo && <span className="rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-secondary-foreground">Perfil fictício</span>}
       </div>
       <section className="profile-intro relative rounded-2xl border bg-card shadow-sm">
+        {demo && !photos[0] && <DemoBanner id={id} />}
         {demo && photos[0] && <a href={photos[0].url} target="_blank" rel="noreferrer"><img className="aspect-[2.8] w-full rounded-t-2xl object-cover" src={photos[0].url} alt={photos[0].alt} /></a>}
         <button type="button" className="heart" aria-pressed={saved.includes(id)} aria-label={"Favoritar " + profile.display_name} onClick={() => toggle(id)}>
           <Heart size={20} fill={saved.includes(id) ? "currentColor" : "none"} />

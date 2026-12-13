@@ -18,7 +18,7 @@ import { courses, moverOverview, matchesCourse, type Course } from "@/lib/course
 import { useSavedCourses } from "@/hooks/use-saved-courses";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { SponsorSpot } from "@/components/SponsorSpot";
+import { PostAd } from "@/components/SponsorSpot";
 
 export const Route = createFileRoute("/educacao")({
   head: () => ({
@@ -126,29 +126,33 @@ function CourseGroup({
   title,
   items,
   saved,
-  sponsor,
+  offset,
+  expanded,
+  onToggle,
   filtered,
 }: {
   title: string;
   items: Course[];
   saved: string[];
-  sponsor: boolean;
+  offset: number;
+  expanded: boolean;
+  onToggle: () => void;
   filtered: boolean;
 }) {
   const hydrated = useHydrated();
-  const [expanded, setExpanded] = useState(false);
+
   const tracks = items[0]?.category === "complementary";
   return (
     <section className="mt-9">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-2xl font-bold">{title}</h2>
-        {!filtered && items.length > 2 && (
+        {!filtered && (expanded || items.length > 2) && (
           <Button
             variant="outline"
             className="rounded-full"
             aria-expanded={expanded}
             disabled={!hydrated}
-            onClick={() => setExpanded(!expanded)}
+            onClick={onToggle}
           >
             {expanded ? "Ver menos" : "Ver todos (" + items.length + ")"}
             <span className="sr-only"> {title}</span>
@@ -168,10 +172,10 @@ function CourseGroup({
         </p>
       )}
       <div className="mt-4 grid gap-4">
-        {(filtered || expanded ? items : items.slice(0, 2)).map((course, index) => (
+        {(expanded || filtered ? items : items.slice(0, 2)).map((course, index) => (
           <Fragment key={course.slug}>
             <CourseCard course={course} saved={saved.includes(course.slug)} />
-            {sponsor && index === 0 && <SponsorSpot placement="education" />}
+            <PostAd placement="education" count={offset + index + 1} />
           </Fragment>
         ))}
       </div>
@@ -187,6 +191,8 @@ function Education() {
   const [topic, setTopic] = useState("Todos");
   const results = courses.filter((course) => matchesCourse(course, query, topic));
   const featured = results.includes(opportunity);
+  const [open, setOpen] = useState<Record<string, boolean>>({});
+  const filtered = !!query.trim() || topic !== "Todos";
   const groups = goals
     .map((goal) => ({
       ...goal,
@@ -297,7 +303,6 @@ function Education() {
               alt=""
             />
           </article>
-          <SponsorSpot placement="education" />
         </>
       )}
       {groups.map(({ title, items }, index) => (
@@ -306,8 +311,16 @@ function Education() {
           title={title}
           items={items}
           saved={saved}
-          sponsor={!featured && index === 0}
-          filtered={!!query.trim() || topic !== "Todos"}
+          offset={groups
+            .slice(0, index)
+            .reduce(
+              (count, g) =>
+                count + (filtered || open[g.title] ? g.items.length : Math.min(2, g.items.length)),
+              Number(featured),
+            )}
+          expanded={!!open[title]}
+          onToggle={() => setOpen((prev) => ({ ...prev, [title]: !prev[title] }))}
+          filtered={filtered}
         />
       ))}
       <Link
