@@ -20,6 +20,7 @@ import { Route as AuthenticatedMeuPerfilRouteImport } from './routes/_authentica
 import { Route as AuthenticatedMeuScoreRouteImport } from './routes/_authenticated/meu-score'
 import { Route as ComunidadeIdRouteImport } from './routes/comunidade_.$id'
 import { Route as ConfirmarTokenRouteImport } from './routes/confirmar.$token'
+import { Route as EducacaoSlugRouteImport } from './routes/educacao_.$slug'
 import { Route as PIdRouteImport } from './routes/p.$id'
 
 const IndexRoute = IndexRouteImport.update({
@@ -76,6 +77,11 @@ const ConfirmarTokenRoute = ConfirmarTokenRouteImport.update({
   path: '/confirmar/$token',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EducacaoSlugRoute = EducacaoSlugRouteImport.update({
+  id: '/educacao_/$slug',
+  path: '/educacao/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PIdRoute = PIdRouteImport.update({
   id: '/p/$id',
   path: '/p/$id',
@@ -93,6 +99,7 @@ export interface FileRoutesByFullPath {
   '/meu-score': typeof AuthenticatedMeuScoreRoute
   '/comunidade/$id': typeof ComunidadeIdRoute
   '/confirmar/$token': typeof ConfirmarTokenRoute
+  '/educacao/$slug': typeof EducacaoSlugRoute
   '/p/$id': typeof PIdRoute
 }
 export interface FileRoutesByTo {
@@ -106,6 +113,7 @@ export interface FileRoutesByTo {
   '/meu-score': typeof AuthenticatedMeuScoreRoute
   '/comunidade/$id': typeof ComunidadeIdRoute
   '/confirmar/$token': typeof ConfirmarTokenRoute
+  '/educacao/$slug': typeof EducacaoSlugRoute
   '/p/$id': typeof PIdRoute
 }
 export interface FileRoutesById {
@@ -121,6 +129,7 @@ export interface FileRoutesById {
   '/_authenticated/meu-score': typeof AuthenticatedMeuScoreRoute
   '/comunidade_/$id': typeof ComunidadeIdRoute
   '/confirmar/$token': typeof ConfirmarTokenRoute
+  '/educacao_/$slug': typeof EducacaoSlugRoute
   '/p/$id': typeof PIdRoute
 }
 export interface FileRouteTypes {
@@ -136,6 +145,7 @@ export interface FileRouteTypes {
     | '/meu-score'
     | '/comunidade/$id'
     | '/confirmar/$token'
+    | '/educacao/$slug'
     | '/p/$id'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -149,6 +159,7 @@ export interface FileRouteTypes {
     | '/meu-score'
     | '/comunidade/$id'
     | '/confirmar/$token'
+    | '/educacao/$slug'
     | '/p/$id'
   id:
     | '__root__'
@@ -163,6 +174,7 @@ export interface FileRouteTypes {
     | '/_authenticated/meu-score'
     | '/comunidade_/$id'
     | '/confirmar/$token'
+    | '/educacao_/$slug'
     | '/p/$id'
   fileRoutesById: FileRoutesById
 }
@@ -176,6 +188,7 @@ export interface RootRouteChildren {
   ResetPasswordRoute: typeof ResetPasswordRoute
   ComunidadeIdRoute: typeof ComunidadeIdRoute
   ConfirmarTokenRoute: typeof ConfirmarTokenRoute
+  EducacaoSlugRoute: typeof EducacaoSlugRoute
   PIdRoute: typeof PIdRoute
 }
 
@@ -258,6 +271,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ConfirmarTokenRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/educacao_/$slug': {
+      id: '/educacao_/$slug'
+      path: '/educacao/$slug'
+      fullPath: '/educacao/$slug'
+      preLoaderRoute: typeof EducacaoSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/p/$id': {
       id: '/p/$id'
       path: '/p/$id'
@@ -291,6 +311,7 @@ const rootRouteChildren: RootRouteChildren = {
   ResetPasswordRoute: ResetPasswordRoute,
   ComunidadeIdRoute: ComunidadeIdRoute,
   ConfirmarTokenRoute: ConfirmarTokenRoute,
+  EducacaoSlugRoute: EducacaoSlugRoute,
   PIdRoute: PIdRoute,
 }
 export const routeTree = rootRouteImport
