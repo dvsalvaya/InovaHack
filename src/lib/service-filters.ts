@@ -44,6 +44,10 @@ export function matchesServiceCategory(provider: ServiceProvider, category?: str
   const tags = normalizeServiceText(getProfessionTags(provider).join(" "));
   if (category === "manicure") return tags.includes("manicure") || tags.includes("nail");
   if (category === "tranca") return tags.includes("tranc");
+  if (category === "estetica") return tags.includes("estetic");
+  if (category === "barbearia") return tags.includes("barbe");
+  if (category === "maquiagem") return tags.includes("maquia");
+  if (category === "sobrancelhas") return tags.includes("sobrancelha");
   if (category === "cabelo") return tags.includes("cabel") || tags.includes("cacho");
   return true;
 }

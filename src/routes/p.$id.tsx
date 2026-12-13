@@ -1,3 +1,5 @@
+import { useFavorites } from "@/hooks/use-favorites";
+import { Heart, ArrowLeft } from "lucide-react";
 import { whatsappNumber } from "@/lib/whatsapp";
 import { listServicePosts } from "@/lib/public-reads.functions";
 import { useQuery } from "@tanstack/react-query";
@@ -78,6 +80,7 @@ function ProfilePage() {
   const qc = useQueryClient();
   const avatarUrls = useProfileAvatarUrls([id]);
   const progress = useDemoProgress();
+  const { saved, toggle } = useFavorites(user?.id ?? "visitante");
   const portfolio = useQuery({
     queryKey: ["service-posts", "portfolio", id],
     enabled: !demoMode && !isDemoProfile(id) && Boolean(profile?.is_provider),
@@ -99,20 +102,29 @@ function ProfilePage() {
   const whatsappText = encodeURIComponent("Oi! Vi seu perfil no Confia");
 
   return (
-    <main className="mx-auto max-w-3xl px-4 py-6 pb-10 sm:py-8">
-      {demo && <p className="mb-5 rounded-2xl bg-secondary px-4 py-3 text-sm font-semibold text-secondary-foreground">Perfis fictícios de demonstração</p>}
-      <section className="rounded-2xl border bg-card p-4 shadow-sm sm:p-6">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-          <PersonAvatar name={profile.display_name} url={avatarUrls[id] ?? null} size={72} />
+    <main className="mx-auto max-w-3xl px-4 py-3 pb-10 sm:py-5">
+      <div className="mb-3 flex items-center justify-between">
+        <Link to="/" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary"><ArrowLeft size={17}/> Serviços</Link>
+        {demo && <span className="rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-secondary-foreground">Perfil fictício</span>}
+      </div>
+      <section className="profile-intro relative rounded-2xl border bg-card shadow-sm">
+        {demo && photos[0] && <a href={photos[0].url} target="_blank" rel="noreferrer"><img className="aspect-[2.8] w-full rounded-t-2xl object-cover" src={photos[0].url} alt={photos[0].alt} /></a>}
+        <button type="button" className="heart" aria-pressed={saved.includes(id)} aria-label={"Favoritar " + profile.display_name} onClick={() => toggle(id)}>
+          <Heart size={20} fill={saved.includes(id) ? "currentColor" : "none"} />
+        </button>
+        <div className="p-5 sm:p-7">
+        <div className={demo ? "flex items-center gap-3" : "flex items-center gap-3 pr-10"}>
+          <PersonAvatar name={profile.display_name} url={avatarUrls[id] ?? null} size={60} />
           <div className="min-w-0 flex-1">
-            <h1 className="break-words text-3xl font-extrabold leading-tight">{profile.display_name}</h1>
+            <h1 className="break-words text-2xl sm:text-3xl font-extrabold leading-tight">{profile.display_name}</h1>
             <p className="mt-1 font-medium">{professions.join(" · ") || "Serviços"}</p>
             <p className="mt-1 flex items-center gap-1 text-sm text-muted-foreground"><MapPin className="size-4 shrink-0" /> {place || "Localidade não informada"}</p>
           </div>
         </div>
-        <p className="mt-5 text-sm font-semibold">{history.startingPrice !== null ? `a partir de R$ ${history.startingPrice}` : "Valor a combinar"}{payments.length ? ` · ${payments.join(", ")}` : ""}</p>
+        <p className="mt-5 text-sm font-semibold">{history.startingPrice !== null ? `A partir de R$ ${history.startingPrice}` : "Valor a combinar"}{payments.length ? ` · ${payments.join(", ")}` : ""}</p>
         {demo && <div className="mt-4 flex flex-wrap gap-2"><span className="inline-flex items-center gap-1.5 rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-secondary-foreground"><Home className="size-3.5" /> Atende em casa</span><span className="inline-flex items-center gap-1.5 rounded-full bg-secondary px-3 py-1 text-xs font-semibold text-secondary-foreground"><Navigation className="size-3.5" /> Vai até você</span></div>}
         {profile.bio && <p className="mt-5 border-t pt-5 text-sm leading-relaxed text-muted-foreground">{profile.bio}</p>}
+        </div>
       </section>
 
       <section aria-labelledby="historico" className="mt-5 rounded-2xl border bg-card p-4 shadow-sm sm:p-5">
@@ -124,7 +136,7 @@ function ProfilePage() {
         </dl>
       </section>
 
-      <section aria-labelledby="trabalhos" className="mt-7">
+      {!demo && <section aria-labelledby="trabalhos" className="mt-7">
         <h2 id="trabalhos" className="text-2xl font-extrabold">Trabalhos</h2>
         {photos.length ? (
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -135,10 +147,10 @@ function ProfilePage() {
         ) : portfolio.isError ? (
           <Button variant="outline" onClick={() => portfolio.refetch()}>Tentar carregar trabalhos</Button>
         ) : <p className="mt-3 text-sm text-muted-foreground">{portfolio.isFetching ? "Carregando trabalhos…" : "Nenhum trabalho publicado ainda."}</p>}
-      </section>
+      </section>}
 
       <div className="mt-6">
-        {demo ? <Button className="w-full" disabled><MessageCircle /> Demonstração: sem contato real</Button> : wa ? (
+        {demo ? <p className="flex items-center justify-center gap-2 text-sm text-muted-foreground"><MessageCircle size={17} /> Contato indisponível na demonstração</p> : wa ? (
           <Button asChild className="w-full"><a href={`https://wa.me/${wa}?text=${whatsappText}`} target="_blank" rel="noreferrer"><MessageCircle /> Chamar no WhatsApp</a></Button>
         ) : <Button className="w-full" disabled><MessageCircle /> WhatsApp não informado</Button>}
       </div>

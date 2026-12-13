@@ -12,7 +12,7 @@ export function Stars({ value, size = 16, onChange }: { value: number; size?: nu
           />
         );
         return onChange ? (
-          <button key={n} type="button" aria-label={`${n} estrela${n > 1 ? "s" : ""}`} onClick={() => onChange(n)} className="p-1">
+          <button key={n} type="button" aria-label={`${n} estrela${n > 1 ? "s" : ""}`} aria-pressed={n === value} onClick={() => onChange(n)} className="grid size-11 place-items-center rounded-full hover:bg-secondary">
             {icon}
           </button>
         ) : (

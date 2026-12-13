@@ -2,8 +2,8 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { BookOpen, Images, MessagesSquare, Search } from "lucide-react";
 
 const tabs = [
-  { to: "/feed", label: "Feed", icon: Images },
   { to: "/", label: "Serviços", icon: Search, exact: true },
+  { to: "/feed", label: "Feed", icon: Images },
   { to: "/comunidade", label: "Comunidade", icon: MessagesSquare },
   { to: "/educacao", label: "Educação", icon: BookOpen },
 ] as const;
@@ -19,7 +19,7 @@ export function MobileTabs() {
           <Link
             key={to}
             to={to}
-            activeOptions={{ exact: "exact" in options ? options.exact : false }}
+            activeOptions={{ includeSearch: false, exact: "exact" in options ? options.exact : false }}
             className="flex min-h-16 min-w-0 flex-col items-center justify-center gap-1 border-b-[3px] border-transparent px-1 text-[11px] font-semibold text-muted-foreground"
             activeProps={{ className: "border-primary text-primary" }}
           >

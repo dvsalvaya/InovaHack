@@ -65,3 +65,15 @@ describe("perto de mim", () => {
     expect(filterServices(people, {}).map((p) => p.display_name)).toEqual(["Ana", "Cris", "Bia"]);
   });
 });
+
+describe("Categorias do catálogo", () => {
+  it.each([
+    ["barbearia", "Barbeiro"],
+    ["maquiagem", "Maquiadora"],
+    ["sobrancelhas", "Designer de sobrancelhas"],
+    ["estetica", "Esteticista"],
+  ])("filtra a categoria %s", (category, profession) => {
+    expect(matchesServiceCategory({ profession_tags: [profession] }, category)).toBe(true);
+    expect(matchesServiceCategory({ profession_tags: ["Manicure"] }, category)).toBe(false);
+  });
+});

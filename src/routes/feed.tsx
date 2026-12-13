@@ -36,13 +36,13 @@ function WorkFeed() {
   const { user, ready } = useSessionUser();
   const posts = data.pages.flatMap((page) => page.posts);
   return (
-    <main className="mx-auto max-w-5xl px-4 pb-16">
-      <section className="py-8 sm:py-12">
+    <main className={demoMode ? "mx-auto max-w-3xl px-4 pb-16" : "mx-auto max-w-5xl px-4 pb-16"}>
+      <section className="section-heading">
         <p className="text-sm font-semibold uppercase tracking-widest text-primary">Feito no bairro</p>
-        <h1 className="mt-2 text-4xl font-extrabold sm:text-5xl">Talento que dá para ver.</h1>
-        <p className="mt-4 max-w-2xl text-muted-foreground">Fotos de serviços realizados por quem faz acontecer. Conheça os resultados e encontre seu próximo profissional de confiança.</p>
+        <h1 className="mt-2 text-4xl font-extrabold sm:text-5xl">Trabalhos da comunidade</h1>
+        <p className="mt-4 max-w-2xl text-muted-foreground">Explore os resultados e abra um perfil para ver as avaliações.</p>
       </section>
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:has-[section:only-child]:grid-cols-1 lg:has-[section:only-child]:max-w-2xl lg:mx-auto">
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:has-[section:only-child]:grid-cols-1 lg:mx-auto">
         {!demoMode && <aside className="lg:sticky lg:top-32 lg:col-start-2 lg:row-start-1">
           {ready && user ? <Suspense fallback={<p role="status" className="rounded-2xl border p-5">Carregando seu perfil…</p>}><ServicePostComposer userId={user.id} /></Suspense> : ready ? (
             <div className="rounded-2xl border bg-card p-5"><Camera aria-hidden="true" className="size-7 text-primary" /><h2 className="mt-3 text-lg font-bold">Seu trabalho merece ser visto</h2><p className="mt-2 text-sm text-muted-foreground">Entre na sua conta para publicar fotos dos serviços que você realizou.</p><Button asChild className="mt-4 rounded-full"><Link to="/entrar" search={{ voltar: "/feed" }}>Entrar para publicar</Link></Button></div>

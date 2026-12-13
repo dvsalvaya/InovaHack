@@ -1,6 +1,6 @@
 /*
  * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
- * Remote fonts load through <link> tags in src/routes/__root.tsx.
+ * Local fonts keep the demo available offline.
  */
 @import "tailwindcss" source(none);
 @source "../src";
@@ -139,3 +139,114 @@ textarea:focus-visible,
   outline: 3px solid var(--primary);
   outline-offset: 3px;
 }
+@font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Bricolage Grotesque";src:url(/fonts/bricolage-grotesque.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--background:#fffaf8;--primary:#a21650;--foreground:#301d2a;--muted-foreground:#695b65;--border:#ebdfe1;--secondary:#fce7ee;--radius:.75rem}
+html{scroll-padding-block:90px}
+button:enabled,select{cursor:pointer}
+.site-bar,.directory{width:min(1160px,92%);margin-inline:auto}
+.site-bar,.desktop-nav,.desktop-nav a,.search-line,.results-row,.service-categories,.service-categories button,.provider-meta,.card-bottom,.card-bottom strong,.place,.review-count{display:flex;align-items:center}
+.site-bar,.results-row,.provider-meta,.card-bottom{justify-content:space-between;gap:10px}
+.site-bar{height:76px}
+.brand{font-size:38px;font-weight:800;letter-spacing:-.065em;line-height:1}
+.site-bar nav[aria-label="Conta"]{order:3}
+.desktop-nav{height:100%;gap:clamp(16px,3vw,42px);margin-left:5%}
+.desktop-nav a{height:100%;border-bottom:3px solid transparent;padding-top:3px;font-size:15px;font-weight:600;color:var(--muted-foreground)}
+.desktop-nav a[aria-current],.desktop-nav a:hover{color:var(--primary);border-color:currentColor}
+.score-link{font-size:14px;padding-inline:20px}
+.saved-link,.heart{display:grid;place-items:center;border-radius:50%;width:44px;height:44px;background:white;border:1px solid var(--border)}
+.saved-link:hover,.heart:hover,.heart[aria-pressed=true]{color:var(--primary);background:#fff1f5}
+.directory{padding-block:28px 48px}
+.neighborhood{position:relative;border-radius:26px;background:#fde3e4;padding:clamp(32px,3.6vw,52px) 4%;isolation:isolate}
+.neighborhood::before{content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:linear-gradient(90deg,#fde3e4 35%,transparent 60%),url(/bairro.webp) right bottom/auto 100% no-repeat}
+.hero-copy h1{font-size:clamp(36px,4.2vw,58px);font-weight:800;letter-spacing:-.055em;line-height:1.04}
+.hero-copy em{color:var(--primary);font-style:normal}
+.hero-copy p{font-size:clamp(15px,1.35vw,18px);margin-top:10px;color:#634452}
+.search-tools{margin-top:26px;width:min(56%,590px)}
+.search-line{gap:10px}
+.search-line input{box-shadow:0 2px 8px #68142e0c}
+@media(min-width:768px){
+ .neighborhood:has(.filter-panel)::before{background-size:100%,min(55vw,655px) auto;background-position:right top}
+}
+.filter-panel{margin-top:12px;background:white;border-radius:18px;padding:20px;border:1px solid var(--border)}
+.service-categories{overflow-x:auto;gap:10px;padding:6px;margin:18px -6px 6px;scrollbar-width:thin}
+.service-categories button{gap:8px;transition:background-color .15s}
+.service-categories button:not([aria-pressed=true]) svg{color:var(--primary)}
+.results-row{margin:12px 0 14px}
+.results-row h2{font-size:24px;font-weight:750;letter-spacing:-.035em}
+.results-row label{color:var(--muted-foreground)}
+.provider-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.provider-card{position:relative;border:1px solid var(--border);border-radius:22px;box-shadow:0 3px 10px #5c213708;background:white;transition:box-shadow .2s}
+.provider-card:hover{box-shadow:0 8px 24px #5c213716}
+.provider-card>a{display:flex;flex-direction:column;height:100%;border-radius:inherit}
+.work-cover{position:relative;display:grid;place-items:center;background:#f6d9ce;aspect-ratio:2.05;overflow:hidden;border-radius:21px 21px 0 0}
+.work-cover>img:not([width]){position:absolute;inset:0;height:100%;width:100%;object-fit:cover;transition:transform .35s}
+.provider-card:hover .work-cover>img:not([width]){transform:scale(1.04)}
+.heart{position:absolute;right:12px;top:12px;border:0;box-shadow:0 2px 8px #32142b18}
+.fiction{position:absolute;left:15px;bottom:12px;background:#241620bf;color:white;padding:4px 10px;border-radius:50px;font-size:11px;font-weight:600}
+.provider-body{padding:17px 20px 16px;display:flex;flex-direction:column;flex:1}
+.provider-meta{color:var(--primary);font-weight:650;font-size:14px;overflow-wrap:anywhere}
+.new-provider{font-size:12px;border-radius:20px;padding:4px 10px;background:var(--secondary);white-space:nowrap}
+.review-count{gap:5px;color:var(--foreground)}
+.review-count svg{color:#ed9d10}
+.review-count small{color:var(--muted-foreground)}
+.provider-body h2{font-size:23px;font-weight:750;line-height:1.15;letter-spacing:-.035em;margin:8px 0;overflow-wrap:anywhere}
+.place,.payments,.card-bottom{font-size:14px;color:var(--muted-foreground);gap:6px;overflow-wrap:anywhere}
+.place svg{flex-shrink:0}
+.payments{margin:5px 0 15px}
+.card-bottom{margin-top:auto;padding-top:14px;border-top:1px solid var(--border);font-size:13px}
+.card-bottom strong{color:var(--primary);gap:7px;font-size:14px}
+@media(max-width:980px){
+ .provider-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ .neighborhood::before{background-size:100%,auto 78%}
+ .search-tools{width:63%}
+ .desktop-nav{margin:0}
+}
+@media(max-width:767px){
+ .site-bar{height:64px}.brand{font-size:32px}.desktop-nav{display:none}
+ .score-link{font-size:13px;padding-inline:14px}
+ .directory{padding-top:16px}
+ .neighborhood{padding:24px 18px 18px;border-radius:21px}
+ .neighborhood::before{background:linear-gradient(90deg,#fde3e4 20%,transparent 65%),url(/bairro.webp) right top/auto 160px no-repeat}
+ .hero-copy{min-height:120px}
+ .hero-copy h1{max-width:62%;font-size:clamp(28px,7.8vw,38px)}
+ .hero-copy p{max-width:57%;font-size:13px;line-height:1.4;margin-top:8px}
+ .search-tools{width:100%;margin-top:14px}.search-line{gap:7px}
+ .filter-panel{padding:14px}
+ .service-categories{margin-top:10px;margin-right:-4vw;padding-right:16px;gap:7px;scrollbar-width:none}
+ .service-categories button{font-size:13px;padding-inline:14px}
+ .results-row{margin:2px 0 9px;flex-wrap:wrap}
+ .results-row h2{font-size:19px}
+ .results-row select{font-size:12px}
+ .results-row label{gap:4px}
+}
+@media(max-width:640px){.provider-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){
+ .neighborhood::before{background:linear-gradient(90deg,#fde3e4 49%,transparent 82%),url(/bairro.webp) calc(100% + 23px) top/auto 155px no-repeat}
+ .search-line input{font-size:14px;padding-right:8px;padding-left:38px}
+ .search-line input:not(:placeholder-shown){padding-right:40px}
+ .search-line svg{width:17px}
+ .filter-panel select{font-size:16px}
+}
+@media(max-width:360px){.neighborhood{padding:18px 12px 12px}.neighborhood::before{background-position:center,calc(100% + 43px) top}.hero-copy p{max-width:62%}.results-row h2{font-size:16px}.results-row label>svg{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0s!important;animation-duration:.01ms!important}}
+
+.score-panel{position:relative;isolation:isolate;overflow:hidden;border-radius:24px;padding:clamp(20px,4vw,32px);color:white;background:#92134a;margin-top:20px}
+.score-panel::before{content:"";z-index:-1;position:absolute;right:-90px;top:-142px;width:315px;height:315px;border:30px solid #ffffff0c;border-radius:50%;box-shadow:0 0 0 30px #ffffff0c,0 0 0 60px #ffffff08}
+.profile-intro h1{letter-spacing:-.04em}
+#historico+dl>div+div{border-left:1px solid var(--border)}
+@media(max-width:480px){
+ #historico+dl dd{font-size:clamp(20px,6.3vw,28px)}
+ .provider-body{padding:13px 16px}
+ .provider-body h2{font-size:21px;margin:5px 0}
+ .payments{margin-bottom:10px}
+ .card-bottom{padding-top:10px}
+ .work-cover{aspect-ratio:2.25}
+ .hero-copy h1{max-width:64%}
+}
+
+.section-heading{margin-block:26px 32px;padding:clamp(22px,4vw,38px);background:#fde8eb;border-radius:22px}
+.section-heading h1{font-size:clamp(32px,4vw,46px);line-height:1.04;letter-spacing:-.045em}
+.section-heading p:first-child{font-size:12px;font-weight:750}
+.section-heading p:last-child{font-size:16px;line-height:1.5;margin-top:12px;color:#634452}
+@media(max-width:640px){.section-heading{margin-block:16px 24px}.section-heading p:last-child{font-size:14px}}

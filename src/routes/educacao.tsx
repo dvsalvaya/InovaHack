@@ -1,5 +1,18 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowUpRight, BookOpen, Clock, GraduationCap } from "lucide-react";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  BookOpen,
+  ChevronDown,
+  Clock,
+  GraduationCap,
+  MessagesSquare,
+  Monitor,
+  Smartphone,
+  Store,
+  Wallet,
+  type LucideIcon,
+} from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { SponsorSpot } from "@/components/SponsorSpot";
@@ -8,9 +21,16 @@ export const Route = createFileRoute("/educacao")({
   head: () => ({
     meta: [
       { title: "Educação financeira — Confia" },
-      { name: "description", content: "Cursos gratuitos do Sebrae e governo para cuidar das finanças e oportunidades do Movimento Black Money para desenvolver seu negócio." },
+      {
+        name: "description",
+        content:
+          "Cursos gratuitos do Sebrae e do Banco Central para organizar o dinheiro do trabalho e da casa. Conheça também a formação Afreektech × MOVER.",
+      },
       { property: "og:title", content: "Educação financeira — Confia" },
-      { property: "og:description", content: "Conhecimento para cuidar do seu dinheiro e fortalecer seu trabalho no bairro." },
+      {
+        property: "og:description",
+        content: "Cursos gratuitos para organizar as finanças pessoais e do seu negócio.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -18,52 +38,159 @@ export const Route = createFileRoute("/educacao")({
   component: Education,
 });
 
+type Course = {
+  title: string;
+  provider: string;
+  icon: LucideIcon;
+  iconStyle: string;
+  duration: string;
+  format: string;
+  description: string;
+  example: string;
+  action: string;
+  url: string;
+};
+
+const business: Course = {
+  title: "Fluxo de caixa para o seu negócio",
+  provider: "Sebrae",
+  icon: Store,
+  iconStyle: "bg-[#ffedcf] text-[#87420b]",
+  duration: "2 horas",
+  format: "WhatsApp",
+  description:
+    "Registre o que entra e sai do caixa e monte uma planilha para acompanhar seus pagamentos.",
+  example:
+    "Jéssica recebeu R$ 80 por um atendimento e gastou R$ 25 em materiais. Ao registrar os dois valores, ela vê que sobraram R$ 55 antes das outras despesas.",
+  action: "Ver no Sebrae",
+  url: "https://loja.sebrae.com.br/fluxo-de-caixa-como-ferramenta-de-gest-o-financeira-para-sua-empresa-372000005124",
+};
+
+const personal: Course = {
+  title: "Gestão de finanças pessoais",
+  provider: "Banco Central · EV.G",
+  icon: Wallet,
+  iconStyle: "bg-[#e2f2ea] text-[#19644b]",
+  duration: "20 horas",
+  format: "Online",
+  description:
+    "Organize o orçamento da casa, entenda o uso do crédito e planeje uma reserva. O curso oferece certificado pela Enap.",
+  example:
+    "Bia quer separar o dinheiro da casa do dinheiro do trabalho. Ela lista as despesas pessoais do mês e compara o total com o que retirou do negócio.",
+  action: "Ver na EV.G",
+  url: "https://www.escolavirtual.gov.br/cursos/gestao-de-financas-pessoais",
+};
+
+function ExternalCourse({ url, action }: Pick<Course, "url" | "action">) {
+  return (
+    <Button asChild className="w-full md:w-auto md:min-w-44">
+      <a href={url} target="_blank" rel="noopener noreferrer">
+        {action}
+        <ArrowUpRight aria-hidden="true" />
+        <span className="sr-only"> (abre em nova aba)</span>
+      </a>
+    </Button>
+  );
+}
+
+function CourseCard({ course }: { course: Course }) {
+  const Icon = course.icon;
+  const Format = course.format === "WhatsApp" ? Smartphone : Monitor;
+  return (
+    <article className="grid min-w-0 grid-cols-[auto_minmax(0,1fr)] gap-x-3 gap-y-3 rounded-2xl border bg-card p-4 shadow-sm sm:gap-x-5 sm:p-6 md:grid-cols-[auto_minmax(0,1fr)_auto]">
+      <div className={"grid size-12 place-items-center rounded-2xl sm:size-14 " + course.iconStyle}>
+        <Icon aria-hidden="true" size={26} />
+      </div>
+      <div className="self-center">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <p className="text-sm font-semibold text-primary">{course.provider}</p>
+          <Badge className="bg-success text-success-foreground hover:bg-success">Gratuito</Badge>
+        </div>
+        <h3 className="mt-1 text-xl font-extrabold leading-tight sm:text-2xl">{course.title}</h3>
+      </div>
+      <div className="col-span-2 sm:col-span-1 sm:col-start-2">
+        <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+          <span className="flex items-center gap-1.5">
+            <Clock size={16} aria-hidden="true" />
+            {course.duration}
+          </span>
+          <span className="flex items-center gap-1.5">
+            <Format size={16} aria-hidden="true" />
+            {course.format}
+          </span>
+        </div>
+        <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
+          {course.description}
+        </p>
+        <details className="group mt-1">
+          <summary className="flex min-h-11 w-fit cursor-pointer list-none items-center gap-2 rounded text-sm font-semibold text-primary hover:underline focus-visible:outline-2 focus-visible:outline-offset-2">
+            <BookOpen size={16} aria-hidden="true" />
+            Exemplo prático<span className="sr-only"> de {course.title}</span>
+            <ChevronDown size={16} className="group-open:rotate-180" aria-hidden="true" />
+          </summary>
+          <p className="mb-3 rounded-xl bg-secondary p-4 text-sm leading-relaxed">
+            <strong className="mb-1 block text-secondary-foreground">Situação fictícia</strong>
+            {course.example}
+          </p>
+        </details>
+      </div>
+      <div className="col-span-2 self-center sm:col-span-1 sm:col-start-2 md:col-start-3 md:row-span-2 md:row-start-1">
+        <ExternalCourse {...course} />
+      </div>
+    </article>
+  );
+}
+
 function Education() {
   return (
-    <main className="mx-auto max-w-5xl px-4 pb-16">
-      <section className="py-10 sm:py-14">
-        <p className="flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-primary"><GraduationCap aria-hidden="true" className="size-5" /> Aprender para crescer</p>
-        <h1 className="mt-3 max-w-2xl text-4xl font-extrabold leading-tight sm:text-5xl">Seu talento merece um futuro bem cuidado.</h1>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">Cursos gratuitos de educação financeira para quem presta serviços. Aprenda a organizar o dinheiro que entra, planejar os gastos e fortalecer seu negócio.</p>
+    <main className="mx-auto max-w-5xl px-4 pb-12">
+      <section className="section-heading">
+        <p className="flex items-center gap-2 text-primary">
+          <GraduationCap aria-hidden="true" size={20} /> Aprender para crescer
+        </p>
+        <h1 className="mt-2 font-extrabold">Educação financeira</h1>
+        <p>Escolha um curso gratuito para cuidar das contas da casa ou do seu negócio.</p>
       </section>
-
       <section aria-labelledby="financial-courses">
-        <h2 id="financial-courses" className="text-2xl font-bold">Cuide das suas finanças</h2>
-        <p className="mt-2 text-sm text-muted-foreground">Escolha por onde começar. A inscrição acontece no site de cada instituição.</p>
-        <div className="mt-5 grid gap-4 sm:grid-cols-2">
-          <article className="flex flex-col rounded-2xl border bg-card p-6 shadow-sm">
-            <div className="flex items-center justify-between gap-3"><p className="font-bold text-primary">Sebrae</p><Badge variant="secondary">Gratuito</Badge></div>
-            <BookOpen aria-hidden="true" className="mt-6 size-7 text-primary" />
-            <h3 className="mt-3 text-xl font-bold">Fluxo de caixa como ferramenta de gestão financeira para sua empresa</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Aprenda a registrar entradas e saídas e montar o fluxo de caixa do seu negócio para tomar decisões com mais segurança.</p>
-            <p className="mt-4 flex items-center gap-2 text-sm text-muted-foreground"><Clock aria-hidden="true" className="size-4 shrink-0" /> 2 horas · Pelo WhatsApp</p>
-            <div className="mt-auto pt-6"><Button asChild className="w-full rounded-full"><a href="https://loja.sebrae.com.br/fluxo-de-caixa-como-ferramenta-de-gest-o-financeira-para-sua-empresa-372000005124" target="_blank" rel="noopener noreferrer" aria-label="Ver curso no Sebrae (abre em nova aba)">Ver curso no Sebrae <ArrowUpRight aria-hidden="true" className="size-4" /></a></Button></div>
-          </article>
-          <SponsorSpot placement="education" />
-          <article className="flex flex-col rounded-2xl border bg-card p-6 shadow-sm">
-            <div className="flex items-center justify-between gap-3"><p className="font-bold text-primary">Governo · Banco Central</p><Badge variant="secondary">Gratuito</Badge></div>
-            <BookOpen aria-hidden="true" className="mt-6 size-7 text-primary" />
-            <h3 className="mt-3 text-xl font-bold">Gestão de Finanças Pessoais</h3>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Organize o orçamento pessoal e familiar, entenda o uso do crédito e conheça formas de poupar e consumir com consciência.</p>
-            <p className="mt-4 flex items-center gap-2 text-sm text-muted-foreground"><Clock aria-hidden="true" className="size-4 shrink-0" /> 20 horas · Online</p>
-            <p className="mt-2 text-sm text-muted-foreground">Cadastro na Escola Virtual de Governo (EV.G).</p>
-            <div className="mt-auto pt-6"><Button asChild className="w-full rounded-full"><a href="https://www.gov.br/pt-br/servicos/aprender-a-administrar-suas-financas-pessoais" target="_blank" rel="noopener noreferrer" aria-label="Ver curso no gov.br (abre em nova aba)">Ver curso no gov.br <ArrowUpRight aria-hidden="true" className="size-4" /></a></Button></div>
-          </article>
-        </div>
+        <h2 id="financial-courses" className="text-2xl font-bold">
+          Cursos de finanças
+        </h2>
+        <p className="mb-5 mt-1 text-sm leading-relaxed text-muted-foreground">
+          Os cursos abrem em outra aba. Para se inscrever, conecte-se à internet e siga as
+          instruções da instituição.
+        </p>
+        <CourseCard course={business} />
+        <SponsorSpot placement="education" />
+        <CourseCard course={personal} />
       </section>
-
-      <section aria-labelledby="mbm-learning" className="mt-10">
-        <h2 id="mbm-learning" className="text-2xl font-bold">Mais conhecimento para o seu negócio</h2>
-        <article className="mt-5 rounded-2xl border bg-card p-6 shadow-sm">
-          <div className="flex flex-wrap items-center gap-3"><p className="font-bold text-primary">Movimento Black Money</p><Badge variant="secondary">Formação gratuita</Badge></div>
-          <h3 className="mt-4 text-xl font-bold">Afreektech × MOVER</h3>
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">Formação para profissionais e empreendedores negros, com cursos de tecnologia, marketing, vendas e negócios. Uma oportunidade complementar para desenvolver seu trabalho.</p>
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">Esta formação não é um curso específico de educação financeira. Consulte as trilhas e condições de participação no site do programa.</p>
-          <Button asChild variant="secondary" className="mt-5 rounded-full"><a href="https://mover.afreektech.com.br/" target="_blank" rel="noopener noreferrer" aria-label="Conhecer cursos do MBM (abre em nova aba)">Conhecer cursos do MBM <ArrowUpRight aria-hidden="true" className="size-4" /></a></Button>
+      <section aria-labelledby="mbm-learning" className="mt-9">
+        <h2 id="mbm-learning" className="text-2xl font-bold">
+          Formação complementar
+        </h2>
+        <article className="mt-4 flex flex-col gap-5 rounded-2xl border bg-card p-5 shadow-sm sm:p-6 md:flex-row md:items-center md:justify-between">
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="text-sm font-semibold text-primary">Movimento Black Money</p>
+              <Badge variant="secondary">Gratuito</Badge>
+            </div>
+            <h3 className="mt-2 text-xl font-bold sm:text-2xl">Afreektech × MOVER</h3>
+            <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
+              Cursos online de inteligência artificial, comércio eletrônico, marketing e vendas para
+              profissionais e empreendedores negros. Confira as condições de participação no site do
+              programa.
+            </p>
+          </div>
+          <ExternalCourse url="https://mover.afreektech.com.br/" action="Ver formação" />
         </article>
       </section>
-      <section aria-label="Exemplos de aprendizagem" className="mt-10 rounded-2xl bg-secondary p-6"><Badge variant="outline">Demonstração · Situações fictícias</Badge><h2 className="mt-3 text-2xl font-bold">Aprender e colocar em prática</h2><div className="mt-4 grid gap-4 sm:grid-cols-2"><article className="rounded-xl bg-card p-4"><h3 className="font-bold">Jéssica quer organizar seus preços</h3><p className="mt-2 text-sm text-muted-foreground">Neste exemplo fictício, ela começa pelo curso de fluxo de caixa do Sebrae para entender entradas e despesas do trabalho.</p></article><article className="rounded-xl bg-card p-4"><h3 className="font-bold">Bia quer separar as contas</h3><p className="mt-2 text-sm text-muted-foreground">Neste exemplo fictício, ela consulta Gestão de Finanças Pessoais e leva sua dúvida para a comunidade.</p></article></div><Link to="/comunidade" className="mt-4 inline-block text-sm font-semibold text-primary underline">Trocar ideias na comunidade</Link><p className="mt-3 text-xs text-muted-foreground">São exemplos de uso, não depoimentos ou comprovação de participação nos cursos.</p></section>
-      <p className="mt-8 text-sm leading-relaxed text-muted-foreground">Os links abrem em uma nova aba. Os cursos são oferecidos pelas instituições, não pelo Confia. Disponibilidade, cadastro e condições podem mudar; confira as informações antes de se inscrever.</p>
+      <Link
+        to="/comunidade"
+        className="mt-6 flex min-h-14 items-center gap-3 rounded-2xl bg-secondary p-4 font-semibold text-secondary-foreground hover:underline"
+      >
+        <MessagesSquare className="shrink-0" aria-hidden="true" />
+        Trocar ideias na comunidade
+        <ArrowRight className="ml-auto shrink-0" aria-hidden="true" />
+      </Link>
     </main>
   );
 }

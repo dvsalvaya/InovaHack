@@ -9,6 +9,14 @@ const messages = {
 
 export function SponsorSpot({ placement }: { placement: keyof typeof messages }) {
   const message = messages[placement];
+  if (placement === "education") {
+    return (
+      <aside aria-label="Espaço publicitário de demonstração" className="my-4 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-xl border border-dashed px-4 py-3 text-sm text-muted-foreground">
+        <span className="text-xs font-semibold text-primary">Publicidade · Demonstração</span>
+        <span>{message.title}</span>
+      </aside>
+    );
+  }
   return (
     <article aria-label="Espaço publicitário de demonstração" className="h-full rounded-2xl border bg-card p-5 shadow-sm sm:p-7">
       <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] text-muted-foreground">
