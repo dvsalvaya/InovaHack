@@ -1,3 +1,5 @@
+import { useNearby } from "@/hooks/use-nearby";
+import { distanceToNeighborhood } from "@/lib/bairro-distance";
 import { DemoBanner } from "@/components/DemoBanner";
 import { adAfter } from "@/lib/ad-placement";
 import { useDemoProgress, demoProfessionalId } from "@/lib/demo-progress";
@@ -5,12 +7,12 @@ import { demoMode } from "@/lib/demo-mode";
 import { createFileRoute, Link, useHydrated } from "@tanstack/react-router";
 import { SponsorSpot } from "@/components/SponsorSpot";
 import { Fragment, useEffect, useRef, useState } from "react";
-import { useQuery, useSuspenseQuery } from "@tanstack/react-query";
+import { useSuspenseQuery } from "@tanstack/react-query";
 import { z } from "zod";
 import { demoPortfolio } from "@/lib/demo-portfolio";
 import { useFavorites } from "@/hooks/use-favorites";
 import { Flower2, Heart, ArrowUpDown, MapPin, LayoutGrid, Paintbrush, Waves, Scissors, Sparkles, Eye, ArrowRight, LocateFixed, Search, SlidersHorizontal, Star, X } from "lucide-react";
-import { profileQuery, providersQuery } from "@/lib/queries";
+import { providersQuery } from "@/lib/queries";
 import { useSessionUser } from "@/hooks/use-session";
 import { useProfileAvatarUrls } from "@/hooks/use-avatar-urls";
 import { PAYMENT_METHODS, paymentLabel } from "@/lib/payments";
@@ -20,7 +22,7 @@ import { isDemoProfile } from "@/lib/demo-profiles";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { getProfessionTags, SUGGESTED_PROFESSIONS } from "@/lib/profession-tags";
-import { filterServices, proximityRank, serviceFilterOptions } from "@/lib/service-filters";
+import { filterServices, serviceFilterOptions } from "@/lib/service-filters";
 import { isNewOnConfia, professionalHistory } from "@/lib/professional-history";
 
 const searchSchema = z.object({
@@ -71,9 +73,13 @@ function Feed() {
   const { q = "", pagamento, profissao = "", categoria = "", bairro = "", cidade = "", ordem = "atendimentos", perto } = filters;
   const navigate = Route.useNavigate();
   const { user, ready } = useSessionUser();
-  const { data: me } = useQuery({ ...profileQuery(user?.id ?? ""), enabled: Boolean(user) });
   const nearOn = perto === 1 || ordem === "perto";
-  const origin = nearOn && demoMode ? { neighborhood: "Rocinha", city: "Rio de Janeiro" } : nearOn && me && (me.neighborhood?.trim() || me.city?.trim()) ? { neighborhood: me.neighborhood, city: me.city } : null;
+  const gps = useNearby(nearOn);
+  const position = nearOn ? gps.coords : undefined;
+  function setNearby(on: boolean) {
+    if (on) gps.locate();
+    navigate({ to: ".", search: previous => ({ ...previous, ordem: previous.ordem === "perto" ? undefined : previous.ordem, perto: on ? 1 : undefined }) });
+  }
   const progress = useDemoProgress();
   const catalog = data.map(provider => {
     if (provider.id !== demoProfessionalId || !progress.rating) return provider;
@@ -85,8 +91,13 @@ function Feed() {
   });
   const { saved, toggle } = useFavorites(user?.id ?? "visitante");
   const favoritesOnly = filters.salvos === 1;
-  const list = filterServices(favoritesOnly ? catalog.filter(p => p.id && saved.includes(p.id)) : catalog, filters, origin);
-  if (!demoMode && !origin && ordem === "atendimentos") {
+  const list = filterServices(favoritesOnly ? catalog.filter(p => p.id && saved.includes(p.id)) : catalog, filters);
+  const distances = new Map(list.map(p => [p.id, position ? distanceToNeighborhood(position,p) : Infinity]));
+  const mapped = list.some(p => Number.isFinite(distances.get(p.id)));
+  if (position && mapped) {
+    // Stable sort preserves the selected ordering within each neighborhood.
+    list.sort((a,b) => distances.get(a.id)! - distances.get(b.id)!);
+  } else if (!demoMode && ordem === "atendimentos") {
     list.sort((a, b) => Number(isDemoProfile(a.id)) - Number(isDemoProfile(b.id)));
   }
   const avatarUrls = useProfileAvatarUrls(list.map((p) => p.id));
@@ -166,20 +177,12 @@ function Feed() {
             <div id="servicos-filtros" className="filter-panel">
               <p className="text-sm font-semibold">Filtrar profissionais</p>
               <div className="mt-3">
-                {!demoMode && ready && !user ? (
-                  <Link to="/entrar" search={{ voltar: "/?" + new URLSearchParams({ ...Object.fromEntries(Object.entries(filters).filter(([,v]) => v != null).map(([k,v]) => [k,String(v)])), perto: "1" }) }} className="inline-flex min-h-11 items-center gap-1.5 rounded-full border bg-card px-4 py-1.5 text-sm font-medium hover:bg-accent"><LocateFixed className="size-4" /> Perto de mim</Link>
-                ) : (
-                  <button
-                    type="button"
-                    aria-pressed={nearOn}
-                    disabled={!hydrated}
-                    onClick={() => navigate({ to: ".", search: previous => ({ ...previous, ordem: previous.ordem === "perto" ? undefined : previous.ordem, perto: nearOn ? undefined : 1 }) })}
-                    className={cn("inline-flex min-h-11 items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm font-medium transition-colors", nearOn ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:bg-accent")}
-                  >
-                    <LocateFixed className="size-4" /> Perto de mim
-                  </button>
-                )}
-                {!demoMode && ready && !user && <p className="mt-1.5 text-xs text-muted-foreground">Entre para ver primeiro quem é do seu bairro.</p>}
+                <button type="button" aria-pressed={!!position} disabled={!hydrated}
+                  onClick={() => setNearby(!nearOn || (!position && !gps.pending))}
+                  className={cn("inline-flex min-h-11 items-center gap-1.5 rounded-full border px-4 py-1.5 text-sm font-medium", position ? "border-primary bg-primary text-primary-foreground" : "bg-card hover:bg-accent")}>
+                  <LocateFixed className="size-4" /> Perto de mim{gps.pending ? " · Cancelar" : ""}
+                </button>
+                <p role="status" className="mt-1.5 text-xs text-muted-foreground">{nearOn && gps.error ? gps.error : gps.pending ? "Buscando sua localização…" : "Usa sua localização para estimar a distância até os bairros do RJ."}</p>
               </div>
               <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {([
@@ -246,8 +249,13 @@ function Feed() {
             </select>
           </label>
         </div>
-        {nearOn && demoMode && <p className="mt-3 text-sm">Local de demonstração · Rocinha, Rio de Janeiro</p>}
-        {nearOn && user && me && !origin && <p className="mt-3 rounded-xl border border-dashed p-3 text-sm">Coloque seu bairro e cidade em <Link to="/meu-perfil" className="font-semibold text-primary underline">Meu perfil</Link> para ver primeiro quem é perto de você.</p>}
+        {nearOn && <div role="status" className="mt-3 text-sm">
+          {position ? (mapped ? "Distâncias em linha reta até pontos de referência dos bairros, não até o endereço de atendimento." : "Sem bairros mapeados nesta busca. Mantivemos a ordem selecionada.") :
+          gps.pending ? "Buscando sua localização…" : gps.error || "Use sua localização para ordenar por proximidade."}
+          {position && position.accuracy > 1000 && " A localização do dispositivo tem baixa precisão."}
+          {!gps.pending && <button className="ml-2 min-h-11 font-semibold text-primary underline" onClick={gps.locate}>{position ? "Atualizar localização" : "Usar localização"}</button>}
+          <button className="ml-2 min-h-11 font-semibold text-primary underline" onClick={()=>setNearby(false)}>Desativar</button>
+        </div>}
         {hasFilters && <Button variant="ghost" size="sm" className="mt-2 -ml-3" onClick={clearFilters}><X className="size-4" /> Limpar filtros</Button>}
       </section>
 
@@ -270,7 +278,7 @@ function Feed() {
             const accessibleLabel = `${name}, ${profession}, ${isNew ? "nova no Confia" : `nota ${ratingText}`}, ${reviews} ${reviews === 1 ? "avaliação" : "avaliações"}`;
             const ad = adAfter("services", index + 1);
             const photo = demoPortfolio(id)[0];
-            const nearby = origin ? proximityRank(provider, origin) : 2;
+            const km = distances.get(provider.id)!;
             return (
               <Fragment key={id}>
               <li className="provider-card">
@@ -287,7 +295,8 @@ function Feed() {
                         <span className="review-count"><Star size={16} fill="currentColor" aria-hidden="true" />{ratingText} <small>({reviews})</small></span>}
                     </div>
                     <h2>{name}</h2>
-                    <p className="place"><MapPin size={16} />{place || "Local não informado"}{nearby < 2 && (nearby === 0 ? " · No seu bairro" : " · Na sua cidade")}</p>
+                    <p className="place"><MapPin size={16} />{place || "Local não informado"}</p>
+                    {position && <p className="text-sm font-semibold text-primary">{Number.isFinite(km) ? (km < 1 ? "A menos de 1 km do bairro" : "Aprox. " + Math.round(km).toLocaleString("pt-BR") + " km até o bairro") : "Distância indisponível"}</p>}
                     <p className="payments">{(provider.payment_methods ?? []).map(paymentLabel).join(" · ") || "Pagamento não informado"}</p>
                     <div className="card-bottom">
                       <span>{appointments ? appointments + " atendimentos" : "Histórico em formação"}</span>
